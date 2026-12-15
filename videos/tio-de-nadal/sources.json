@@ -1,0 +1,101 @@
+{
+  "consulted": "2026-12-15",
+  "verification": "Quotes checked verbatim against raw page text (curl + tag stripping) or the PDF, as logged in research.md. No primary ethnography was read (Amades, Violant i Simorra, Soler i Amigó, Josefina Roma are known only through the Tradicionari, NacióDigital, Diari Més and 3Cat). No Generalitat or Institut Ramon Muntaner page was found. Contested items are left out of the narration: the pagan or solstice origin, the ancestor-offering theory, the 'bishop' story, any age in years, and the name and year of whoever first sold a tió with a face (one press source only); the video says only «hace unos cincuenta años». End signs: only coal and herring (onion, egg, garlic and peeing rest on one source or on Wikipedia). The song is anonymous oral tradition with many variants; on screen we show two short lines of it (Version A from GEC and the herring lines from TIB), not sung. See research.md.",
+  "sources": {
+    "gec": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/tio",
+    "trad": "https://www.enciclopedia.cat/tradicionari/hivern-i-nadal",
+    "bcncp": "https://lameva.barcelona.cat/culturapopular/en/festivals-and-traditions/festival-characters-and-elements/tio",
+    "bcnnad": "https://www.barcelona.cat/nadal/ca/tradicions/tradicions-de-nadal",
+    "tib": "https://thisisbarcelona.com/ca/les-nostres-tradicions/tio",
+    "and": "https://visitandorra.com/it/attivita/the-tio-christmas-log/",
+    "arat": "https://www.turismodearagon.com/2019/12/24/conoces-la-tronca-de-navidad/",
+    "pal": "https://festes.org/backoffice/uploads/media/tiovellcostum.pdf",
+    "vw1": "https://www.vilaweb.cat/noticies/quin-dia-ha-darribar-el-tio-a-casa-que-en-diu-la-tradicio/",
+    "cat3": "https://www.3cat.cat/3catinfo/fer-cagar-el-tio-una-tradicio-dorigen-precristia/noticia/2258654/",
+    "mes": "https://www.diarimes.com/ca/societat/familia/181219/el-curios-origen-del-tio-caga-tio-per-explicar-als-nens_54182.html",
+    "btv": "https://beteve.cat/cultura/tio-nadal-cagatio-catala-dubte-llengua/",
+    "wen": "https://en.wikipedia.org/wiki/Ti%C3%B3_de_Nadal"
+  },
+  "claims": {
+    "what": {
+      "support": ["gec", "tib", "bcncp"],
+      "quote": "[GEC] «Tronc gros, sovint ple de grops, que per Nadal hom fingeix que, a força de bastonades de les criatures, arriba a cagar dolços i altres regals.» / [TIB] «Qui porta els regals per Nadal als nens catalans no és un senyor barbut. És un tronc. Que, de fet, no els porta: els caga». (The video's «no los trae nadie... los caga un tronco» paraphrases TIB; «caga» is the pretend of the custom, as GEC's «hom fingeix».)"
+    },
+    "where": {
+      "support": ["mes", "and", "arat"],
+      "quote": "[MES] «Fer cagar el tió és una tradició pròpia de Catalunya que també comparteixen pobles de l'Aragó i Andorra.» / [AND] «One of the most deeply rooted Christmas customs in Andorra is that of the Tió de Nadal» / [ARA-T] «La tronca de Navidad es una antigua tradición aragonesa.» (Narration names only Cataluña; Andorra and Aragón are in the description, «en partes de Aragón».)"
+    },
+    "name": {
+      "support": ["btv", "gec"],
+      "quote": "[BTV] «caga tió» and «cagatió» «són formes incorrectes en català» for the log; the log is the «tió». The video calls it «el tió» and shows «Caga tió» only as the song."
+    },
+    "blanket": {
+      "support": ["trad", "and"],
+      "quote": "[TRAD] «cobert amb una flassada perquè no passi fred.» / [AND] «sets it up in a corner of the house, well covered with a blanket.»"
+    },
+    "start": {
+      "support": ["bcnnad", "and", "tib", "vw1"],
+      "quote": "[BCN-NAD] «Diu la tradició que el dia de la Immaculada Concepció s'ha de començar a servir el sopar al tió de Nadal». / [TIB] «Tot comença per la Puríssima». / [VW1] variation: first Sunday of Advent, Santa Llúcia (13 Dec), or the Puríssima long weekend (6–8 Dec). Hence «muchas familias», not «siempre»."
+    },
+    "feed": {
+      "support": ["and", "bcnnad", "gec"],
+      "quote": "[AND] «Over the course of the following days, the children feed him». / [GEC] «dies abans les criatures li portaven força menjar (pa, blat de moro, garrofes, serradures, etc.) perquè pogués cagar després.»"
+    },
+    "food": {
+      "support": ["bcncp", "gec"],
+      "quote": "[BCN-CP] food today: «straw, carob, biscuits, mandarins, crusts of bread, and orange peel.» «Como uno más de la familia» is our phrase for the custom of giving it supper, not a quote."
+    },
+    "night": {
+      "support": ["gec", "bcncp"],
+      "quote": "[GEC] «L'acte de fer cagar el tió, tradicionalment la nit de Nadal» / [BCN-CP] «it is usual to make him produce his scat on Christmas Day, or Christmas Eve: each family does it according to their own traditions». (Narration says «en Navidad»; the description says Nochebuena or Christmas Day.)"
+    },
+    "room": {
+      "support": ["tib", "cat3", "bcncp"],
+      "quote": "[TIB] «se'ls envia a cantar o a resar a una habitació contigua i, mentrestant, el tió fa la seva màgia» / [3CAT] «Abans de fer-lo cagar, els infants anaven a resar un parenostre en una altra habitació.» / [BCN-CP] «the children usually go to the pessebre, the nativity scene, and sing carols». (The adults' part of the trick is not shown.)"
+    },
+    "sticks": {
+      "support": ["gec", "bcncp"],
+      "quote": "[GEC] «mentre el bastonegen, els infants solen cantar la fórmula \"tió, caga torró, d'avellana i de pinyó\"» / [BCN-CP] «some also heat up sticks, or wet them». (We draw gentle taps and a smiling tió: «golpecitos».)"
+    },
+    "song": {
+      "support": ["gec", "tib"],
+      "quote": "[GEC] «tió, caga torró, d'avellana i de pinyó» / [TIB] «Caga tió / ametlles, avellanes i torró». On screen: «Caga tió, caga torró» with «Caga, tió, caga turrón» below. Anonymous traditional lyric; versions vary ([BCN-CP] «multitudinous variations»)."
+    },
+    "lift": {
+      "support": ["bcncp"],
+      "quote": "«When the beating has warmed him up nicely, the little ones lift up the blanket he is covered in to see what he has produced.»"
+    },
+    "gifts": {
+      "support": ["bcncp", "pal", "gec"],
+      "quote": "[BCN-CP] «his number twos include the Christmas desserts, the rolled neula biscuits and nougat-like torrons.» / [PAL] «Els seus obsequis eren llaminadures, petites joguines, neules o vi. En cap cas, regals com els que porten els Reis d'Orient». («Algún regalito»: small toys, not big presents.)"
+    },
+    "repeat": {
+      "support": ["tib", "mes"],
+      "quote": "[TIB] «El ritual es repeteix fins que el tió diu prou, amb carbó, una arengada o un ou com a senyal final.» / [MES] «Aquest procediment es repeteix fins que el tió no caga més»."
+    },
+    "end": {
+      "support": ["and", "tib", "mes"],
+      "quote": "[AND] «When coal begins to appear, it is a sign that the Christmas Log has nothing more to give and the ceremony ends.» / [TIB] «amb carbó, una arengada o un ou com a senyal final.» / [MES] «fins que caga algun objecte que així ho indica com una arengada o carbó o una ceba.» (Only coal and herring are used: each has more than one source.)"
+    },
+    "songherring": {
+      "support": ["tib", "bcnnad"],
+      "quote": "[TIB] «no caguis arengades / que són massa salades» / [BCN-NAD] «No caguis arengades, que són salades». On screen: «no caguis arengades, que són massa salades» → «no cagues arenques, que están demasiado salados»."
+    },
+    "face": {
+      "support": ["cat3", "vw1", "wen"],
+      "quote": "[3CAT] «El tió era un tros de soca sense cara ni barretina i amb algun forat amagat.» «S'ha humanitzat, se li ha pintat cara i se li han posat potes.» / [VW1] the face and barretina were introduced in 1975 (one source; the video says only «hace unos cincuenta años», no name, no year). / [WEN] «Those accessories have been added only in recent times». («El gorro» in narration is the barretina, named on screen.)"
+    },
+    "firewood": {
+      "support": ["btv", "trad", "bcncp"],
+      "quote": "[BTV] «El mot \"tió\" prové del llatí, en concret de la paraula TĪTIŌ [...] \"tros de tronc per cremar a la llar\"» / [TRAD] «El tió és el tronc capfoguer sobre el qual s'apilen els altres. El de Nadal es triava panxut» / [BCN-CP] «A tió is a thick section of tree trunk for burning»."
+    },
+    "burned": {
+      "support": ["gec", "bcncp", "arat"],
+      "quote": "[GEC] «Al Principat i a Mallorca era costum de guardar un tió per a encendre la nit de Nadal» / [BCN-CP] «the custom of burning the log after it has done its business has also vanished» / [ARA-T] «la tronca se mantenía en el fuego hasta el día de Reyes»."
+    },
+    "fireplaces": {
+      "support": ["bcncp"],
+      "quote": "«With the passage of time, and the diasappearance of fireplaces in homes, the custom of burning the log after it has done its business has also vanished». («Casi nadie tiene chimenea» is our everyday paraphrase of «disappearance of fireplaces in homes», not a measured figure.)"
+    }
+  }
+}

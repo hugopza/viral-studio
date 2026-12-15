@@ -1,0 +1,151 @@
+{
+  "id": "tio-de-nadal",
+  "language": "es",
+  "title": "En Cataluña, los regalos de Navidad los «caga» un tronco",
+  "voice": {
+    "engine": "supertonic",
+    "name": "M1",
+    "speed": 1.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "En Cataluña, los regalos de Navidad no los trae nadie... ¡los caga un tronco!",
+      "pause": 0.7,
+      "claims": [
+        "what",
+        "where"
+      ],
+      "speed": 1.15
+    },
+    {
+      "id": "tio",
+      "text": "Se llama el tió. Y lo tapan con una manta... para que no pase frío.",
+      "pause": 0.5,
+      "claims": [
+        "name",
+        "blanket"
+      ],
+      "speed": 1.25
+    },
+    {
+      "id": "comer",
+      "text": "Muchas familias lo sacan el ocho de diciembre... ¡y le dan de comer!",
+      "pause": 0.6,
+      "claims": [
+        "start",
+        "feed",
+        "food"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "noche",
+      "text": "Y en Navidad, los niños se van a otra habitación a cantar.",
+      "pause": 0.5,
+      "claims": [
+        "night",
+        "room"
+      ],
+      "speed": 1.25
+    },
+    {
+      "id": "palos",
+      "text": "Vuelven con palos... ¡y le dan golpecitos mientras cantan!",
+      "pause": 0.5,
+      "claims": [
+        "sticks"
+      ],
+      "speed": 1.15
+    },
+    {
+      "id": "cancion",
+      "text": "¿Y qué le pide la canción? ¡Que cague turrón!",
+      "pause": 0.7,
+      "claims": [
+        "song"
+      ],
+      "speed": 1.15
+    },
+    {
+      "id": "manta",
+      "text": "Levantan la manta y... ¡sorpresa! Turrones, dulces y algún regalito.",
+      "pause": 0.6,
+      "claims": [
+        "lift",
+        "gifts"
+      ],
+      "speed": 1.1
+    },
+    {
+      "id": "fin",
+      "text": "Y vuelta a empezar... hasta que el tronco dice basta.",
+      "pause": 0.7,
+      "claims": [
+        "repeat"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "arenque",
+      "text": "¿Y cómo lo dice? ¡Soltando carbón... o un arenque!",
+      "pause": 0.6,
+      "claims": [
+        "end"
+      ],
+      "speed": 1.05
+    },
+    {
+      "id": "salado",
+      "text": "Y eso que la canción le pide que no lo haga: ¡están demasiado salados!",
+      "pause": 0.7,
+      "claims": [
+        "songherring"
+      ],
+      "speed": 1.15
+    },
+    {
+      "id": "cara",
+      "text": "Y la cara y el gorro se los pusieron hace solo unos cincuenta años.",
+      "pause": 0.5,
+      "claims": [
+        "face"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "origen",
+      "text": "Antes era solo leña: el tronco gordo que se quemaba en el fuego de Navidad.",
+      "pause": 0.6,
+      "claims": [
+        "firewood",
+        "burned"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "final",
+      "text": "Hoy casi nadie tiene chimenea... ¡así que, en vez de arder, reparte turrón!",
+      "pause": 0.5,
+      "claims": [
+        "fireplaces",
+        "gifts"
+      ],
+      "speed": 1.05
+    }
+  ],
+  "description": "En Cataluña, y también en Andorra y en partes de Aragón, una parte de los regalos de Navidad no la trae nadie: la «caga» un tronco. Es el Tió de Nadal, el tronco de Navidad (mucha gente lo busca como «Caga Tió», que en realidad es el comienzo de su canción). Muchas familias lo sacan alrededor del 8 de diciembre, día de la Inmaculada (la Puríssima, en Cataluña), lo tapan con una manta para que no pase frío y, durante los días siguientes, los niños le dan de comer: mandarinas, pan, galletas, paja o algarrobas.\n\nEn Nochebuena o el día de Navidad, según cada casa, los niños salen a otra habitación a cantar o a rezar. Al volver, le dan golpecitos con palos mientras cantan «Caga tió, caga torró…» («caga, tió, caga turrón») y levantan la manta: debajo aparecen turrones, neules y pequeños regalos. Los regalos grandes, tradicionalmente, son cosa de los Reyes. Se repite hasta que el tió suelta carbón o un arenque, la señal de que ya no tiene más; justo lo que la canción le pide que no haga, porque los arenques «son massa salades». La cara sonriente, las patas y la barretina son un añadido de las últimas décadas. Antes, el tió era sencillamente leña: la palabra viene del latín titio, tizón, y era el tronco gordo que ardía en el hogar por Navidad. Cuando desaparecieron las chimeneas, dejó de quemarse, pero se siguió alimentando, tapando y cantando.\n\nFuentes principales: Gran Enciclopèdia Catalana y su Tradicionari, Ajuntament de Barcelona (Cultura Popular), Andorra Turisme, Turismo de Aragón, 3Cat, VilaWeb y betevé. La letra de la canción es tradicional y anónima, y tiene muchas versiones; aquí no se canta. Voz generada por ordenador. Dibujos y animación propios: el tió y los niños son diseños genéricos, sin marcas.",
+  "hashtags": [
+    "navidad",
+    "tiodenadal",
+    "cataluña",
+    "tradiciones"
+  ],
+  "cover": {
+    "t": 12.9,
+    "lines": [
+      "LE DAN DE COMER",
+      "PARA QUE CAGUE TURRÓN"
+    ]
+  }
+}
