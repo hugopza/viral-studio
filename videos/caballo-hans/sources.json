@@ -1,0 +1,107 @@
+{
+  "consulted": "2026-12-15",
+  "verification": "Quotes checked verbatim against raw page text (curl + tag stripping) in research.md. Pfungst's book was read only in the 1911 English translation by C. L. Rahn (Project Gutenberg 33936), which includes the Commission report of 12 September 1904 and Stumpf's report of 9 December 1904; the 1907 German original was not opened. The count of 13 signatories is our own count of the names under the September report. See research.md.",
+  "sources": {
+    "pf": "https://www.gutenberg.org/cache/epub/33936/pg33936.txt",
+    "lap": "https://www.nature.com/articles/s41467-019-08987-4",
+    "sg": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3921203/",
+    "wiki": "https://en.wikipedia.org/wiki/Clever_Hans"
+  },
+  "claims": {
+    "berlin": {
+      "support": ["pf"],
+      "quote": "an exhibition which was given daily before a select company at about the noon hour in a paved courtyard surrounded by high apartment houses in the northern part of Berlin. No fee was ever taken. / BERLIN, September 12, 1904. (Commission report, Supplement II; on screen «Berlín, 1904».)"
+    },
+    "taps": {
+      "support": ["pf"],
+      "quote": "His chief mode of expression was tapping with his right forefoot."
+    },
+    "questions": {
+      "support": ["pf"],
+      "quote": "The four fundamental processes were entirely familiar to him. Common fractions he changed to decimals, and vice versa / \"If the eighth day of a month comes on Tuesday, what is the date for the following Friday?\" (Pfungst: these are examples cited from earlier observers, i.e. what Hans was reported to do.)"
+    },
+    "commission": {
+      "support": ["pf"],
+      "quote": "Signed BERLIN, September 12, 1904, by 13 names including Paul Busch (circus manager), Dr. Ludwig Heck (Director of the Zoological Garden) and Prof. C. Stumpf. / the commission--which, by the way, did not give itself this name, since it had been delegated by no one (so the video says «trece expertos», not a government commission)"
+    },
+    "notrick": {
+      "support": ["pf"],
+      "quote": "After a careful investigation they are unanimously agreed that such signs are out of the question under the conditions which were maintained during this investigation. / the undersigned are of the opinion that unintentional signs of the kind which are at present familiar, are likewise excluded."
+    },
+    "pfungst": {
+      "support": ["pf"],
+      "quote": "in all there were 49 tests in which procedure was without knowledge, and 42 in which procedure was with knowledge. (Pfungst worked with Stumpf at the Psychological Institute of the University of Berlin; the video calls him «el psicólogo Oskar Pfungst», not «profesor».)"
+    },
+    "knowledge": {
+      "support": ["pf"],
+      "quote": "In the case of the former there were 8% correct responses, whereas in the case of the latter 98% of the answers were right. / Whenever the questioner knew the solution, nearly all of the horse's answers were correct; but when the answers were unknown to the questioner, the horse's responses were, with only a few exceptions, quite unsuccessful."
+    },
+    "blinkers": {
+      "support": ["pf"],
+      "quote": "A total of 102 tests were made in which large blinders were used. In 35 of these, the experimenter certainly was \"not seen\" … Under the first of these categories 6% of Hans's answers were correct (i. e. only two)"
+    },
+    "lean": {
+      "support": ["pf"],
+      "quote": "As soon as the experimenter had given a problem to the horse, he, involuntarily, bent his head and trunk slightly forward and the horse would then put the right foot forward and begin to tap"
+    },
+    "jerk": {
+      "support": ["pf"],
+      "quote": "As soon as the desired number of taps was given, the questioner would make a slight upward jerk of the head."
+    },
+    "millimetre": {
+      "support": ["pf"],
+      "quote": "These movements seldom were pronounced enough to be compared to motion through a distance of one millimeter, in a very few cases only did they attain to the magnitude of one or two millimeters"
+    },
+    "involuntary": {
+      "support": ["pf"],
+      "quote": "These signs are minimal movements of the head on the part of the experimenter. … he, involuntarily, bent his head and trunk slightly forward / Nor did any of the laboratory subjects … discover the true nature of affairs."
+    },
+    "selfdeception": {
+      "support": ["pf"],
+      "quote": "everything would indicate that we have here not an intention to deceive the public, but a case of pure self-deception. / He is fanatic in his conviction"
+    },
+    "pfungsttoo": {
+      "support": ["pf"],
+      "quote": "I myself for some time made these involuntary movements quite unwittingly and even after I had discovered the nature of these movements … I still succeeded in giving the signs in the earlier naive involuntary manner."
+    },
+    "effect": {
+      "support": ["lap", "sg"],
+      "quote": "In psychology the reliance on such spurious correlations is typically referred to as the Clever Hans phenomenon / a clear case of 'Clever Hans' behavior."
+    },
+    "tag": {
+      "support": ["lap"],
+      "quote": "The Fisher vector classifier trained on the PASCAL VOC 2007 data set focuses on a source tag present in about one-fifth of the horse figures. Removing the tag also removes the ability to classify the picture as a horse. (Nature Communications 10:1096, online 11 March 2019. One specific older model; the paper's deep network did not do this. The video says «un programa», not «la IA».)"
+    },
+    "car": {
+      "support": ["lap"],
+      "quote": "Furthermore, inserting the tag on a car image changes the classification from car to horse. / If we take instead a correctly classified image of a Ferrari and then add to it a source tag, we observe that the FV's prediction swiftly changes from 'car' to 'horse' (drawn as a generic red car with no logo)"
+    },
+    "cannotcount": {
+      "support": ["pf"],
+      "quote": "The horse failed in his responses whenever the solution of the problem that was given him was unknown to any of those present. … Therefore he can neither count, nor read, nor solve problems in arithmetic. (Stumpf, 9 December 1904, Supplement IV)"
+    },
+    "cue": {
+      "support": ["pf"],
+      "quote": "to attend ever more closely, while tapping, to the slight changes in bodily posture with which the master unconsciously accompanied the steps in his own thought-processes, and to use these as closing signals. (Stumpf, Supplement IV) / With the exception of two persons, they all made the same involuntary movements"
+    }
+  },
+  "not_used": [
+    "Hans's fate in the First World War (unsourced in SG; not family-friendly)",
+    "Von Osten's and Hans's life dates (SG caption only)",
+    "Any claim that a government or ministry set up the commission (Stumpf: 'delegated by no one') or that the commission said Hans could think",
+    "The publication year of Pfungst's German book (1907) on screen; it appears only in the description",
+    "The laboratory experiment with 25 people where Pfungst 'played the horse' (verified; left out for time, mentioned in the description)",
+    "Detection dogs and handler beliefs (Lit et al. 2011): true, but left out of a family short",
+    "«Double-blind experiments» as a consequence (Wikipedia only)",
+    "The 2/5 + 1/2 fraction example and the Tuesday-8th calendar example (verified as reported examples; not drawn)",
+    "Carrots and bread as rewards (verified; shown only as a carrot prop, not narrated)"
+  ],
+  "dramatised": [
+    "Hans, von Osten, Pfungst, the experts and the audience are generic cartoon figures in period clothes, not likenesses. Von Osten has a white beard and a black slouch hat (Pfungst: 'His white head was covered with a black, slouch hat'); the beard is our choice.",
+    "The sum on the blackboard (3 + 5) and the tap counter are illustrative; the counter is a drawing of the tapping, not a record of a real session.",
+    "The hidden-card scene uses Pfungst's own example row (card 8: about 14 taps without knowledge, 8 with); the moment shown is our staging.",
+    "The head lift is exaggerated on screen so it can be seen and is labelled «exagerado»; the real movement was usually under a millimetre.",
+    "The experts' props (top hat, magnifying glass, keys) are cartoon shorthand for the circus manager, the zoo director and the scientists.",
+    "The 2019 program scene uses our own cartoon horse photos and a generic red car; no images from the real dataset and no brand logos."
+  ]
+}
