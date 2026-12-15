@@ -1,0 +1,163 @@
+{
+  "id": "uvas-burla",
+  "language": "es",
+  "title": "Las uvas de Nochevieja ya se comían antes de 1909",
+  "voice": {
+    "engine": "supertonic",
+    "name": "M1",
+    "speed": 1.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Dicen que las uvas de Nochevieja fueron un invento de unos agricultores.",
+      "pause": 0.5,
+      "claims": [
+        "myth1909"
+      ],
+      "speed": 1.15
+    },
+    {
+      "id": "antes",
+      "text": "¡Pero los periódicos ya hablaban de ellas quince años antes!",
+      "pause": 0.7,
+      "claims": [
+        "press1894",
+        "before1909"
+      ],
+      "speed": 1.05
+    },
+    {
+      "id": "cosecha",
+      "text": "Primera leyenda: en Alicante sobraban uvas... y las vendieron para Nochevieja.",
+      "pause": 0.5,
+      "claims": [
+        "twolegends",
+        "myth1909"
+      ],
+      "speed": 1.25
+    },
+    {
+      "id": "popular",
+      "text": "Puede que eso las hiciera populares... pero no las inventó.",
+      "pause": 0.7,
+      "claims": [
+        "spread",
+        "before1909"
+      ],
+      "speed": 1.1
+    },
+    {
+      "id": "burla",
+      "text": "Segunda leyenda: se cuenta que unos madrileños comieron uvas en la Puerta del Sol... para burlarse de los ricos.",
+      "pause": 0.6,
+      "claims": [
+        "twolegends",
+        "burla"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "pruebas",
+      "text": "Bonita historia... pero no hay pruebas.",
+      "pause": 0.7,
+      "claims": [
+        "noproof"
+      ],
+      "speed": 1.05
+    },
+    {
+      "id": "papel",
+      "text": "Lo que sí hay... son periódicos.",
+      "pause": 0.4,
+      "claims": [
+        "press1894"
+      ],
+      "speed": 1.05
+    },
+    {
+      "id": "prensa",
+      "text": "Según la prensa de la época, en Madrid ya se comían uvas con las campanadas.",
+      "pause": 0.5,
+      "claims": [
+        "press1894"
+      ],
+      "speed": 1.25
+    },
+    {
+      "id": "ministros",
+      "text": "¡Hasta los ministros, con uvas... y champán!",
+      "pause": 0.6,
+      "claims": [
+        "ministers"
+      ],
+      "speed": 1.1
+    },
+    {
+      "id": "francia",
+      "text": "¿Y de dónde decían que venía la costumbre? ¡De Francia!",
+      "pause": 0.7,
+      "claims": [
+        "france"
+      ],
+      "speed": 1.1
+    },
+    {
+      "id": "suerte",
+      "text": "Y en los anuncios ya las llamaban «uvas de la suerte».",
+      "pause": 0.5,
+      "claims": [
+        "luck1898"
+      ],
+      "speed": 1.25
+    },
+    {
+      "id": "gente",
+      "text": "Primero fue cosa de gente bien. Luego, de todo el mundo.",
+      "pause": 0.6,
+      "claims": [
+        "wellofffirst",
+        "spread",
+        "clock"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "tele",
+      "text": "Después vinieron la radio... y la tele.",
+      "pause": 0.5,
+      "claims": [
+        "clock",
+        "radio",
+        "tv"
+      ],
+      "speed": 1.15
+    },
+    {
+      "id": "final",
+      "text": "Ni truco, ni burla demostrada: una moda de gente bien... que hoy nos comemos todos.",
+      "pause": 0.5,
+      "claims": [
+        "before1909",
+        "noproof",
+        "wellofffirst",
+        "spread"
+      ],
+      "speed": 1.05
+    }
+  ],
+  "description": "Se suele contar que las doce uvas de Nochevieja nacieron en 1909, cuando los agricultores de Alicante tuvieron una cosecha enorme y quisieron vender las uvas que sobraban. Otra versión dice que en 1882 unos madrileños fueron a la Puerta del Sol a comer uvas con las campanadas para burlarse de las familias ricas, que las tomaban con champán. La primera puede explicar por qué la costumbre se hizo más popular a principios del siglo XX, pero no su origen. De la segunda no hemos encontrado ningún documento de la época: ni el bando municipal ni una noticia de 1882. La contamos como leyenda.\n\nLo que sí hay son periódicos. Según la prensa de Madrid citada por varias fuentes, ya en enero de 1894 se hablaba de familias que comían las uvas al oír la primera campanada de las doce, y uno de esos artículos decía que la costumbre venía de Francia. En la Nochevieja de 1895 los ministros recibieron el año comiendo uvas, y en 1898 ya se anunciaban las «uvas de la suerte». Primero fue cosa de casas acomodadas; hacia 1916 la Puerta del Sol ya se llenaba para tomar las uvas con el reloj, inaugurado en 1866. Sus campanadas se oyeron por la radio desde 1933 y se vieron por televisión por primera vez en 1962.\n\nFuentes: Archivos de la Comunidad de Madrid (El reloj de la Puerta del Sol), RTVE, Wikipedia («Doce uvas» y «Twelve Grapes», por las referencias exactas a la prensa de 1894 a 1896), The Diplomat in Spain, Directo al Paladar, La Vanguardia y Qué!. No hemos podido abrir los periódicos originales de la Hemeroteca Digital de la Biblioteca Nacional: las citas de la prensa de la época son de segunda mano. Voz generada por ordenador. Dibujos y animación propios: el reloj, la plaza, los periódicos y los personajes son genéricos, sin marcas ni retratos.",
+  "hashtags": [
+    "nochevieja",
+    "uvas",
+    "campanadas",
+    "historia"
+  ],
+  "cover": {
+    "t": 7.9,
+    "lines": [
+      "LAS UVAS",
+      "NO SON DE 1909"
+    ]
+  }
+}

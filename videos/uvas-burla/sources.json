@@ -1,0 +1,76 @@
+{
+  "consulted": "2026-12-15",
+  "verification": "From videos/uvas-burla/research.md. Web quotes were checked verbatim against raw page text (curl + tag stripping) or the PDF (pdftotext), except where research.md says otherwise. No 19th-century newspaper scan was read: the BNE Hemeroteca Digital, bne.es and prensahistorica.mcu.es returned HTTP 403. Every 1894-1898 press item is therefore second-hand, quoted inside Wikipedia (which cites exact issues and pages) or press articles; the video says «según la prensa de la época» / «los periódicos ya hablaban» and shows no newspaper quote on screen, only our own invented mastheads, dates and the label «uvas de la suerte». The 1909 Alicante surplus is presented as a popular story («Dicen que...») that may explain the spread but not the origin. The 1882 «burla» is presented as a legend («se cuenta que...», «LEYENDA», «¿1882?») followed by «no hay pruebas»: no 1882 bando or newspaper was found. Left out: Abascal's name and the amount of his fee, «1892», «por primera vez en 1909», the host of the 1895 dinner, the name of the inventor of bagged grapes, Isabel II and the clock, National Geographic, the 1920 crowd anecdote and Latin America (time).",
+  "sources": {
+    "arcm": "https://www.comunidad.madrid/archivos/images/ACTIVIDADES/DESCUBRE/RELOJ_PUERTASOL_BIS/EL_RELOJ.pdf",
+    "rtve": "https://www.rtve.es/rtve/20201226/campanadas-campanadas-tve/1992566.shtml",
+    "wikies": "https://es.wikipedia.org/wiki/Doce_uvas",
+    "wikien": "https://en.wikipedia.org/wiki/Twelve_Grapes",
+    "wikiabascal": "https://es.wikipedia.org/wiki/Jos%C3%A9_Abascal_y_Carredano",
+    "diplo": "https://thediplomatinspain.com/en/2025/12/31/twelve-grapes-history-between-aristocratic-snobbery-and-popular-satire/",
+    "dap": "https://www.directoalpaladar.com/cultura-gastronomica/las-uvas-de-nochevieja-el-origen-de-la-tradicion",
+    "lv": "https://www.lavanguardia.com/cultura/20201231/6158843/origen-revolucionario-uvas-puerta-del-sol-madrid.html",
+    "que": "https://www.que.es/2026/12/03/nochevieja-uvas-origen-burla/",
+    "bne1894a": "https://hemerotecadigital.bne.es/issue.vm?id=0000175619",
+    "bne1894b": "http://hemerotecadigital.bne.es/issue.vm?id=0003166514",
+    "bne1896": "http://hemerotecadigital.bne.es/issue.vm?id=0000410738"
+  },
+  "claims": {
+    "myth1909": {
+      "support": ["dap", "arcm", "wikies"],
+      "quote": "[DAP] «La historia más extendida cuenta que fue en 1909 cuando los agricultores alicantinos y murcianos, deseosos de colocar un excedente en la producción de uvas debido a una buena cosecha, promovieron el consumo de uvas en Nochevieja» / [ARCM] «Al parecer, la iniciativa vino provocada por los cosecheros de uvas con el fin de dar salida a la excepcional cosecha que se había producido ese año.» / [WIKIES] «Otra teoría es que en 1909 los agricultores de Alicante, encontrándose en ese año con excedente de uva [...] lograron popularizar la costumbre». The video states it only as what people say («Dicen que...», «LEYENDA 1»). No primary 1909 document was found."
+    },
+    "press1894": {
+      "support": ["wikies", "diplo", "bne1894a", "bne1894b"],
+      "quote": "Second-hand (BNE scans not opened, HTTP 403). [WIKIES] cites El Correo Militar, 2 Jan 1894, no. 5.450, p. 2: «La imperecedera costumbre de comer las uvas al oír sonar la primera campanada de las doce, tenía reunidas en fraternal coloquio á infinidad de familias» and El Imparcial, 1 Jan 1894 (reprinted in El Siglo Futuro, 2 Jan 1894, p. 2), «Las uvas bienhechoras». [DIPLO] gives the same 1894 article in English. Narration: «según la prensa de la época, en Madrid ya se comían uvas con las campanadas»; «los periódicos ya hablaban de ellas». Screen: 1894 on our own invented newspaper; no quote."
+    },
+    "before1909": {
+      "support": ["wikies", "diplo", "wikien", "dap"],
+      "quote": "1909 − 1894 = 15 («quince años antes»). The 1894-1898 items in press1894, ministers and luck1898 all predate 1909, so the 1909 surplus cannot be the origin. research.md: «Puede que 1909 las hiciera populares, pero no las inventó» is the recommended fair line."
+    },
+    "twolegends": {
+      "support": ["que", "wikies", "dap"],
+      "quote": "[QUE] title: «Las 12 uvas de Nochevieja no nacieron como crees: hay dos versiones y una es una burla». [WIKIES] and [DAP] tell both the 1909 surplus and the burla in Sol. «Leyendas» is our word for two popular accounts without a primary source."
+    },
+    "burla": {
+      "support": ["wikies", "diplo", "lv", "que"],
+      "quote": "[WIKIES] «provocó que un grupo de madrileños decidieran ironizar la costumbre burguesa, acudiendo a la Puerta del Sol a tomar las uvas al son de las campanadas.» [DIPLO] «some few people from Madrid decided to organize a burlesque act in the Puerta del Sol». Told in the video only as «se cuenta que...» under a «LEYENDA» label with «¿1882?»; the fee, its amount and the mayor's name are not used (sources disagree: «un duro», «a penny», «cinco pesetas»; 1882 or 1892)."
+    },
+    "noproof": {
+      "support": ["wikies", "lv", "wikiabascal", "que"],
+      "quote": "[WIKIES] sources the burla only to a personal website and a hotel page; it cites no 1882 newspaper or bando. [QUE] «El año 1882 es el de la primera mención escrita de este gesto» gives no source. [LV] dates it to 1892, impossible for Abascal ([WIKIABASCAL] «alcalde de Madrid entre 1881-83 y 1885-89»; «Falleció en Madrid el 19 de febrero de 1890»). research.md: nobody it could read shows an 1882 document. «No hay pruebas» means: no document from the time has been shown by the sources we read. Not a search of the 1882-83 press (BNE blocked)."
+    },
+    "ministers": {
+      "support": ["wikien", "diplo", "bne1896"],
+      "quote": "Second-hand. [WIKIEN] cites La Correspondencia de España, 1 Jan 1896, no. 13.844, p. 3: «A las doce en punto de la noche saludaron los ministros la entrada del nuevo año comiendo ricas uvas ...» / [DIPLO] «eating rich grapes and drinking champagne». No minister is named. Screen: our own newspaper dated «1 ENERO 1896»."
+    },
+    "france": {
+      "support": ["wikies", "diplo", "bne1894a"],
+      "quote": "Second-hand. [WIKIES] El Imparcial, 1 Jan 1894, «Las uvas bienhechoras»: the custom is «importada de Francia, pero ha adquirido entre nosotros carta de naturaleza». Narration says «¿de dónde decían que venía? ¡De Francia!»: what the paper claimed, not a proven origin. No quote on screen."
+    },
+    "luck1898": {
+      "support": ["dap"],
+      "quote": "[DAP] El Imparcial, 29 Dec 1898: an advert for «Las uvas de la suerte»; the society column mentions «el lunch con las uvas de la suerte». Paraphrase plus quoted phrase, no page given. Screen: our own poster «UVAS DE LA SUERTE · 1898», not a copy of the advert."
+    },
+    "wellofffirst": {
+      "support": ["wikien", "diplo", "dap", "wikies"],
+      "quote": "research.md: «primero, cosa de gente bien; luego, de todos» is supported: the 1894-1898 press describes well-off homes, ministers and an aristocratic lunch ([DAP] «en casa de los Condes de Romanones»); [WIKIES] cites Nuevo Mundo, 2 Jan 1908, p. 21, for the lower classes adopting a custom they had first mocked (unread). The video does not claim anyone was excluded."
+    },
+    "spread": {
+      "support": ["arcm", "wikies"],
+      "quote": "[ARCM] «en 1916 ya estaba establecida entre madrileños y visitantes la costumbre de acudir a la Puerta del Sol a escuchar las 12 campanadas y comer las uvas de la suerte». «Puede que eso las hiciera populares» is hedged: research.md rates medium that grapes became much more popular in the 1900s-1910s. «Hoy nos comemos todos» is an everyday phrase, not a measured figure."
+    },
+    "clock": {
+      "support": ["arcm"],
+      "quote": "[ARCM] the old clock «funcionaba defectuosamente, siendo desmontado y sustituido por el reloj de Losada, que se inaugura el 19 de noviembre de 1866.» Screen: «reloj: 1866» on our generic clock tower (not a drawing of the real building)."
+    },
+    "radio": {
+      "support": ["arcm"],
+      "quote": "[ARCM] «en 1933, se instaló un micrófono en la cúpula de la torreta para retransmitir a través de la radio el sonido de las campanas»."
+    },
+    "tv": {
+      "support": ["arcm", "rtve"],
+      "quote": "[ARCM] «las primeras campanadas que se televisaron fueron las de diciembre de 1962.» / [RTVE] «Y las primeras campanadas televisadas fueron las de 1962». The TV set is a generic 1960s set with no logo."
+    }
+  }
+}
