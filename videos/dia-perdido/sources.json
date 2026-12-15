@@ -1,0 +1,114 @@
+{
+  "consulted": "2026-12-15",
+  "verification": "Quotes checked verbatim against raw page text (curl + tag stripping) in research.md. Primary texts were read only in English translation (Stanley 1874, Robertson 1906; Martyr in the Lok 1612 and Eden 1555 translations, read only as quoted on van Gent's page). The weekday cross-check (10 July 1522, Julian, was a Thursday) is our own calculation. See research.md.",
+  "sources": {
+    "pigS": "https://www.gutenberg.org/cache/epub/74723/pg74723.txt",
+    "pigR": "https://gutenberg.org/ebooks/47927.txt.utf-8",
+    "vangent": "https://webspace.science.uu.nl/~gent0113/idl/idl_discovery.htm",
+    "rie": "https://www.realinstitutoelcano.org/sobre-elcano/el-instituto/juan-sebastian-de-elcano/",
+    "noaa": "https://oceanservice.noaa.gov/facts/international-date-line.html",
+    "verne": "https://www.gutenberg.org/cache/epub/103/pg103.txt"
+  },
+  "claims": {
+    "first": {
+      "support": ["rie", "pigS"],
+      "quote": "la primera vuelta al mundo de la que se tenga constancia documental / At last, when it pleased Heaven, on Saturday the 6th of September of the year 1522, we entered the bay of San Lucar"
+    },
+    "lostday": {
+      "support": ["pigS", "vangent"],
+      "quote": "they were told by the Portuguese inhabitants of the island that it was Thursday, which was a great cause of wondering to us, since with us it was only Wednesday / Whereupō they say that in that wandring course, they lost one day, in that space of 3 yeeres. (Martyr, Lok 1612, as quoted on van Gent)"
+    },
+    "fleet": {
+      "support": ["pigS", "rie"],
+      "quote": "the emperor gave him a fleet of five ships / la expedición llegaba a Sanlúcar de Barrameda el 6 de septiembre de 1522 … con una única nave, la Nao Victoria. (Departure year 1519 per research.md item 1; the video gives no starting crew number.)"
+    },
+    "returned": {
+      "support": ["rie", "pigS"],
+      "quote": "con 18 famélicos y tambaleantes marinos … y con una única nave, la Nao Victoria, cargada de especias / we were reduced to only eighteen"
+    },
+    "elcano": {
+      "support": ["rie"],
+      "quote": "Juan Sebastián de Elcano commanded the Victoria on the return (research.md, 'Use with care': Elcano's role). The video does not show him writing the diary and does not credit the voyage to him alone."
+    },
+    "capeverde": {
+      "support": ["pigS", "pigR"],
+      "quote": "Constrained by extreme necessity, we decided on touching at the Cape Verde Islands, and on Wednesday the 9th of July, we touched at one of those islands named St. James's."
+    },
+    "asked": {
+      "support": ["pigS", "pigR"],
+      "quote": "In order to see whether we had kept an exact account of the days, we charged those who went ashore to ask what day of the week it was / We charged our men when they went ashore in the boat to ask what day it was"
+    },
+    "thursday": {
+      "support": ["pigS", "pigR"],
+      "quote": "they were told by the Portuguese inhabitants of the island that it was Thursday, which was a great cause of wondering to us, since with us it was only Wednesday / they told us that it was Thursday with the Portuguese. We were greatly surprised for it was Wednesday with us. (Albo's log, in pigS: 'and this day was Wednesday, and they reckoned this day as Thursday'.)"
+    },
+    "diary": {
+      "support": ["pigS", "pigR"],
+      "quote": "I was more surprised than the others, since having always been in good health, I had every day, without intermission, written down the day that was current / for as I had always kept well, I had set down every day without any interruption"
+    },
+    "pilot": {
+      "support": ["pigS", "pigR"],
+      "quote": "Albo (pilot's log, in pigS): 'and this day was Wednesday, and they reckoned this day as Thursday, and so I believe that we had made a mistake of a day' / pigR note 639: 'That day was Wednesday, but they [i.e., the Portuguese] maintained that it was Thursday.' (Shown on screen as a second witness: the pilot's log also said Wednesday.)"
+    },
+    "martyr": {
+      "support": ["vangent"],
+      "quote": "my friends, remember ye yeere following after your departure (which was 1520) was leape yeere, least peraduenture you were deceiued thereby. (Martyr, Lok 1612, as quoted on van Gent. Martyr's retelling: the narration says «según el cronista Pedro Mártir».)"
+    },
+    "leap": {
+      "support": ["vangent"],
+      "quote": "They affirmed, that they gaue … February 29 dayes that yeere, and forgot not the leape yeere"
+    },
+    "noerror": {
+      "support": ["pigS", "vangent"],
+      "quote": "But we were afterwards advised that there was no error on our part, since as we had always sailed towards the west, following the course of the sun, and had returned to the same place, we must have gained twenty-four hours, as is clear to any one who reflects upon it."
+    },
+    "west": {
+      "support": ["pigS", "vangent"],
+      "quote": "as we had always sailed towards the west, following the course of the sun / hauinge followed the Sunne, they had euery day longer, according to the quantity of the way they made (Contarini, via Martyr, as quoted on van Gent)"
+    },
+    "later": {
+      "support": ["vangent", "verne"],
+      "quote": "having lost daylight constantly because the sun kept rising later (Carletti, a later westward voyager, as quoted on van Gent) / hauinge followed the Sunne, they had euery day longer"
+    },
+    "fourmin": {
+      "support": ["verne"],
+      "quote": "the days therefore diminished for him as many times four minutes as he crossed degrees in this direction. There are three hundred and sixty degrees on the circumference of the earth; and these three hundred and sixty degrees, multiplied by four minutes, gives precisely twenty-four hours. (Verne states it for eastward travel; westward the sign is reversed. Shown on screen as «4 minutos por grado».)"
+    },
+    "onefewer": {
+      "support": ["vangent", "pigS"],
+      "quote": "wherefore hauinge perfited the Circle, which the Sunne performeth in 24. howers towards the West, it cōsumed & spent one whole day, therefore it had fewer days by one, then they who for that space of time, kept one certaine place of aboade."
+    },
+    "dateline": {
+      "support": ["noaa"],
+      "quote": "passes through the mid-Pacific Ocean and roughly follows a 180 degrees longitude north-south line on the Earth / Cross to the west and it's one day later; cross back and you've 'gone back in time.'"
+    },
+    "verne": {
+      "support": ["verne"],
+      "quote": "Phileas Fogg had, without suspecting it, gained one day on his journey, and this merely because he had travelled constantly _eastward;_ he would, on the contrary, have lost a day had he gone in the opposite direction, that is, _westward_."
+    }
+  },
+  "not_used": [
+    "Any starting crew number (sources give 230 to 285); the description says only that 18 men came back",
+    "Any arrival date in Sanlúcar or Seville (sources give 6, 7 or 8 September); the video says «septiembre de 1522» only in the description",
+    "A year for the date line (NOAA says 1884, but that conference fixed the prime meridian and the line has no legal status)",
+    "Who died and how, including Magellan's death; the description says only that he did not come back",
+    "The 13 men held at Cape Verde and the cover story told to the Portuguese (true per Pigafetta; left out)",
+    "Pigafetta's phrase «gained twenty-four hours»: the video says «un día de menos» / «un amanecer menos» to avoid confusion",
+    "The Philippines skipping 31 December 1844 (scholarly secondary source only; kept for another video)",
+    "Contarini by name as the one who explained it (left out for time)",
+    "Any reaction by the emperor (no source read says so)",
+    "The publication year of Verne's novel (from memory only, not checked)",
+    "The mismatched «June 10 vs 9» version in a secondary source (wrong month)"
+  ],
+  "dramatised": [
+    "Pigafetta, Elcano, the Portuguese islander, Pedro Mártir and the sailors are generic early-16th-century cartoon figures, not likenesses. Elcano is shown at the helm, never writing; the diary is Pigafetta's.",
+    "Phileas Fogg is our own top-hat cartoon, not based on any film or illustration.",
+    "The nao Victoria is a simplified cartoon carrack; rigging, flags and proportions are not historical.",
+    "The globe is a simplified map seen from above the North Pole, not to scale; the ship's route is drawn as a plain westward circle, not the real route.",
+    "The sun has a cartoon face and is shown 'running' west; this illustrates the Earth's rotation, it is not literal.",
+    "The sunrise tallies («En casa» / «En el barco») are illustrative: a few suns stand for about three years of days, and only the difference of one is meant literally.",
+    "The diary and log pages show «miércoles» in Spanish as our illustration; the originals are in Italian and Spanish and were not read.",
+    "The 'que dia es hoy' question and «¡Jueves!» are our dramatisation of Pigafetta's account (the men asked ashore what day of the week it was).",
+    "The date-line scene uses a modern cartoon plane flying west, where the calendar moves one day forward, per NOAA."
+  ]
+}

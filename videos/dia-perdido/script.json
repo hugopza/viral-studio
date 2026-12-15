@@ -1,0 +1,135 @@
+{
+  "id": "dia-perdido",
+  "language": "es",
+  "title": "Primera vuelta al mundo: volvieron con un día de menos",
+  "voice": {
+    "engine": "supertonic",
+    "name": "M1",
+    "speed": 1.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Dieron la primera vuelta al mundo... ¡y volvieron con un día de menos!",
+      "pause": 0.6,
+      "claims": [
+        "first",
+        "lostday"
+      ],
+      "speed": 1.15
+    },
+    {
+      "id": "barcos",
+      "text": "Salieron cinco barcos. Tres años después volvió uno: la nao Victoria, con Elcano al mando.",
+      "pause": 0.45,
+      "claims": [
+        "fleet",
+        "returned",
+        "elcano"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "caboverde",
+      "text": "De camino a casa, llegan a Cabo Verde y preguntan: ¿qué día es?",
+      "pause": 0.6,
+      "claims": [
+        "capeverde",
+        "asked"
+      ],
+      "speed": 1.15
+    },
+    {
+      "id": "jueves",
+      "text": "«Jueves», les dicen. ¡Pero en el barco era miércoles!",
+      "pause": 0.55,
+      "claims": [
+        "thursday"
+      ],
+      "speed": 1.1
+    },
+    {
+      "id": "pigafetta",
+      "text": "Y Pigafetta había apuntado todos los días, sin saltarse ni uno.",
+      "pause": 0.5,
+      "claims": [
+        "diary",
+        "pilot"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "bisiesto",
+      "text": "Según el cronista Pedro Mártir, les preguntaron: ¿y el año bisiesto? ¡Sí, lo habían contado!",
+      "pause": 0.7,
+      "claims": [
+        "martyr",
+        "leap"
+      ],
+      "speed": 1.15
+    },
+    {
+      "id": "error",
+      "text": "No era un error. ¡Iban persiguiendo al sol!",
+      "pause": 0.4,
+      "claims": [
+        "noerror",
+        "west"
+      ],
+      "speed": 1.1
+    },
+    {
+      "id": "tarde",
+      "text": "Navegando hacia el oeste, cada amanecer les llegaba un poquito más tarde.",
+      "pause": 0.7,
+      "claims": [
+        "later",
+        "fourmin"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "menos",
+      "text": "Y al dar la vuelta entera... vieron un amanecer menos que los que se quedaron en casa.",
+      "pause": 0.7,
+      "claims": [
+        "onefewer"
+      ],
+      "speed": 1.05
+    },
+    {
+      "id": "linea",
+      "text": "Hoy hay una línea en el Pacífico: al cruzarla, el calendario salta un día.",
+      "pause": 0.6,
+      "claims": [
+        "dateline"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "verne",
+      "text": "Siglos después, Julio Verne le dio la vuelta: su Phileas Fogg viajó hacia el este...",
+      "pause": 0.65,
+      "claims": [
+        "verne"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "final",
+      "text": "¡y ganó su apuesta gracias a un día que no sabía que tenía!",
+      "pause": 0.5,
+      "claims": [
+        "verne"
+      ],
+      "speed": 1.05
+    }
+  ],
+  "description": "En 1519 salieron de España cinco barcos para dar la vuelta al mundo. Tres años después, en septiembre de 1522, solo volvió uno, la nao Victoria, con dieciocho hombres y Juan Sebastián Elcano al mando. Fue la primera vuelta al mundo de la que hay constancia. Magallanes, que había empezado la expedición, no volvió.\n\nEn julio de 1522, de camino a casa, pararon en la isla de Santiago, en Cabo Verde, y mandaron a tierra a preguntar qué día de la semana era. Los portugueses de la isla dijeron que jueves. Pero en el barco era miércoles: así lo decía el cuaderno del piloto, Francisco Albo, y así lo decía el diario de Pigafetta, que había apuntado todos los días sin saltarse ninguno. Según el cronista Pedro Mártir, en España les preguntaron si se habían olvidado del año bisiesto de 1520, y respondieron que no: habían contado el 29 de febrero.\n\nNo fue un error. Navegando siempre hacia el oeste, siguiendo al sol, cada día a bordo duraba un poco más, y cada amanecer les llegaba un poco más tarde: unos cuatro minutos por cada grado de longitud. Al completar los 360 grados, eso suma 24 horas justas, así que vieron un amanecer menos que quienes se quedaron en casa. Hoy hay una línea en mitad del Pacífico, la línea de cambio de fecha, donde el calendario salta un día. Siglos después, Julio Verne usó el mismo efecto al revés en «La vuelta al mundo en 80 días»: Phileas Fogg viajó hacia el este, ganó un día sin darse cuenta y, gracias a él, ganó su apuesta.\n\nVoz generada por ordenador. Dibujos y animación propios: los personajes históricos son figuras genéricas de época, no retratos, y el mapa está simplificado. Las citas de época se leyeron en traducciones al inglés.",
+  "hashtags": [
+    "vueltaalmundo",
+    "elcano",
+    "historia",
+    "curiosidades"
+  ]
+}
