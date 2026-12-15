@@ -5,6 +5,7 @@ and youtube_token.json (written after the owner signs in once in the browser).
 Every upload is recorded in output/<id>/youtube.json so a retry never uploads the same video twice.
 """
 import json
+from urllib.parse import urlparse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -35,11 +36,20 @@ def metadata(video: str) -> dict:
     vdir = ROOT / "videos" / video
     script = json.loads((vdir / "script.json").read_text("utf8"))
     src = json.loads((vdir / "sources.json").read_text("utf8"))
-    urls = list(dict.fromkeys(src["sources"].values()))
-    desc = [script["lines"][0]["text"], "", "Fuentes:", *urls, "",
-            f"Animación hecha con código. Voz narradora generada por IA ({ENGINES.get(script['voice']['engine'], script['voice']['engine'])}).", "", "#Shorts #curiosidades #ciencia #historia"]
+    if not script.get("description"):
+        raise SystemExit(f"videos/{video}/script.json has no 'description': write one about the video before uploading.")
+    names = {"nps.gov": "National Park Service (EE. UU.)", "historylink.org": "HistoryLink", "sciencedaily.com": "ScienceDaily",
+             "cordis.europa.eu": "CORDIS (Comisión Europea)", "nationalgeographic.com": "National Geographic", "nbcnews.com": "NBC News",
+             "nobelprize.org": "Fundación Nobel", "aps.org": "American Physical Society", "nasa.gov": "NASA"}
+    hosts = [urlparse(u).netloc.removeprefix("www.") for u in src["sources"].values()]
+    def label(h):
+        return next((n for k, n in names.items() if h == k or h.endswith("." + k)), h)
+    cited = list(dict.fromkeys(label(h) for h in hosts if "wikipedia" not in h))
+    tags = " ".join("#" + t for t in script.get("hashtags", ["curiosidades"])) + " #Shorts"
+    desc = [script["description"], "", "📚 Fuentes: " + ", ".join(cited) + ".",
+            f"🎙️ Animación hecha con código. Voz narradora generada por IA ({ENGINES.get(script['voice']['engine'], script['voice']['engine'])}).", "", tags]
     title = script["title"]
-    return {"snippet": {"title": title[:100], "description": "\n".join(desc)[:5000], "tags": ["curiosidades", "shorts", "animación"],
+    return {"snippet": {"title": title[:100], "description": "\n".join(desc)[:5000], "tags": list(dict.fromkeys(script.get("hashtags", []) + ["curiosidades", "animación"])),
                         "categoryId": "27", "defaultLanguage": "es", "defaultAudioLanguage": "es"},
             "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False}}
 
