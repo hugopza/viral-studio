@@ -1,0 +1,97 @@
+{
+  "consulted": "2026-12-15",
+  "verification": "From videos/reyes-sin-numero/research.md. Quotes marked «Verbatim: yes» there were checked against raw page or PDF text (curl + tag stripping or pdftotext). Not re-fetched for this file, except dle.rae.es/rey, fetched with curl and tag-stripped on 2026-12-16 for the closing line. Britannica and Wikipedia were not readable and are not used. No artwork (Ravenna, catacombs, Getty works, Cologne shrine) was looked at as an image; none is shown or traced.",
+  "sources": {
+    "rva_mt2": "https://www.biblegateway.com/passage/?search=Mateo%202%3A1-12&version=RVA",
+    "rva_ps_is": "https://www.biblegateway.com/passage/?search=Salmos%2072%3A10-11%3BIsa%C3%ADas%2060%3A3-6&version=RVA",
+    "vat_mt2": "https://www.vatican.va/archive/ESL0506/__PUC.HTM",
+    "dom": "https://www.koelner-dom.de/die-heiligen-drei-konige",
+    "getty": "https://www.getty.edu/art/exhibitions/balthazar/downloads/balthazar_gallery_text.pdf",
+    "getty_page": "https://www.getty.edu/art/exhibitions/balthazar/",
+    "mer_rav": "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/176650",
+    "metzger": "https://www.gwern.net/doc/history/1980-metzger.pdf",
+    "tert_lat": "https://www.thelatinlibrary.com/tertullian/tertullian.marcionem3.shtml",
+    "tert_evans": "https://www.tertullian.org/articles/evans_marc/evans_marc_08book3_eng.htm",
+    "ce_1910": "https://www.newadvent.org/cathen/09527a.htm",
+    "rae_rey": "https://dle.rae.es/rey"
+  },
+  "claims": {
+    "magos": {
+      "support": ["rva_mt2", "vat_mt2"],
+      "quote": "[RVA-MT2] Mt 2:1 «he aquí unos magos vinieron del oriente á Jerusalem». [VAT-MT2] «unos magos de Oriente se presentaron en Jerusalén». Narration: «El Evangelio de Mateo solo habla de \"unos magos\" de Oriente». On screen we retype RVA 1909 only (public domain); the Vatican text (copyrighted) is not shown."
+    },
+    "nonumber": {
+      "support": ["rva_mt2", "dom", "ce_1910", "getty"],
+      "quote": "[DOM] «Weder wird ihre Zahl erwähnt noch werden sie als Könige bezeichnet.» [CE-1910] «The Gospel narrative omits to mention the number of the Magi». [GETTY] «The Bible does not specify the number or names of the magi». Checked in Mt 2:1-12 (RVA and VAT): no number. Hook says «La Biblia nunca dice que los Reyes Magos fueran tres»: the only account of the magi in the Bible is Mt 2, and Getty states it for «the Bible»."
+    },
+    "nonames": {
+      "support": ["rva_mt2", "getty"],
+      "quote": "[GETTY] «The Bible does not specify the number or names of the magi». Mt 2:1-12 gives no names."
+    },
+    "nokings": {
+      "support": ["rva_mt2", "dom"],
+      "quote": "[DOM] «noch werden sie als Könige bezeichnet». In Mt 2:1-12 the word «rey» is used only for Herodes and for the child («el Rey de los Judíos»). Narration: «¡ni siquiera los llama reyes!»."
+    },
+    "gifts": {
+      "support": ["rva_mt2"],
+      "quote": "[RVA-MT2] Mt 2:11 «le ofrecieron dones, oro, é incienso y mirra.»"
+    },
+    "three": {
+      "support": ["dom", "ce_1910", "metzger", "getty"],
+      "quote": "[DOM] «Erst an der Wende vom zweiten zum dritten Jahrhundert nach Christus schließt man aufgrund der kostbaren, geradezu königlichen Gaben auf ihre Dreizahl.» [CE-1910] «Some Fathers speak of three Magi; they are very likely influenced by the number of gifts.» [METZGER] «(probably because Matthew mentions that they presented three gifts)». [GETTY] «they came to be known as three kings because of the number and richness of their gifts». Narration: «Tres regalos... ¡pues tres magos!»; on screen «hacia el año 200». Origen is not named (not read)."
+    },
+    "twelve": {
+      "support": ["ce_1910", "metzger"],
+      "quote": "[CE-1910] «In the Orient, tradition favours twelve.» [METZGER] «that they were twelve in number was also rather widely held in the East, particularly in Syria.» Narration: «en Oriente, otra tradición contaba... ¡doce!»."
+    },
+    "tertullian": {
+      "support": ["tert_lat", "tert_evans", "dom", "ce_1910"],
+      "quote": "[TERT-LAT] Adv. Marc. III.13.8 «Reges Arabum et Saba munera offerent illi. Nam et Magos reges habuit fere oriens». [TERT-EVANS] footnote: «Tertullian is the earliest writer to say that the Magi were kings». [CE-1910] reads «fere reges» as «wellnigh kings». [DOM] «Etwa zeitgleich werden sie erstmals als Könige bezeichnet.» Because «fere» is read two ways, the narration says only «los relacionó con un salmo», not «dijo que eran reyes». On screen: «Tertuliano · hacia el año 200»."
+    },
+    "psalm": {
+      "support": ["rva_ps_is", "tert_lat"],
+      "quote": "[RVA-PS-IS] Sal 72:10 «Los reyes de Tharsis y de las islas traerán presentes: Los reyes de Sheba y de Seba ofrecerán dones.» Narration quotes it shortened: «Los reyes... ofrecerán dones». Tertullian quotes this verse right before the magi sentence [TERT-LAT]."
+    },
+    "camels": {
+      "support": ["rva_mt2", "rva_ps_is"],
+      "quote": "[RVA-PS-IS] Is 60:6 «Multitud de camellos te cubrirá, dromedarios de Madián y de Epha». Mt 2:1-12 mentions no camels. This is our own comparison of the two texts; we do not claim artists took the camels from Isaiah. Narration: «Tampoco salen en Mateo... ¡salen en Isaías!»."
+    },
+    "names": {
+      "support": ["metzger", "dom"],
+      "quote": "[METZGER] «The earliest literary reference to the names of the Magi occurs in what is generally called the Excerpta Latina Barbari. [...] drawn up by an Alexandrian Christian who lived, it seems, in the sixth century»; names there: «Bithisarea Melchior Gathaspa». [DOM] «Um 500 werden erstmals die Namen Caspar, Melchior und Balthasar genannt.» Narration: «aparecen escritos unos quinientos años después»; on screen «siglo VI» and the chronicle's spelling. The Ravenna mosaic is not named or dated in the video (its captions may be later: Metzger citing Kehrer)."
+    },
+    "balthazar": {
+      "support": ["getty", "getty_page"],
+      "quote": "[GETTY] «by the late fifteenth century Balthazar was often depicted as a young Black African ruler bearing the gift of myrrh. Before that time, all three kings were traditionally shown as White»; «Such racialized images of the figure became common in Europe only around the end of the fifteenth century.» Narration: «pintar a Baltasar como un rey negro se hizo habitual a finales del siglo quince»; on screen «finales del siglo XV»."
+    },
+    "cologne": {
+      "support": ["dom"],
+      "quote": "[DOM] «Der Weg, den Rainald von Dassel 1164 mit den Gebeinen der Heiligen Drei Könige genommen hat»; «Seit über 850 Jahren werden im Kölner Dom die Reliquien jener biblischen Magier verehrt». Narration: «En Colonia se veneran unos restos como los suyos... desde hace más de ocho siglos»; on screen «1164». We take no position on authenticity; the chest is our own generic design, not the Dreikönigenschrein."
+    },
+    "tradition": {
+      "support": ["dom", "getty", "metzger"],
+      "quote": "Summary of the dated steps above: three c. 200 [DOM], kings c. 200 [DOM, TERT-EVANS], names c. 500-570 [METZGER, DOM], ages and continents 13th-14th c. [DOM], Black Balthazar late 15th c. [GETTY]. Metzger's chapter subtitle: «A Study in the Growth of Christian Tradition». Narration: «Todo lo demás lo fue sumando la tradición, siglo a siglo» (everything beyond Mt 2 listed above)."
+    },
+    "reyesday": {
+      "support": ["rae_rey"],
+      "quote": "[RAE-REY] sense 5: «Reyes. m. pl. Festividad que celebra la Iglesia católica el día 6 de enero, en conmemoración de la adoración de los Reyes Magos. En Reyes recibí muchos regalos.» Fetched with curl 2026-12-16. Narration: «Y cada seis de enero... ¡siguen trayendo regalos!» (a warm close about the custom, not a factual claim about anyone's beliefs)."
+    }
+  },
+  "not_used": {
+    "early_art_two_four_eight": "[CE-1910] early art shows two, three, four, eight magi. One 1910 source citing an 1899 handbook; left out for time.",
+    "origen": "Often named as first to say «three»; not read.",
+    "caesarius": "Often named as source of «kings»; not found.",
+    "name_meanings": "[DOM] glosses the names with «wohl» / «wahrscheinlich»; left out.",
+    "casa_not_stable": "Mt 2:11 says «la casa»; left out (reads as correcting nativity scenes).",
+    "ravenna_named": "The mosaic captions may be later than the 6th century; Ravenna is not named or shown.",
+    "relic_dates": "23 July 1164 (snippet only) and 1163 (CE-1910 only) not used.",
+    "getty_slavery_context": "The Getty frames the image against the slave trade; kept out of a 2-second beat to avoid a careless summary."
+  },
+  "dramatised": [
+    "The three magi are our own generic cartoon figures; their faces, clothes and colours are invented.",
+    "The «wall painting» of twelve magi is our own simple drawing, not any real fresco or mosaic.",
+    "The scroll, the open book and the chronicle page are our own props; verse text is retyped from Reina-Valera 1909.",
+    "The gold chest and the Milan-to-Cologne map are generic and schematic.",
+    "No depiction of Jesus or Mary: the house in Mt 2:11 is shown only as a warm light in a doorway."
+  ]
+}

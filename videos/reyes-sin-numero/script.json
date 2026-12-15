@@ -1,0 +1,30 @@
+{
+  "id": "reyes-sin-numero",
+  "language": "es",
+  "title": "Los Reyes Magos: el Evangelio no dice que fueran tres",
+  "voice": {
+    "engine": "supertonic",
+    "name": "M1",
+    "speed": 1.2
+  },
+  "description": "El relato de los Reyes Magos está en el Evangelio de Mateo (capítulo 2), y cuenta muy poco: que «unos magos» llegaron de Oriente siguiendo una estrella y ofrecieron oro, incienso y mirra. No dice cuántos eran, no da sus nombres y nunca los llama reyes. Tampoco salen camellos: los camellos aparecen en Isaías 60:6 («Multitud de camellos te cubrirá»), un texto que la tradición leyó junto a este relato.\n\nEl número tres se dedujo de los tres regalos, hacia el año 200; en Oriente, otra tradición hablaba de doce. Hacia esa misma época, Tertuliano los relacionó con el Salmo 72 («los reyes… ofrecerán dones»), y de ahí viene lo de «reyes». Los nombres Melchor, Gaspar y Baltasar aparecen por escrito en el siglo VI, en una crónica que los escribe «Bithisarea, Melchior, Gathaspa». Pintar a Baltasar como un rey negro se hizo habitual en el arte europeo a finales del siglo XV. Y desde 1164, la catedral de Colonia venera unos restos como los de los Reyes Magos, traídos desde Milán. Es una tradición que fue creciendo siglo a siglo… y que cada 6 de enero sigue llenando las casas de regalos.\n\nFuentes: Mateo 2:1-12, Salmo 72 e Isaías 60 (Reina-Valera 1909), web de la catedral de Colonia, Museo J. Paul Getty (exposición «Balthazar», 2019), Bruce M. Metzger («Names for the Nameless in the New Testament»), Tertuliano (Contra Marción III, 13, con la traducción de Ernest Evans), Catholic Encyclopedia (1910, artículo «Magi») y el diccionario de la RAE. No hemos visto en persona ninguna obra de arte citada. Voz generada por ordenador. Dibujos y animación propios: los magos, la pintura mural, los pergaminos, el cofre y el mapa son genéricos y no copian ninguna obra real.",
+  "hashtags": ["reyesmagos", "navidad", "historia", "curiosidades"],
+  "cover": {"t": 2.9, "lines": ["LA BIBLIA NO DICE", "QUE FUERAN TRES"]},
+  "lines": [
+    {"id": "hook", "text": "La Biblia nunca dice que los Reyes Magos fueran tres.", "pause": 0.6, "claims": ["nonumber"], "speed": 1.15},
+    {"id": "mateo", "text": "El Evangelio de Mateo solo habla de «unos magos» de Oriente.", "pause": 0.5, "claims": ["magos"], "speed": 1.25},
+    {"id": "cuantos", "text": "¿Cuántos? No lo dice. ¿Sus nombres? Tampoco.", "pause": 0.6, "claims": ["nonumber", "nonames"], "speed": 1.2},
+    {"id": "reyes", "text": "Y ojo... ¡ni siquiera los llama reyes!", "pause": 0.7, "claims": ["nokings"], "speed": 1.0},
+    {"id": "regalos", "text": "Lo que sí cuenta son tres regalos: oro, incienso y mirra.", "pause": 0.6, "claims": ["gifts"], "speed": 1.2},
+    {"id": "tres", "text": "Tres regalos... ¡pues tres magos!", "pause": 0.5, "claims": ["three"], "speed": 1.05},
+    {"id": "doce", "text": "Aunque en Oriente, otra tradición contaba... ¡doce!", "pause": 0.6, "claims": ["twelve"], "speed": 1.15},
+    {"id": "salmo", "text": "¿Y lo de reyes? Tertuliano, un autor cristiano, los relacionó con un salmo:", "pause": 0.4, "claims": ["tertullian"], "speed": 1.25},
+    {"id": "coronas", "text": "«Los reyes... ofrecerán dones».", "pause": 0.6, "claims": ["psalm", "tertullian"], "speed": 1.05},
+    {"id": "camellos", "text": "¿Y los camellos? Tampoco salen en Mateo... ¡salen en Isaías!", "pause": 0.6, "claims": ["camels"], "speed": 1.2},
+    {"id": "nombres", "text": "Melchor, Gaspar y Baltasar... aparecen escritos unos quinientos años después.", "pause": 0.5, "claims": ["names"], "speed": 1.2},
+    {"id": "baltasar", "text": "Y pintar a Baltasar como un rey negro se hizo habitual a finales del siglo quince.", "pause": 0.5, "claims": ["balthazar"], "speed": 1.25},
+    {"id": "colonia", "text": "En Colonia se veneran unos restos como los suyos... desde hace más de ocho siglos.", "pause": 0.6, "claims": ["cologne"], "speed": 1.25},
+    {"id": "tradicion", "text": "Todo lo demás lo fue sumando la tradición, siglo a siglo...", "pause": 0.6, "claims": ["tradition"], "speed": 1.15},
+    {"id": "final", "text": "Y cada seis de enero... ¡siguen trayendo regalos!", "pause": 0.5, "claims": ["reyesday"], "speed": 1.05}
+  ]
+}
