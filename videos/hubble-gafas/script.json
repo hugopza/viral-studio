@@ -1,0 +1,75 @@
+{
+  "id": "hubble-gafas",
+  "language": "es",
+  "title": "El Hubble necesitó gafas por un error más fino que un pelo",
+  "voice": {
+    "engine": "supertonic",
+    "name": "M1",
+    "speed": 1.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Al telescopio Hubble tuvieron que ponerle gafas. Por un error cincuenta veces más fino que un pelo.",
+      "pause": 0.5,
+      "claims": ["glasses", "hair"]
+    },
+    {
+      "id": "borroso",
+      "text": "Lo lanzaron en 1990, y sus primeras fotos salieron borrosas.",
+      "pause": 0.4,
+      "claims": ["launch", "blurry"]
+    },
+    {
+      "id": "espejo",
+      "text": "El culpable era su espejo, de casi dos metros y medio. Lo habían pulido demasiado plano por el borde.",
+      "pause": 0.4,
+      "claims": ["mirror"]
+    },
+    {
+      "id": "aparato",
+      "text": "Lo medían con un aparato de prueba, y una lente de ese aparato estaba descolocada algo más de un milímetro.",
+      "pause": 0.4,
+      "claims": ["corrector"]
+    },
+    {
+      "id": "tapa",
+      "text": "Al parecer, la luz rebotó en un trocito pelado de una tapa, y no donde debía.",
+      "pause": 0.45,
+      "claims": ["cap"]
+    },
+    {
+      "id": "avisos",
+      "text": "Dos pruebas avisaron del error. Pero las descartaron: creyeron que las que fallaban eran ellas.",
+      "pause": 0.55,
+      "claims": ["warnings"]
+    },
+    {
+      "id": "mision",
+      "text": "En 1993, unos astronautas subieron en el transbordador Endeavour: cinco paseos espaciales.",
+      "pause": 0.4,
+      "claims": ["mission"]
+    },
+    {
+      "id": "gafas",
+      "text": "Le pusieron una cámara nueva con la corrección incluida, y una caja con diez espejitos: sus gafas.",
+      "pause": 0.45,
+      "claims": ["fix", "glasses"]
+    },
+    {
+      "id": "nitido",
+      "text": "Y, por fin, el universo se vio nítido.",
+      "pause": 0.55,
+      "claims": ["sharp"]
+    },
+    {
+      "id": "final",
+      "text": "En 2009 ya no las necesitaba, y se las quitaron. Hoy, las gafas del Hubble están en un museo.",
+      "pause": 0.5,
+      "claims": ["removed", "museum"],
+      "speed": 1.05
+    }
+  ],
+  "description": "En abril de 1990 la NASA lanzó el telescopio espacial Hubble. Dos meses después llegó la mala noticia: sus primeras imágenes salían borrosas. El culpable era su espejo principal, de 2,4 metros, pulido con la forma equivocada: demasiado plano por el borde, por un error de una cincuentésima parte del grosor de un pelo.\n\nLa comisión que lo investigó encontró la causa en el aparato que se usó para medir el espejo al fabricarlo: una de sus lentes estaba 1,3 milímetros fuera de sitio. Al parecer, al ajustarla, la luz rebotó en una zona de una tapa donde se había desprendido el recubrimiento antirreflejo. Y dos pruebas de la época que mostraban el error se descartaron, porque se creyó que las defectuosas eran ellas.\n\nEn diciembre de 1993, los astronautas del transbordador Endeavour hicieron cinco paseos espaciales para instalar una cámara nueva con la corrección incluida y COSTAR, una caja con espejitos correctores que funcionaba como unas gafas. Desde entonces, el Hubble ve nítido. En 2009, como todos sus instrumentos nuevos ya llevaban la corrección, se las quitaron: hoy COSTAR está en el Museo Nacional del Aire y el Espacio, en Washington.",
+  "hashtags": ["hubble", "nasa", "espacio", "curiosidades"]
+}
