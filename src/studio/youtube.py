@@ -10,7 +10,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 SECRETS = ROOT / "secrets"
-SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
+SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube",
+          "https://www.googleapis.com/auth/yt-analytics.readonly"]
 PRIVACY = {"private", "unlisted", "public"}
 ENGINES = {"supertonic": "Supertonic 3", "kokoro": "Kokoro"}
 
@@ -19,12 +20,14 @@ def credentials(interactive: bool = False):
     from google.auth.transport.requests import Request
     from google.oauth2.credentials import Credentials
     token = SECRETS / "youtube_token.json"
-    creds = Credentials.from_authorized_user_file(str(token), SCOPES) if token.exists() else None
+    creds = Credentials.from_authorized_user_file(str(token)) if token.exists() else None
+    if creds and not set(SCOPES) <= set(creds.scopes or []):
+        creds = None  # signed in with fewer permissions than we now need: sign in again
     if creds and creds.expired and creds.refresh_token:
         creds.refresh(Request())
     if not creds or not creds.valid:
         if not interactive:
-            raise SystemExit("No YouTube sign-in yet: run  python main.py youtube-auth  (opens the browser once).")
+            raise SystemExit("YouTube sign-in missing or needs new permissions: run  python main.py youtube-auth  (opens the browser once).")
         from google_auth_oauthlib.flow import InstalledAppFlow
         creds = InstalledAppFlow.from_client_secrets_file(str(SECRETS / "youtube_client.json"), SCOPES).run_local_server(port=0)
     token.write_text(creds.to_json(), "utf8")
@@ -98,3 +101,61 @@ def thumbnail(video: str, yt=None) -> str:
         return "set"
     except Exception as e:  # e.g. 403 when the channel is not phone-verified
         return f"not set: {str(e)[:300]}"
+
+
+def _yt():
+    from googleapiclient.discovery import build
+    return build("youtube", "v3", credentials=credentials())
+
+
+def uploaded() -> dict:
+    """video id -> youtube id for everything uploaded from this machine."""
+    return {p.parent.name: json.loads(p.read_text("utf8"))["youtube_id"] for p in sorted((ROOT / "output").glob("*/youtube.json"))}
+
+
+def status() -> list:
+    """Privacy, scheduled time, publish time and counts for each uploaded video."""
+    ids = uploaded()
+    if not ids:
+        return []
+    res = _yt().videos().list(part="status,statistics,snippet", id=",".join(ids.values())).execute()
+    by = {it["id"]: it for it in res.get("items", [])}
+    rows = []
+    for v, yid in ids.items():
+        it = by.get(yid, {})
+        st, sn, stats = it.get("status", {}), it.get("snippet", {}), it.get("statistics", {})
+        rows.append({"video": v, "youtube_id": yid, "privacy": st.get("privacyStatus", "missing"), "publish_at": st.get("publishAt"),
+                     "published": sn.get("publishedAt"), "views": int(stats.get("viewCount", 0)), "likes": int(stats.get("likeCount", 0)),
+                     "comments": int(stats.get("commentCount", 0))})
+    return rows
+
+
+def schedule(video: str, when: str) -> dict:
+    """Keep the video private and let YouTube make it public at `when` (ISO 8601 with offset, e.g. 2026-12-18T19:00:00+01:00)."""
+    from datetime import datetime, timezone
+    t = datetime.fromisoformat(when)
+    if t.tzinfo is None or t <= datetime.now(timezone.utc):
+        raise SystemExit("Give a future time with its UTC offset, e.g. 2026-12-18T19:00:00+01:00")
+    yid = uploaded()[video]
+    yt = _yt()
+    cur = yt.videos().list(part="status", id=yid).execute()["items"][0]["status"]
+    if cur["privacyStatus"] != "private":
+        raise SystemExit(f"{video} is already {cur['privacyStatus']}: only private videos can be scheduled")
+    keep = {k: cur[k] for k in ("embeddable", "license", "publicStatsViewable", "selfDeclaredMadeForKids") if k in cur}
+    body = {"id": yid, "status": {**keep, "privacyStatus": "private", "publishAt": t.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}}
+    res = yt.videos().update(part="status", body=body).execute()
+    return {"video": video, "privacy": res["status"]["privacyStatus"], "publish_at": res["status"].get("publishAt")}
+
+
+def analytics(days: int = 28) -> list:
+    """Per-video views, watch time and average % viewed from YouTube Analytics (channel owner only)."""
+    from datetime import date, timedelta
+    from googleapiclient.discovery import build
+    ya = build("youtubeAnalytics", "v2", credentials=credentials())
+    ids = uploaded()
+    r = ya.reports().query(ids="channel==MINE", startDate=str(date.today() - timedelta(days=days)), endDate=str(date.today()),
+                           metrics="views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,likes,subscribersGained",
+                           dimensions="video", filters="video==" + ",".join(ids.values()), sort="-views").execute()
+    name = {y: v for v, y in ids.items()}
+    cols = [c["name"] for c in r.get("columnHeaders", [])]
+    return [{**dict(zip(cols, row)), "video": name.get(row[0], row[0])} for row in r.get("rows", [])]

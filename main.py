@@ -4,6 +4,8 @@
   python main.py build <video-id> --voice    force a new narration
   python main.py sheet <video-id> 1.5 12 40  contact sheet of given times
   python main.py tiktok <video-id> [--mode draft|queue|now] [--dry-run]   via Buffer; a Buffer draft by default
+  python main.py yt-status | yt-analytics       privacy, views and watch time of uploaded videos
+  python main.py schedule <video-id> 2026-12-18T19:00:00+01:00   make a private video public at that time
   python main.py thumbnail <video-id>          render the cover from script.json and set it on YouTube
   python main.py youtube-auth                 sign in to YouTube once (browser)
   python main.py upload <video-id> [--privacy private|unlisted|public] [--dry-run]   private by default
@@ -75,6 +77,8 @@ def main():
     s = sub.add_parser("sheet"); s.add_argument("video"); s.add_argument("times", type=float, nargs="+")
     sub.add_parser("youtube-auth")
     th = sub.add_parser("thumbnail"); th.add_argument("video")
+    sub.add_parser("yt-status"); sub.add_parser("yt-analytics")
+    sc = sub.add_parser("schedule"); sc.add_argument("video"); sc.add_argument("when")
     k = sub.add_parser("tiktok"); k.add_argument("video"); k.add_argument("--mode", default="draft"); k.add_argument("--dry-run", action="store_true")
     u = sub.add_parser("upload"); u.add_argument("video"); u.add_argument("--privacy", default="private"); u.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
@@ -83,6 +87,11 @@ def main():
     if a.cmd == "tiktok":
         from studio import buffer
         print(json.dumps(buffer.post(a.video, a.mode, a.dry_run), ensure_ascii=False, indent=1))
+        return
+    if a.cmd in ("yt-status", "yt-analytics", "schedule"):
+        from studio import youtube
+        r = youtube.status() if a.cmd == "yt-status" else youtube.analytics() if a.cmd == "yt-analytics" else youtube.schedule(a.video, a.when)
+        print(json.dumps(r, ensure_ascii=False, indent=1))
         return
     if a.cmd == "thumbnail":
         from studio import youtube
