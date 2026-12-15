@@ -1,0 +1,115 @@
+"""Narration: script.json -> narration.wav + timing.json (real word times) + subtitles.srt."""
+import difflib, json, re, unicodedata
+from pathlib import Path
+import numpy as np, soundfile as sf
+from scipy.signal import resample_poly
+
+ROOT = Path(__file__).resolve().parents[2]
+SR, LEAD = 24000, 0.12
+
+
+def norm(w: str) -> str:
+    w = unicodedata.normalize("NFD", w.lower())
+    return re.sub(r"[^a-z0-9]", "", "".join(c for c in w if not unicodedata.combining(c)))
+
+
+def trim(a, sr, thr=0.012, keep=0.03):
+    idx = np.flatnonzero(np.abs(a) > thr)
+    if not len(idx):
+        raise RuntimeError("TTS returned silence")
+    k = int(keep * sr)
+    return a[max(0, idx[0] - k): idx[-1] + k]
+
+
+def map_words(script_words, heard, start, end):
+    """Place every script word on heard word times; interpolate the ones the ASR got differently."""
+    a, b = [norm(w) for w in script_words], [norm(h[0]) for h in heard]
+    out, hits = [None] * len(a), 0
+    for m in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks():
+        for i in range(m.size):
+            out[m.a + i] = [heard[m.b + i][1], heard[m.b + i][2]]
+            hits += 1
+    i = 0
+    while i < len(out):
+        if out[i] is None:
+            j = i
+            while j < len(out) and out[j] is None:
+                j += 1
+            lo = out[i - 1][1] if i else start
+            hi = max(lo, out[j][0] if j < len(out) else end)
+            size = np.cumsum([0] + [len(a[k]) + 1 for k in range(i, j)])
+            for k in range(i, j):
+                out[k] = [lo + (hi - lo) * size[k - i] / size[-1], lo + (hi - lo) * size[k - i + 1] / size[-1]]
+            i = j
+        i += 1
+    return out, hits / max(1, len(a))
+
+
+def srt_time(t):
+    ms = round(t * 1000)
+    return f"{ms // 3600000:02}:{ms // 60000 % 60:02}:{ms // 1000 % 60:02},{ms % 1000:03}"
+
+
+def captions(words, max_chars=22, max_words=4):
+    """Group words into short captions, breaking on punctuation and line ends."""
+    caps, cur = [], []
+    for w in words:
+        if cur and (w["line"] != cur[-1]["line"] or len(" ".join(x["w"] for x in cur + [w])) > max_chars):
+            caps.append(cur); cur = []
+        cur.append(w)
+        if len(cur) >= max_words or re.search(r"[.,:;?!…]$", w["w"]):
+            caps.append(cur); cur = []
+    if cur:
+        caps.append(cur)
+    return caps
+
+
+def build(video_dir: Path, work: Path) -> dict:
+    script = json.loads((video_dir / "script.json").read_text("utf8"))
+    v = script["voice"]
+    if v["engine"] != "kokoro":
+        raise ValueError(f"unknown voice engine {v['engine']}")
+    from kokoro_onnx import Kokoro
+    k = Kokoro(str(ROOT / "models/kokoro/kokoro-v1.0.onnx"), str(ROOT / "models/kokoro/voices-v1.0.bin"))
+    parts, lines, t = [np.zeros(int(LEAD * SR), np.float32)], [], LEAD
+    for ln in script["lines"]:
+        a, sr = k.create(ln["text"], voice=v["name"], speed=ln.get("speed", v["speed"]), lang="es")
+        assert sr == SR
+        a = trim(np.asarray(a, np.float32), SR)
+        lines.append({"id": ln["id"], "text": ln["text"], "start": t, "end": t + len(a) / SR, "audio": a})
+        gap = np.zeros(int(ln["pause"] * SR), np.float32)
+        parts += [a, gap]
+        t += (len(a) + len(gap)) / SR
+    del k
+    from faster_whisper import WhisperModel
+    asr = WhisperModel("small", device="cpu", compute_type="int8", download_root=str(ROOT / "models/whisper"))
+    words, report = [], []
+    for ln in lines:
+        a16 = resample_poly(ln.pop("audio"), 2, 3).astype(np.float32)
+        segs, _ = asr.transcribe(a16, language="es", word_timestamps=True, beam_size=5)
+        heard = [(w.word, w.start + ln["start"], w.end + ln["start"]) for s in segs for w in s.words]
+        sw = ln["text"].split()
+        times, ratio = map_words(sw, heard, ln["start"], ln["end"])
+        report.append({"line": ln["id"], "match": round(ratio, 3), "heard": "".join(h[0] for h in heard).strip()})
+        words += [{"w": w, "line": ln["id"], "start": round(s, 3), "end": round(e, 3)} for w, (s, e) in zip(sw, times)]
+    audio = np.concatenate(parts)
+    audio *= 0.8 / np.abs(audio).max()
+    work.mkdir(parents=True, exist_ok=True)
+    sf.write(work / "narration.wav", audio, SR)
+    caps = [{"start": c[0]["start"], "end": c[-1]["end"], "words": [{k: w[k] for k in ("w", "start", "end")} for w in c]} for c in captions(words)]
+    for c, n in zip(caps, caps[1:]):  # hold a caption across tiny gaps so it does not flicker
+        c["end"] = n["start"] if n["start"] - c["end"] < 0.3 else c["end"] + 0.15
+    timing = {"duration": round(len(audio) / SR, 3), "lines": lines, "words": words, "captions": caps, "asr": report}
+    (work / "timing.json").write_text(json.dumps(timing, ensure_ascii=False, indent=1), "utf8")
+    (work / "subtitles.srt").write_text("\n".join(
+        f"{i}\n{srt_time(c['start'])} --> {srt_time(c['end'])}\n{' '.join(w['w'] for w in c['words'])}\n" for i, c in enumerate(caps, 1)), "utf8")
+    return timing
+
+
+if __name__ == "__main__":
+    import sys
+    vid = sys.argv[1]
+    r = build(ROOT / "videos" / vid, ROOT / "output/voice" / vid)
+    print(r["duration"], *[f"\n{x['line']:8} {x['match']} {x['heard']}" for x in r["asr"]])
+    for c in r["captions"]:
+        print(f"{c['start']:6.2f} {c['end']:6.2f}", " ".join(w["w"] for w in c["words"]))

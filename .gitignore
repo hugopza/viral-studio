@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+.cache/
+models/
+output/
+videos/*/*.wav
+videos/*/*.mp4
+videos/*/frames/
+.agents-log/

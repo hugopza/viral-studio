@@ -1,0 +1,17 @@
+{
+  "id": "pulpo-coco",
+  "language": "es",
+  "title": "El pulpo que se lleva la casa a cuestas",
+  "voice": {"engine": "kokoro", "name": "em_alex", "speed": 1.04},
+  "lines": [
+    {"id": "hook",    "text": "Este pulpo se lleva la casa a cuestas. Y la lleva desmontada.", "pause": 0.35, "claims": ["carry", "assemble"]},
+    {"id": "arena",   "text": "Vive en Indonesia, sobre un fondo de arena casi sin escondites. Y es todo carne blanda: un bocado perfecto.", "pause": 0.35, "claims": ["habitat"]},
+    {"id": "coco",    "text": "Pero a veces encuentra medio coco enterrado. Lo saca, y lo limpia a chorros de agua.", "pause": 0.3, "claims": ["dig"]},
+    {"id": "zancos",  "text": "Luego lo apila con otra mitad, se sienta encima, pone los ocho brazos rígidos como zancos, y echa a andar.", "pause": 0.55, "claims": ["stilts"]},
+    {"id": "metros",  "text": "Así puede recorrer hasta veinte metros. Y lo más raro: mientras camina, los cocos no le protegen de nada.", "pause": 0.3, "claims": ["distance", "noprotection"]},
+    {"id": "peligro", "text": "¿Entonces, para qué los carga? Para luego. Si aparece un peligro, junta las dos mitades, se mete dentro, y cierra.", "pause": 0.55, "claims": ["assemble"]},
+    {"id": "tool",    "text": "Por eso sus descubridores dicen que usa herramientas: no improvisa un escondite, se lo lleva por si acaso.", "pause": 0.3, "claims": ["tool"]},
+    {"id": "risa",    "text": "Uno de ellos contó que nunca se había reído tanto bajo el agua.", "pause": 0.3, "claims": ["laugh"]},
+    {"id": "final",   "text": "Normal. Acababa de ver a un animal sin huesos haciendo la mudanza.", "pause": 0.5, "claims": ["soft"]}
+  ]
+}
