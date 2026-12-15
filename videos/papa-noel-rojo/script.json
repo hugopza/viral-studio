@@ -1,0 +1,146 @@
+{
+  "id": "papa-noel-rojo",
+  "language": "es",
+  "title": "Papá Noel ya iba de rojo en 1896, antes del anuncio",
+  "voice": {
+    "engine": "supertonic",
+    "name": "M1",
+    "speed": 1.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Dicen que a Papá Noel lo vistió de rojo... una marca de refrescos.",
+      "pause": 0.6,
+      "claims": [
+        "myth"
+      ],
+      "speed": 1.15
+    },
+    {
+      "id": "portada",
+      "text": "Pues mira esta portada de Navidad. ¡Es de hace ciento treinta años!",
+      "pause": 0.7,
+      "claims": [
+        "cover1896"
+      ],
+      "speed": 1.1
+    },
+    {
+      "id": "mito",
+      "text": "El mito dice que lo pintó así un anuncio de los años treinta.",
+      "pause": 0.5,
+      "claims": [
+        "ad1931"
+      ],
+      "speed": 1.25
+    },
+    {
+      "id": "rebobina",
+      "text": "Pero vamos a rebobinar... portada a portada.",
+      "pause": 0.4,
+      "claims": [
+        "covers"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "revista",
+      "text": "Una revista de humor de Nueva York ya lo pintaba de rojo por Navidad.",
+      "pause": 0.5,
+      "claims": [
+        "covers",
+        "cover1896"
+      ],
+      "speed": 1.25
+    },
+    {
+      "id": "traje",
+      "text": "Traje rojo, ribetes blancos, cinturón negro...",
+      "pause": 0.7,
+      "claims": [
+        "cover1896"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "antes",
+      "text": "¡Más de treinta años antes del anuncio!",
+      "pause": 0.6,
+      "claims": [
+        "cover1896",
+        "ad1931"
+      ],
+      "speed": 1.05
+    },
+    {
+      "id": "color",
+      "text": "Y no lo colorearon después: ya se imprimió en color.",
+      "pause": 0.6,
+      "claims": [
+        "printed"
+      ],
+      "speed": 1.1
+    },
+    {
+      "id": "maneras",
+      "text": "¿Y más atrás? Lo dibujaban de mil maneras: alto y flaco... o pequeño como un duende.",
+      "pause": 0.5,
+      "claims": [
+        "shapes"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "barriga",
+      "text": "Un dibujante le dio barriga, barba y saco... pero en blanco y negro.",
+      "pause": 0.7,
+      "claims": [
+        "nast"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "fama",
+      "text": "¿Y el anuncio? Lo repitió tanto que lo hizo aún más famoso.",
+      "pause": 0.5,
+      "claims": [
+        "famous"
+      ],
+      "speed": 1.15
+    },
+    {
+      "id": "reconoce",
+      "text": "Pero hasta la propia marca reconoce que ya iba de rojo.",
+      "pause": 0.8,
+      "claims": [
+        "admits"
+      ],
+      "speed": 1.15
+    },
+    {
+      "id": "final",
+      "text": "No lo vistieron de rojo... ¡ya venía de rojo!",
+      "pause": 0.5,
+      "claims": [
+        "admits",
+        "covers"
+      ],
+      "speed": 1.05
+    }
+  ],
+  "description": "Dicen que Papá Noel viste de rojo porque una marca de refrescos lo pintó así en sus anuncios, a partir de 1931. Pero una revista de humor de Nueva York ya lo había puesto en su portada de Navidad de 1896, treinta y cinco años antes: traje rojo, ribetes de piel blanca, cinturón negro, gorro rojo y barba blanca. Y volvió a sacarlo de rojo en las portadas de Navidad de 1901, 1902 y 1905. No es un coloreado posterior: aquellas portadas se imprimieron en color, en cromolitografía y, la de 1905, en offset a color.\n\nMucho antes, en la década de 1860, el dibujante Thomas Nast fijó en Harper's Weekly al Papá Noel gordo, barbudo y con un saco de juguetes, aunque aquellos grabados eran en blanco y negro. Durante el siglo XIX se le dibujaba de muchas maneras: alto y flaco, o pequeño como un duende. Lo que sí hizo el anuncio de 1931 fue repetir una misma versión de Papá Noel, Navidad tras Navidad, hasta hacerla aún más famosa. Y la propia marca lo dice en la página de historia de su web: Papá Noel ya llevaba abrigo rojo antes de sus anuncios.\n\nFuentes: portadas de 1896, 1901, 1902 y 1905 (escaneos de la Biblioteca del Congreso de EE. UU., vistos en Wikimedia Commons), la web de historia de la propia marca, Snopes, The Ferret, Smithsonian Magazine y American Battlefield Trust. No hemos visto los ejemplares en papel, solo los escaneos. Voz generada por ordenador. Dibujos y animación propios: las portadas, la revista y Papá Noel son dibujos genéricos, no copias de las ilustraciones originales, y no aparece ninguna marca.",
+  "hashtags": [
+    "navidad",
+    "papanoel",
+    "santaclaus",
+    "historia"
+  ],
+  "cover": {
+    "t": 6.6,
+    "lines": [
+      "ROJO EN 1896",
+      "ANTES DEL ANUNCIO"
+    ]
+  }
+}

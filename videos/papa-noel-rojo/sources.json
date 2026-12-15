@@ -1,0 +1,73 @@
+{
+  "consulted": "2026-12-15",
+  "verification": "From videos/papa-noel-rojo/research.md. Web quotes were checked verbatim against raw page text (curl + tag stripping). The four magazine covers were seen as Wikimedia Commons copies of Library of Congress scans; their catalogue text (medium, date) is the LoC record as copied onto Commons, because loc.gov returned 403. Colours were judged on screen from JPEG scans, not from the paper originals. The brand is named only inside this file (its own pages are sources); it is not named or shown in the video, title, cover or description.",
+  "sources": {
+    "puck96": "https://commons.wikimedia.org/wiki/File:Puck_Christmas_1896_-_C.J._Taylor._LCCN2012648493.jpg",
+    "puck01": "https://commons.wikimedia.org/wiki/File:Puck_Christmas_1901_LCCN2010651489.jpg",
+    "puck02": "https://commons.wikimedia.org/wiki/File:Puck_Christmas_1902_-_Frank_A._Nankivell_1902._LCCN2010652186.jpg",
+    "puck05": "https://commons.wikimedia.org/wiki/File:Puck_Christmas_1905_(LOC).jpg",
+    "kohist": "https://www.coca-colacompany.com/about-us/history/haddon-sundblom-and-the-coca-cola-santas",
+    "kofaq": "https://www.coca-cola.com/bt/en/about-us/faq/does-santa-claus-traditionally-wear-red-because-it-s-the-colour",
+    "snopes": "https://www.snopes.com/fact-check/the-claus-that-refreshes/",
+    "ferret": "https://www.theferret.scot/fact-check-coca-cola-red-santa-claus-christmas/",
+    "smith": "https://www.smithsonianmag.com/history/civil-war-cartoonist-created-modern-image-santa-claus-union-propaganda-180971074/",
+    "abt": "https://www.battlefields.org/learn/articles/head-tilting-history/man-behind-merry-old-santa-claus"
+  },
+  "claims": {
+    "myth": {
+      "support": ["kohist", "kofaq", "snopes"],
+      "quote": "[KOHIST] «even though it's often said that Santa wears a red coat because red is the color of Coca-Cola, Santa appeared in a red coat before Sundblom painted him.» / [KOFAQ] title: «Does Santa Claus traditionally wear red because it's the colour of COCA-COLA®?» / [SNOPES] «Claim: The modern image of Santa Claus was created by the Coca-Cola Company. Rating: False». The hook states the myth with «Dicen que...»; the video then refutes it."
+    },
+    "ad1931": {
+      "support": ["kohist"],
+      "quote": "[KOHIST] «Sundblom's Santa debuted in 1931 in Coke ads in The Saturday Evening Post». The narration says «un anuncio de los años treinta»; the screen shows 1931."
+    },
+    "cover1896": {
+      "support": ["puck96"],
+      "quote": "[PUCK96] Puck vol. XL no. 1031, 9 Dec 1896, cover «Puck Christmas 1896» by C. J. Taylor, chromolithograph (LCCN 2012648493). Seen: Santa in a red suit with white fur trim and a broad black belt, red pointed cap with white trim, white beard. 1931 − 1896 = 35 years («treinta y cinco años antes del anuncio»); 2026 − 1896 = 130 years («de hace ciento treinta años», true for a video published in December 2026). Puck was a humour magazine published in New York (Keppler & Schwarzmann, New York); [FERRET] calls it «humour magazine Puck»."
+    },
+    "covers": {
+      "support": ["puck96", "puck01", "puck02", "puck05", "ferret", "snopes"],
+      "quote": "[PUCK01] 4 Dec 1901: full-length Santa in red coat, red trousers, red boots, white fur trim (seen). [PUCK02] 3 Dec 1902: Santa in red suit and red cap with white fur (seen). [PUCK05] 6 Dec 1905: red (orange-red) cap and coat with white fur (seen). [FERRET] «The image of a white-bearded, red suited man was used in advertising campaigns including for the US Confection Company's Sugar Plums and on the cover of humour magazine Puck.» [SNOPES] «illustrations of lavishly bearded Santas [...] showing figures clothed in red suits and red hats with white fur trimming, held together with broad black belts, were common long before Coca-Cola's first Sundblom-drawn Santa Claus advertisement appeared in 1931»."
+    },
+    "printed": {
+      "support": ["puck96", "puck01", "puck02", "puck05"],
+      "quote": "LoC records as copied on Commons: «1 print : chromolithograph» (1896, 1901, 1902) and «1 photomechanical print : offset, color» (1905). So the red was printed in the magazine, not a later hand-colouring."
+    },
+    "shapes": {
+      "support": ["kofaq", "kohist"],
+      "quote": "[KOFAQ] «Before COCA-COLA® was invented, Santa Claus (St Nick) had appeared in numerous illustrations and books wearing a scarlet coat. He was portrayed a variety of ways. He could be tall and gaunt or short and elfin, sometimes distinguished and intellectual, other times rather frightening.» [KOHIST] «prior to 1931, Santa was depicted as everything from a tall gaunt man to a spooky-looking elf.» The video says «de mil maneras: alto y flaco... o pequeño como un duende», with no claim about earlier coat colours."
+    },
+    "nast": {
+      "support": ["smith", "abt"],
+      "quote": "[SMITH] «Appearing on January 3, 1863, in the illustrated magazine Harper's Weekly, two images cemented the nation's obsession with» Santa; «He based Santa's bearded visage and round belly partially on himself». [ABT] «Thomas Nast isn't connected to the bright shade, as his Harper's Weekly illustrations were printed in black and white.» The narration does not name Nast and does not credit him with the colour; the screen shows «Década de 1860». The sack of toys is part of the research's safe item 6 (Nast's Santa with a sack of toys)."
+    },
+    "famous": {
+      "support": ["kofaq", "kohist"],
+      "quote": "[KOFAQ] «It is true that COCA-COLA® advertising from the 1930s onwards played a big role in shaping the big, jolly Santa character we know and love today.» [KOHIST] Sundblom's Santa «appeared regularly in that magazine, as well as in Ladies Home Journal, National Geographic, The New Yorker and ot[hers]», final version 1964. The narration says «lo repitió tanto que lo hizo aún más famoso», not «lo creó»."
+    },
+    "admits": {
+      "support": ["kohist", "kofaq"],
+      "quote": "[KOHIST] «Santa appeared in a red coat before Sundblom painted him.» [KOFAQ] «No. Before COCA-COLA® was invented, Santa Claus (St Nick) had appeared in numerous illustrations and books wearing a scarlet coat.»"
+    }
+  },
+  "not_used": [
+    "The brand's name, logo, bottle, glass, red disc, lettering, polar bears or any Sundblom painting: never shown or named in video, title, cover or description (only in this internal file, because its own pages are sources). The «myth» billboard is a blank shape.",
+    "Thomas Nast in colour, «Nast changed the coat from tan to red» (brand claim, no example) and coloured versions of «Merry Old Santa Claus» (probably later colourings): left out; the video says his Santa was black and white.",
+    "«Prang put Santa in red in the 1870s» (secondary only; no card seen).",
+    "Earlier non-red colours (tan, green, brown): not verified; the video says only «de mil maneras».",
+    "The New York Times 1927 «standardized Santa» (read only as quoted by Snopes).",
+    "The beer stein (1896 cover) and the women kissing Santa (1902, 1905): not drawn.",
+    "The magazine's name and masthead: our covers say «REVISTA» and «NAVIDAD 1896»; the Puck sprite is not drawn. The narration says «una revista de humor de Nueva York».",
+    "The 1862 vs 1863 date for Nast's first Santa: the screen says «Década de 1860».",
+    "«La marca nunca tuvo nada que ver»: not said; the video says the ad made him more famous."
+  ],
+  "dramatised": [
+    "Santa is our own generic cartoon, redrawn in each era's look; no real cover, engraving or ad is traced or copied.",
+    "The magazine covers are generic drawings with our own masthead («REVISTA»), year and holly; their compositions are not those of the real covers (the 1896 one keeps only what research recorded: red suit, white fur, black belt, red cap, armchair).",
+    "The 1931 ad is a blank billboard with a cartoon Santa and an empty grey panel with a question mark; no product, lettering, logo or brand colours.",
+    "«Hasta la propia marca lo reconoce» is shown as a generic web page with grey placeholder lines and a quote paraphrased in Spanish; no logo or real layout.",
+    "The tall-and-thin, elf and round Santas are illustrations of «de mil maneras», not copies of specific historical pictures.",
+    "The «hatched» black-and-white Santa evokes a wood engraving of the 1860s; it is not Nast's drawing."
+  ]
+}
