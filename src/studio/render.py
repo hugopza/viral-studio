@@ -118,6 +118,29 @@ def sheet(video, times, out: Path, cols=5, scale=0.3):
     S.save(out, quality=90)
 
 
+
+def cover(video, t, lines, out: Path):
+    """Thumbnail: the frame at t without captions, with 1-3 big lines of text over the lower third."""
+    from PIL import Image, ImageDraw, ImageFont
+    with stage(video) as (page, errors):
+        page.evaluate("globalThis.NO_CAPTIONS = true")
+        im = Image.open(io.BytesIO(grab(page, t))).convert("RGB").resize((1080, 1920))
+        if errors:
+            raise RuntimeError(errors)
+    d, font_path = ImageDraw.Draw(im), str(ROOT / "assets/fonts/LilitaOne-Regular.ttf")
+    y = 1270
+    for i, s in enumerate(lines):
+        size = 150
+        while (f := ImageFont.truetype(font_path, size)).getlength(s) > 960:
+            size -= 4
+        d.text((540, y), s, font=f, anchor="mm", fill="#ffcb68" if i == len(lines) - 1 else "#fff3d4",
+               stroke_width=max(8, size // 9), stroke_fill="#2b1b2e")
+        y += int(size * 1.05)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    im.save(out, quality=92)
+    return out
+
+
 if __name__ == "__main__":
     import sys
     vid, name, *ts = sys.argv[1:]

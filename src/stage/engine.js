@@ -309,6 +309,7 @@ export function text(c, s, x, y, size, o = {}) {
   at(c, x, y, o.rot ?? 0, o.s ?? 1, o.s ?? 1, () => { c.font = `${size}px Lilita`; c.textAlign = o.align ?? 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round'; c.lineWidth = o.lw ?? size * .2; c.strokeStyle = o.stroke ?? INK; if (c.lineWidth && o.lw !== 0) c.strokeText(s, 0, 0); c.fillStyle = o.fill ?? '#fff'; c.fillText(s, 0, 0); });
 }
 export function captions(c, t, caps, y = 1400) {
+  if (globalThis.NO_CAPTIONS) return; // cover frames only
   const q = caps.find(k => t >= k.start && t < k.end); if (!q) return;
   let size = 88; c.font = `${size}px Lilita`; const gap = () => c.measureText(' ').width * 2.1;
   const full = () => q.words.reduce((a, w) => a + c.measureText(w.w).width, 0) + gap() * (q.words.length - 1);

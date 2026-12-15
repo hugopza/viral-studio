@@ -77,4 +77,24 @@ def upload(video: str, privacy: str = "private", dry_run: bool = False) -> dict:
     rec = {"youtube_id": res["id"], "url": f"https://youtube.com/shorts/{res['id']}", "privacy_requested": privacy,
            "privacy_now": res.get("status", {}).get("privacyStatus"), "sha256": report["sha256"]}
     log.write_text(json.dumps(rec, indent=1), "utf8")
+    rec["thumbnail"] = thumbnail(video, yt)
     return rec
+
+
+def thumbnail(video: str, yt=None) -> str:
+    """Render the cover named in script.json and set it on the uploaded video. Never fails the upload."""
+    from googleapiclient.http import MediaFileUpload
+    script = json.loads((ROOT / "videos" / video / "script.json").read_text("utf8"))
+    log = ROOT / "output" / video / "youtube.json"
+    if "cover" not in script or not log.exists():
+        return "skipped: no cover in script.json or video not uploaded"
+    from studio import render
+    img = render.cover(video, script["cover"]["t"], script["cover"]["lines"], ROOT / "output" / video / "cover.jpg")
+    if yt is None:
+        from googleapiclient.discovery import build
+        yt = build("youtube", "v3", credentials=credentials())
+    try:
+        yt.thumbnails().set(videoId=json.loads(log.read_text("utf8"))["youtube_id"], media_body=MediaFileUpload(str(img), mimetype="image/jpeg")).execute()
+        return "set"
+    except Exception as e:  # e.g. 403 when the channel is not phone-verified
+        return f"not set: {str(e)[:300]}"
