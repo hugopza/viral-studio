@@ -1,112 +1,125 @@
-import { CX, INK, at, camera, ell, ink, lerp, text, tween, world } from '/src/stage/engine.js';
-import { cannon, farmer, hbcMan, island, kaiser, pig, potatoes, soldierUK, soldierUS, warship } from '/videos/guerra-cerdo/cast.js';
+import { W, H, CX, at, camera, ink, lerp, text, tween, world } from '/src/stage/engine.js';
+import { crate, holmdel, hornAntenna, medal, pigeon, receiver, scientist, universe } from '/videos/palomas-big-bang/cast.js';
 
 const CREAM = '#fff3d4';
 const GOLD = '#ffcb68';
 
 function card(c, title, caption) {
-  text(c, 'LA GUERRA DEL CERDO', CX, 161, 41, { fill: CREAM, lw: 10 });
-  text(c, title, CX, 276, 112, { fill: GOLD, lw: 19, rot: -.025 });
-  text(c, caption, CX, 1658, 48, { fill: CREAM, lw: 12 });
+  text(c, 'LAS PALOMAS QUE OYERON EL BIG BANG', CX, 161, 41, { fill: CREAM, lw: 10 });
+  text(c, title, CX, 276, 100, { fill: GOLD, lw: 18, rot: -.025 });
+  if (caption) text(c, caption, CX, 1658, 48, { fill: CREAM, lw: 12 });
 }
 
-function starch(c, t) {
-  const cam = camera(12 + Math.sin(t * 1.8) * 18, -235, 1.17);
-  const eat = tween(t, .14, .44) * (1 - tween(t, .94, 1.27));
-  const x = lerp(-150, -106, tween(t, 0, .37));
-  island(c, cam, t);
+function hilltop(c, t) {
+  const cam = camera(0, -235, 1.01);
+  holmdel(c, cam, t);
   world(c, cam, () => {
-    potatoes(c, 155, 22, 1.43, tween(t, .26, 1.28) * .78);
-    pig(c, { x, y: 30, s: 2.03, t, eat, walk: 1 - tween(t, .08, .38),
-      look: t > 1.15 ? 'surprised' : t > .73 ? 'smug' : 'happy' });
+    hornAntenna(c, { x: -18, y: 1, s: .97, t, rot: tween(t, .35, 1.37), glow: .65 });
+    scientist(c, { x: -227 + 49 * tween(t, 0, 1.35), y: 195, s: .4, t, walk: .78 });
+    scientist(c, { x: -96, y: 195, s: .4, t, variant: 1, flip: true, scratch: .62 });
+    pigeon(c, { x: 122, y: 234, s: .4, t, walk: 1 });
+    pigeon(c, { x: 229, y: 235, s: .4, t, variant: 1, flip: true, look: 'smug' });
   });
-  card(c, 'El cerdo', 'El huerto de patatas');
+  card(c, 'La antena', 'Holmdel, Nueva Jersey · 1964');
 }
 
-function argument(c, t) {
-  const cam = camera(-4, -265, 1.18);
-  const aim = tween(t, 1.72, 2.09) * (1 - tween(t, 2.4, 2.76));
-  island(c, cam, t);
+function birds(c, t) {
+  const cam = camera(0, -218, 1.03);
+  const takeoff = tween(t, 2.26, 2.64) * (1 - tween(t, 3.04, 3.4));
+  const peck = tween(t, 2.3, 2.72) * (1 - tween(t, 3.18, 3.42));
+  holmdel(c, cam, t);
   world(c, cam, () => {
-    farmer(c, { x: -227, y: 61, s: 1.30, t, aim, angry: aim, shrug: tween(t, 2.57, 2.91),
-      walk: 1 - tween(t, 1.55, 1.82) });
-    hbcMan(c, { x: 241, y: 61, s: 1.34, t, flip: true, angry: .9,
-      walk: 1 - tween(t, 1.55, 1.89), point: tween(t, 1.61, 1.95) });
-    if (t >= 2.52) pig(c, { x: 11, y: 17, s: .57, t, flip: true, look: 'scared' });
+    pigeon(c, { x: -182, y: 78, s: 1.91, t, look: takeoff > .2 ? 'surprised' : 'happy', coo: .86,
+      fly: takeoff, walk: (1 - tween(t, 1.6, 1.98)) * .7 });
+    pigeon(c, { x: 194, y: 149, s: 1.79, t, variant: 1, flip: true, nest: true,
+      look: peck > .5 ? 'guilty' : 'smug', coo: .25, peck });
   });
-  card(c, 'La disputa', 'Granjero  ·  Hudson’s Bay Company');
+  card(c, 'Las palomas', 'Arrullo, picoteo y vuelo');
 }
 
-function ranks(c, t) {
-  const cam = camera(530, -252, 1.12);
-  const salute = tween(t, 3.67, 3.96) * (1 - tween(t, 4.65, 4.95));
-  island(c, cam, t);
+function inside(c, t) {
+  const cam = camera(-20, -274, 1.02);
+  const open = .84 + .16 * tween(t, 3.46, 4.03);
+  holmdel(c, cam, t);
   world(c, cam, () => {
-    for (let row = 0; row < 2; row++) {
-      for (let i = 0; i < 4; i++) {
-        const x = 170 + i * 75 + row * 22;
-        const y = -132 + row * 107 + i * 4;
-        const params = { y, s: .35, t, walk: 1 - tween(t, 3.64 + i * .06, 3.93 + i * .05),
-          present: .8 + .2 * tween(t, 3.8, 4.08), bored: row * .72 };
-        soldierUS(c, { ...params, x, salute: i === 1 ? salute : 0 });
-        soldierUK(c, { ...params, x: 1060 - x, flip: true, salute: i === 2 ? salute : 0 });
-      }
-    }
-    soldierUS(c, { x: 265, y: 213, s: 1.12, t, present: .16, salute, bored: 1 - salute });
-    soldierUK(c, { x: 807, y: 210, s: 1.11, t, flip: true, bored: .94, present: 1 - salute * .14 });
-    cannon(c, { x: 509, y: 216, s: .83, t, fire: tween(t, 4.65, 5.34) });
+    hornAntenna(c, { x: -46, y: 31, s: 1.04, t, rot: .16, open, dirt: 1 });
+    pigeon(c, { x: 10, y: -230, s: .47, t, nest: true, look: 'guilty' });
+    pigeon(c, { x: 119, y: -245, s: .42, t, variant: 1, flip: true, look: 'surprised' });
+    scientist(c, { x: -150, y: 302, t, s: .86, scratch: 1 });
+    const carry = tween(t, 4.30, 4.78);
+    scientist(c, { x: 191 - carry * 51, y: 294, t, s: .79, variant: 1, flip: true, prop: 'crate',
+      hold: 1, walk: 1 - tween(t, 4.72, 5.18) });
+    crate(c, 286, 323, .79, { open: .83 * tween(t, 3.52, 4.03) });
   });
-  card(c, 'Las tropas', 'Ejército de EE. UU.  ·  Royal Marines');
+  card(c, 'Dentro de la antena', 'Nido, manchas y caja de transporte');
 }
 
-function channel(c, t) {
-  const cam = camera(671 + (t - 5.55) * 24, -714, 1.31);
-  const dusk = tween(t, 6.42, 7.5) * .62;
-  island(c, cam, t, { dusk });
+function listening(c, t) {
+  const cam = camera(0, -208, 1.11);
+  c.fillStyle = '#b7c3b0';
+  c.fillRect(0, 0, W, H);
+  c.fillStyle = '#a4b09d';
+  c.fillRect(0, 318, W, 787);
+  c.fillStyle = '#89988e';
+  c.fillRect(0, 1097, W, 11);
+  c.fillStyle = '#c9bea5';
+  c.fillRect(0, 1108, W, 812);
+  const phone = t >= 6.42;
   world(c, cam, () => {
-    warship(c, { x: cam.x - 26 + Math.sin(t * 1.5) * 13, y: -509, s: 1.06, t, guns: tween(t, 5.68, 6.13) });
-  });
-  card(c, 'La fragata', 'Velas, vapor y cañoneras');
-}
-
-function seal(c, t) {
-  const cam = camera(7, -253, 1.20);
-  const stamp = tween(t, 8.44, 8.79) * (1 - tween(t, 8.98, 9.18));
-  island(c, cam, t, { dusk: .45 });
-  world(c, cam, () => {
-    pig(c, { x: -227, y: 69, s: 1.47, t, halo: tween(t, 7.55, 7.94),
-      look: t < 8.5 ? 'smug' : 'happy' });
-    at(c, 12, 72, 0, 1, 1, () => {
+    at(c, -125, -156, 0, 1, 1, () => {
       c.beginPath();
-      c.roundRect(-68, -124, 149, 124, 9);
-      ink(c, '#805454', 9);
+      c.roundRect(-330, -302, 345, 214, 9);
+      ink(c, '#7b8e88', 7);
       c.beginPath();
-      c.roundRect(-84, -132, 180, 39, 10);
-      ink(c, '#b17d5c', 9);
+      c.rect(-314, -285, 313, 179);
+      ink(c, '#d4ddbf', 5);
       c.beginPath();
-      c.roundRect(-53, -134, 116, 22, 5);
-      ink(c, CREAM, 5);
-      if (t >= 8.79) {
-        ell(c, 4, -122, 18, 5, -.11);
-        c.fillStyle = '#b94f59';
-        c.fill();
-      }
+      c.moveTo(-314, -127);
+      c.quadraticCurveTo(-232, -188, -148, -157);
+      c.quadraticCurveTo(-86, -143, -1, -190);
+      c.lineTo(-1, -106);
+      c.lineTo(-314, -106);
+      c.closePath();
+      c.fillStyle = '#96a988';
+      c.fill();
     });
-    kaiser(c, { x: 186, y: 70, s: 1.55, t, flip: true, nod: tween(t, 7.74, 8.46), stamp,
-      point: tween(t, 9.25, 9.61) });
+    receiver(c, { x: 121, y: 34, s: 1.33, t, hiss: .92 });
+    scientist(c, { x: -230, y: 114, s: 1.46, t, headphones: phone ? 0 : 1,
+      prop: phone ? 'phone' : 'broom', hold: phone ? 1 : 0 });
+    scientist(c, { x: 283, y: 333, s: 1.04, t, variant: 1, flip: true, scrub: .87 });
   });
-  card(c, 'El káiser', 'Guillermo I  ·  El cerdo con halo');
+  card(c, 'El siseo', 'Receptor, auriculares y escoba');
+}
+
+function expansion(c, t) {
+  const k = tween(t, 7.05, 7.83);
+  universe(c, t, { k });
+  card(c, 'La luz se estira', 'Del universo joven a las microondas');
+}
+
+function prize(c, t) {
+  const cam = camera(0, -192, 1.02);
+  holmdel(c, cam, t, { night: .93 });
+  world(c, cam, () => {
+    scientist(c, { x: -248, y: 270, s: .98, t, cheer: .9 });
+    scientist(c, { x: 251, y: 270, s: 1.02, t, variant: 1, flip: true, cheer: .9 });
+    pigeon(c, { x: -71, y: 315, s: .62, t, look: 'smug', coo: 1 });
+    pigeon(c, { x: 81, y: 316, s: .61, t, variant: 1, flip: true, look: 'happy', coo: .8 });
+  });
+  medal(c, CX, lerp(816, 856, tween(t, 7.85, 8.29)), 2.06, t);
+  card(c, 'El premio', '1978');
 }
 
 export function create(T) {
   return {
     duration: T.duration,
     shots: [
-      ['pig and potato patch', 0, starch],
-      ['farmer and manager', 1.55, argument],
-      ['two uniforms and cannon', 3.55, ranks],
-      ['steam frigate', 5.55, channel],
-      ['kaiser and angel pig', 7.55, seal],
+      ['hilltop and rotating horn', 0, hilltop],
+      ['pigeon walk, coo, peck and flight', 1.55, birds],
+      ['horn cutaway and pigeon crate', 3.45, inside],
+      ['receiver, headphones and cleaning', 5.30, listening],
+      ['expanding waves', 7.05, expansion],
+      ['medal and night celebration', 7.85, prize],
     ],
     cues: [],
     music: { bpm: 100, sections: [{ t: 0, mood: 'walk' }] },

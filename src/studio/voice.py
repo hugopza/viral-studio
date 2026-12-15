@@ -66,7 +66,7 @@ def chunk_cost(ws, max_chars, last, n_clause=2):
         return float("inf")
     cps = len(text) / max(0.25, ws[-1]["end"] - ws[0]["start"])
     return (1 + (0 if last or norm(ws[-1]["w"]) not in LEADS else 12) + (8 if len(ws) == 1 and n_clause > 1 else 0)
-            + max(0.0, cps - 24) * 2 + abs(len(text) - 17) / 12)
+            + max(0.0, cps - 24) * 2 + max(0.0, cps - 26) * 40 + abs(len(text) - 17) / 12)  # past 26 c/s fails QA
 
 
 def captions(words, max_chars=26):

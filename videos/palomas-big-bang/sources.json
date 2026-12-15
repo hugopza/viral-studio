@@ -1,0 +1,107 @@
+{
+  "consulted": "2026-12-15",
+  "verification": "Quotes checked verbatim against raw page or PDF text by the research subagent (curl + text extraction); see research.md.",
+  "sources": {
+    "lec": "https://www.nobelprize.org/uploads/2018/06/wilson-lecture-1.pdf",
+    "pw1965": "https://articles.adsabs.harvard.edu/pdf/1965ApJ...142..419P",
+    "aps2002": "https://www.aps.org/publications/apsnews/200207/history.cfm",
+    "apssite": "https://www.aps.org/funding-recognition/historic-sites/holmdel-horn-antenna",
+    "wilson2009": "https://www.cfa.harvard.edu/~rwilson/PeeblesBook_mypart.pdf",
+    "cobe": "https://science.nasa.gov/mission/cobe/science/",
+    "pcos": "https://pcos.gsfc.nasa.gov/science/big-bang.php",
+    "nobel": "https://www.nobelprize.org/prizes/physics/1978/press-release/"
+  },
+  "claims": {
+    "pigeons": {
+      "support": [
+        "lec",
+        "aps2002"
+      ],
+      "quote": "A pair of pigeons was roosting up in the small part of the horn where it enters the warm cab. They had covered the inside with a white material familiar to all city dwellers."
+    },
+    "echo": {
+      "support": [
+        "cobe"
+      ],
+      "quote": "a faint echo of radiation emitted by the original fireball should still fill the cosmos"
+    },
+    "antenna": {
+      "support": [
+        "apssite",
+        "lec"
+      ],
+      "quote": "Bell Labs radio astronomers Arno Penzias and Robert Wilson were using a large horn antenna in 1964 and 1965"
+    },
+    "noise": {
+      "support": [
+        "pw1965",
+        "aps2002"
+      ],
+      "quote": "have yielded a value about 3.5 K higher than expected"
+    },
+    "isotropic": {
+      "support": [
+        "pw1965",
+        "cobe"
+      ],
+      "quote": "This excess temperature is, within the limits of our observations, isotropic, unpolarized, and free from seasonal variations"
+    },
+    "ruledout": {
+      "support": [
+        "lec",
+        "aps2002"
+      ],
+      "quote": "when we pointed our antenna to New York City, or to any other direction on the horizon, the antenna temperature never went significantly above the thermal temperature of the earth. / Nor was it radiation from our galaxy or extraterrestrial radio sources. / We calculated a contribution of 0.9 K from its resistive loss"
+    },
+    "trap": {
+      "support": [
+        "wilson2009",
+        "aps2002"
+      ],
+      "quote": "So we cleaned up the antenna, caught the pigeons in a havahart trap"
+    },
+    "remained": {
+      "support": [
+        "aps2002",
+        "lec"
+      ],
+      "quote": "Yet still the background radiation remained. / obtained only a small reduction in antenna temperature"
+    },
+    "princeton": {
+      "support": [
+        "lec",
+        "aps2002"
+      ],
+      "quote": "Dicke, Roll, and Wilkinson were setting up an experiment to measure it. / Dicke had begun looking for evidence to support his theory"
+    },
+    "cmb": {
+      "support": [
+        "pcos",
+        "cobe"
+      ],
+      "quote": "We observe that same light today, stretched by the expansion of the universe to a cold 2.7K glow."
+    },
+    "nobel": {
+      "support": [
+        "nobel"
+      ],
+      "quote": "to be shared equally between Dr Arno A. Penzias and Dr Robert W. Wilson ... for their discovery of cosmic microwave background radiation"
+    },
+    "gold": {
+      "support": [
+        "aps2002"
+      ],
+      "quote": "Ivan Kaminow, a colleague of Penzias ..., once joked that Penzias and Wilson 'looked for dung but found gold'"
+    }
+  },
+  "not_used": [
+    "Pigeons mailed to Whippany and returning (NPR/Nokia unreadable)",
+    "The pigeons being shot (APS quotes Penzias; left out by choice)",
+    "Exact wording of 'we've been scooped' (two secondary versions)",
+    "'White dielectric material' (Wikipedia only)"
+  ],
+  "dramatised": [
+    "The scientists are generic cartoon characters, not likenesses.",
+    "On-screen years: 1964 (APS), 1978 (Nobel press release)."
+  ]
+}

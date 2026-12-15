@@ -1,0 +1,96 @@
+{
+  "id": "palomas-big-bang",
+  "language": "es",
+  "title": "Limpiaban caca de paloma y hallaron el eco del Big Bang",
+  "voice": {
+    "engine": "supertonic",
+    "name": "M1",
+    "speed": 1.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Dos científicos limpiaron caca de paloma... y encontraron el eco del Big Bang.",
+      "pause": 0.5,
+      "claims": [
+        "pigeons",
+        "echo"
+      ]
+    },
+    {
+      "id": "antena",
+      "text": "Trabajaban con una antena gigante en forma de bocina. Y oían un ruido que no se iba.",
+      "pause": 0.35,
+      "claims": [
+        "antenna",
+        "noise"
+      ]
+    },
+    {
+      "id": "todas",
+      "text": "Venía de todas partes. Igual en todas las direcciones, y en todas las estaciones.",
+      "pause": 0.35,
+      "claims": [
+        "isotropic"
+      ]
+    },
+    {
+      "id": "descartes",
+      "text": "Apuntaron a Nueva York: no era la ciudad. Ni la galaxia. Ni la propia antena.",
+      "pause": 0.45,
+      "claims": [
+        "ruledout"
+      ]
+    },
+    {
+      "id": "palomas",
+      "text": "Hasta que miraron dentro. Dos palomas vivían en la antena, y lo habían dejado todo blanco.",
+      "pause": 0.45,
+      "claims": [
+        "pigeons"
+      ]
+    },
+    {
+      "id": "limpieza",
+      "text": "Las sacaron con una trampa, y frotaron la antena a fondo. ¿Y el ruido? Seguía ahí.",
+      "pause": 0.55,
+      "claims": [
+        "trap",
+        "remained"
+      ]
+    },
+    {
+      "id": "princeton",
+      "text": "Mientras, en Princeton, otro equipo se preparaba para buscar justo eso: un resto del Big Bang.",
+      "pause": 0.45,
+      "claims": [
+        "princeton"
+      ]
+    },
+    {
+      "id": "luz",
+      "text": "Aquel ruido era la luz más antigua del universo, estirada hasta volverse microondas.",
+      "pause": 0.55,
+      "claims": [
+        "cmb"
+      ]
+    },
+    {
+      "id": "final",
+      "text": "Les dieron el Nobel. Como bromeó un compañero: buscaban caca... y encontraron oro.",
+      "pause": 0.5,
+      "claims": [
+        "nobel",
+        "gold"
+      ],
+      "speed": 1.05
+    }
+  ],
+  "description": "En 1964, dos radioastrónomos de los Laboratorios Bell, en Nueva Jersey, oían un ruido en su enorme antena de bocina que no se iba. Llegaba igual de todas las direcciones y en todas las estaciones. No venía de Nueva York, ni de la galaxia, ni de la propia antena.\n\nDentro encontraron a dos palomas que lo habían dejado todo blanco. Las sacaron con una trampa y limpiaron la antena a fondo… y el ruido seguía ahí.\n\nEra la luz más antigua del universo, el eco del Big Bang, estirada hasta volverse microondas. En 1978 les dieron el Nobel de Física. Como bromeó un compañero: buscaban caca y encontraron oro.",
+  "hashtags": [
+    "bigbang",
+    "ciencia",
+    "universo",
+    "curiosidades"
+  ]
+}
