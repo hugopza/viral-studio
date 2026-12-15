@@ -1,0 +1,135 @@
+{
+  "consulted": "2026-12-15",
+  "verification": "Quotes checked verbatim against raw page text (curl + tag stripping) in research.md, except [GPO], read via a fetch tool and not used. No 1955 primary document was read: the Sears ad, the INS story of 1 Dec 1955 and the AP story of 23 Dec 1955 are known only as quoted by the Smithsonian (NASM), the Associated Press (AP24) and Military Times (MT25). NORAD, Air Force, The Atlantic, NPR/StoryCorps and Snopes pages could not be opened (403, 402 or timeout). See research.md.",
+  "sources": {
+    "nasm": "https://airandspace.si.edu/stories/editorial/why-norad-tracks-santa",
+    "ap24": "https://fortune.com/2024/12/24/norad-santa-tracker-history-cold-war/",
+    "ap25": "https://ny1.com/nyc/all-boroughs/ap-top-news/2025/12/20/norad-continues-decades-long-tradition-of-tracking-santas-trip-around-the-world",
+    "mt25": "https://www.militarytimes.com/veterans/military-history/2025/12/24/the-real-story-of-how-norad-began-tracking-santa-claus/",
+    "mt20": "https://www.militarytimes.com/news/your-air-force/2020/12/24/is-this-santa-claus-a-misprinted-ad-and-a-good-hearted-colonel-sparked-norads-christmas-tradition/",
+    "cbs": "https://www.cbsnews.com/news/santa-tracker-2025/"
+  },
+  "claims": {
+    "call": {
+      "support": [
+        "nasm",
+        "mt25",
+        "ap25"
+      ],
+      "quote": "On November 30, 1955, a phone rang on Col. Harry Shoup’s desk at Continental Air Defense Command (CONAD). / NORAD says a child mistakenly called the combat operations center and asked to speak to Santa Claus. (The video says only «1955», no day: sources disagree on the date.)"
+    },
+    "coldwar": {
+      "support": [
+        "nasm",
+        "ap24"
+      ],
+      "quote": "CONAD was tasked with watching for a Soviet attack by air and alerting Strategic Air Command. / (AP24 headline) NORAD's Santa tracker, now used by millions, started as a morale booster during the Cold War"
+    },
+    "question": {
+      "support": [
+        "nasm"
+      ],
+      "quote": "However, when Colonel Shoup answered, the little voice on the other end asked “Is this Santa Claus?” (The caller's sex is unknown; the video never shows or names it.)"
+    },
+    "ad": {
+      "support": [
+        "ap25",
+        "nasm",
+        "mt25"
+      ],
+      "quote": "The story goes that the first phone call was either the result of a misprint or a misdial of a number included in a Sears advertisement in the Colorado Springs newspaper encouraging children to call Santa. (On screen: a generic ad from «unos grandes almacenes», invented digits, no logo.)"
+    },
+    "warning": {
+      "support": [
+        "nasm",
+        "mt20"
+      ],
+      "quote": "one caller didn’t heed the ad’s warning to “be sure and dial the correct number,” (NASM) / “Kiddies, be sure and dial the correct number.” (MT20)"
+    },
+    "unresolved": {
+      "support": [
+        "mt25",
+        "ap25"
+      ],
+      "quote": "To this day, it is unclear whether it was a misdialed number or a misprint in the original Sears newspaper ad."
+    },
+    "answer": {
+      "support": [
+        "nasm",
+        "ap24"
+      ],
+      "quote": "“There may be a guy called Santa Claus, at the North Pole, but he’s not the one I worry about coming from that direction,” was Shoup’s reply, according to an article that ran the following day. (Narrated softened: «lo que le preocupaba del Polo Norte… no era Papá Noel».)"
+    },
+    "sleigh": {
+      "support": [
+        "nasm",
+        "ap24"
+      ],
+      "quote": "The week of Christmas, Shoup’s staff added Santa and his sleigh to the plexiglass map CONAD used to track unidentified aircraft. / he recognized an opportunity when a staff member drew Santa on the glass map in 1955."
+    },
+    "erase": {
+      "support": [
+        "ap24"
+      ],
+      "quote": "A lieutenant colonel promised to have it erased. But Shoup said, “You leave it right there,” and summoned public affairs. (Shoup in 1986, as quoted by AP.)"
+    },
+    "press": {
+      "support": [
+        "nasm",
+        "ap24",
+        "mt25"
+      ],
+      "quote": "CONAD told press they “will continue to track and guard Santa and his sleigh on his trip to and from the U.S. against possible attack from those who do not believe in Christmas.” / “Santa Claus Friday was assured safe passage into the United States by the Continental Air Defense Command.” (AP, 23 Dec 1955, quoted by AP24) (Narrated as «¡Papá Noel tendría escolta!»; the video does not claim jets escorted him.)"
+    },
+    "again": {
+      "support": [
+        "nasm"
+      ],
+      "quote": "In 1956, one year after Colonel Shoup spoke with the young caller, , the Associated Press and United Press International called to ask if Shoup’s team planned to track Santa again, and CONAD confirmed they did. In 1958, the newly established North American Aerospace Defense Command (NORAD) continued—and grew—the tradition."
+    },
+    "volunteers": {
+      "support": [
+        "ap25"
+      ],
+      "quote": "More than 1,000 volunteers will be taking calls to 1-877-HI-NORAD on Christmas Eve from 4 a.m. to midnight Mountain Standard Time. (The video shows no phone number.)"
+    },
+    "calls": {
+      "support": [
+        "ap25"
+      ],
+      "quote": "Last year, about 380,000 calls came into a hangar festooned with Christmas decorations at Peterson Space Force Base in Colorado Springs — the home of NORAD. (“Last year” = 2024; on screen «380.000 llamadas en 2024».)"
+    },
+    "spanish": {
+      "support": [
+        "cbs",
+        "ap25"
+      ],
+      "quote": "updates are available in nine languages: English, French, Spanish, German, Italian, Japanese, Portuguese, Chinese and Korean. (CBS) / The website allows people to follow Santa’s journey in nine languages, including English and Japanese. (AP25; Spanish named by CBS only)"
+    }
+  },
+  "not_used": [
+    "The «secret red phone» or a hotline: a later legend, doubted by The Atlantic (2015) as reported by AP25; the video shows an ordinary desk phone",
+    "The US–Soviet hotline claim (GPO): anachronistic",
+    "Shoup's later «Ho, ho, ho! Yes, I am Santa Claus» (1999 interview): a later, warmer version; the video uses the 1955 press quote instead",
+    "«Fifty calls a day» and «hundreds of children called» (Shoup's memory in 1999, doubted)",
+    "Whether the caller was a boy or a girl (sources disagree); the child is never shown",
+    "The exact date (30 Nov vs early December vs Christmas Eve in later versions); only «1955» is used",
+    "Whether the newspaper misprinted the number or the child misdialled: unresolved, and the video says so",
+    "Radar in 1955: the sleigh was a drawing on a map; the radar sweep in the room is decoration of an air-defence centre, not a claim about how Santa was tracked",
+    "The real phone numbers (the 1955 number and today's line): the video shows invented digits only",
+    "The 1948 «unidentified sleigh» report and Eisenhower's «North Pole Command» release (real per NASM, left out for time)",
+    "The website since 1997 (NASM): left out of the narration for time; in the description",
+    "Shoup's children (living) and the StoryCorps interview: not named or depicted"
+  ],
+  "dramatised": [
+    "The colonel, the officers, the volunteers and the caller's hand are generic cartoon figures, not likenesses; no portrait of Harry Shoup.",
+    "The newspaper ad is our own generic drawing with invented digits (55-1955 and 55-1595), no store name and no logo; the real ad layout is not recreated.",
+    "The digit swap on the dial illustrates «una llamada equivocada»; nobody knows whether the ad or the caller got it wrong, and a «¿?» says so.",
+    "Santa, the sleigh and the reindeer are our own generic folklore drawings (no brand look, no named reindeer).",
+    "The map is a simplified cartoon of North America with blips at hashed positions; the sleigh drawing and the officer about to erase it are our staging of AP's account.",
+    "The newspaper headline on screen («¡Papá Noel tendrá escolta!», in an invented paper called «El Diario») paraphrases the 1955 AP and CONAD wording; it is not a facsimile.",
+    "The volunteers' room today is a generic hall with phones and Christmas jumpers; no NORAD emblem or programme logo.",
+    "The «unknown dots» coming from the north in the «respuesta» shot illustrate what an air-defence centre watched for; they are not a record of a real track.",
+    "The 1956 and 1958 tags and the green track around the flying sleigh in the «hoy» shot are a cartoon of «tracking», not a picture of NORAD's real system."
+  ]
+}

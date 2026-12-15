@@ -1,0 +1,149 @@
+{
+  "id": "norad-santa",
+  "language": "es",
+  "title": "Llamaron a Papá Noel y contestó un coronel",
+  "voice": {
+    "engine": "supertonic",
+    "name": "M1",
+    "speed": 1.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Llamaron a Papá Noel... ¡y contestó un coronel!",
+      "pause": 0.6,
+      "claims": [
+        "call",
+        "question"
+      ],
+      "speed": 1.15
+    },
+    {
+      "id": "guerra",
+      "text": "Guerra Fría. Aquí se vigilaba el cielo por si llegaba un ataque.",
+      "pause": 0.45,
+      "claims": [
+        "coldwar"
+      ],
+      "speed": 1.25
+    },
+    {
+      "id": "llamada",
+      "text": "Suena el teléfono del coronel Harry Shoup. Una vocecita: ¿Eres Papá Noel?",
+      "pause": 0.7,
+      "claims": [
+        "call",
+        "question"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "anuncio",
+      "text": "El número venía en un anuncio del periódico: ¡Llama a Papá Noel!",
+      "pause": 0.45,
+      "claims": [
+        "ad"
+      ],
+      "speed": 1.25
+    },
+    {
+      "id": "aviso",
+      "text": "Y el anuncio hasta avisaba: ¡marca bien el número!",
+      "pause": 0.7,
+      "claims": [
+        "warning"
+      ],
+      "speed": 1.15
+    },
+    {
+      "id": "duda",
+      "text": "Aún hoy no se sabe quién falló: quien marcó... o el periódico.",
+      "pause": 0.6,
+      "claims": [
+        "unresolved"
+      ],
+      "speed": 1.0
+    },
+    {
+      "id": "respuesta",
+      "text": "Según la prensa, el coronel contestó que lo que le preocupaba del Polo Norte... ¡no era Papá Noel!",
+      "pause": 0.7,
+      "claims": [
+        "answer"
+      ],
+      "speed": 1.1
+    },
+    {
+      "id": "trineo",
+      "text": "Esa Navidad, alguien dibujó un trineo... en el mapa donde seguían los aviones.",
+      "pause": 0.5,
+      "claims": [
+        "sleigh"
+      ],
+      "speed": 1.25
+    },
+    {
+      "id": "dejalo",
+      "text": "Iban a borrarlo. Pero el coronel dijo: ¡déjalo ahí!",
+      "pause": 0.6,
+      "claims": [
+        "erase"
+      ],
+      "speed": 1.1
+    },
+    {
+      "id": "prensa",
+      "text": "Y avisaron a la prensa: ¡Papá Noel tendría escolta!",
+      "pause": 0.6,
+      "claims": [
+        "press"
+      ],
+      "speed": 1.05
+    },
+    {
+      "id": "hoy",
+      "text": "Al año siguiente, repitieron. Y hoy lo sigue NORAD cada Nochebuena...",
+      "pause": 0.4,
+      "claims": [
+        "again",
+        "volunteers"
+      ],
+      "speed": 1.25
+    },
+    {
+      "id": "voluntarios",
+      "text": "¡con más de mil voluntarios al teléfono! También en español.",
+      "pause": 0.7,
+      "claims": [
+        "volunteers",
+        "calls",
+        "spanish"
+      ],
+      "speed": 1.15
+    },
+    {
+      "id": "final",
+      "text": "Se equivocaron de número... ¡y acertaron!",
+      "pause": 0.5,
+      "claims": [
+        "unresolved",
+        "press"
+      ],
+      "speed": 1.05
+    }
+  ],
+  "description": "En 1955, en plena Guerra Fría, sonó un teléfono en el Mando de Defensa Aérea Continental de Estados Unidos (CONAD), en Colorado Springs, el centro que vigilaba el cielo por si llegaba un ataque aéreo. Contestó el coronel Harry Shoup, y una vocecita le preguntó si era Santa Claus. El número salía en un anuncio de los grandes almacenes Sears en el periódico local, que invitaba a los niños a llamar a Papá Noel y les avisaba de que marcaran bien el número. Aún hoy no se sabe si se equivocó quien llamó o si el anuncio llevaba el número mal impreso.\n\nSegún la prensa del día siguiente, el coronel contestó que quizá hubiera un Santa Claus en el Polo Norte, pero que no era eso lo que le preocupaba que llegara desde allí. Años después, él contaba una versión más tierna. Esa Navidad, alguien del equipo dibujó a Papá Noel y su trineo en el mapa de plexiglás donde seguían los aviones. Iban a borrarlo, pero Shoup dijo que lo dejaran y avisó a la prensa: el mando seguiría y escoltaría a Papá Noel en su viaje. En 1956 la prensa volvió a preguntar y lo repitieron; en 1958 lo heredó el nuevo NORAD, el Mando de Defensa Aeroespacial de Norteamérica, y en 1997 llegó la web del rastreador de Papá Noel.\n\nHoy, cada Nochebuena, más de mil voluntarios atienden el teléfono de NORAD Tracks Santa. En 2024 recibieron unas 380.000 llamadas, y el viaje se puede seguir en nueve idiomas, también en español. Fuentes: Museo Nacional del Aire y del Espacio (Smithsonian), Associated Press, Military Times y CBS News. No hemos leído los documentos originales de 1955.\n\nVoz generada por ordenador. Dibujos y animación propios: el coronel, los oficiales, los voluntarios y Papá Noel son personajes genéricos, no retratos; el anuncio, los números de teléfono y el mapa son inventados o simplificados, sin logotipos.",
+  "hashtags": [
+    "navidad",
+    "papanoel",
+    "santaclaus",
+    "historia"
+  ],
+  "cover": {
+    "t": 1.9,
+    "lines": [
+      "¿PAPÁ NOEL?",
+      "CONTESTÓ UN CORONEL"
+    ]
+  }
+}
