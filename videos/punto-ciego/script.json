@@ -1,0 +1,134 @@
+{
+  "id": "punto-ciego",
+  "language": "es",
+  "title": "Tienes un punto ciego en cada ojo y nunca lo has notado",
+  "voice": {
+    "engine": "supertonic",
+    "name": "M1",
+    "speed": 1.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Ahora mismo hay un agujero en lo que ves. ¡Y tu cerebro lo está tapando!",
+      "pause": 0.6,
+      "claims": [
+        "hole",
+        "unnoticed"
+      ],
+      "speed": 1.15
+    },
+    {
+      "id": "nervio",
+      "text": "Cada ojo tiene un punto ciego: justo donde salen sus cables, el nervio óptico.",
+      "pause": 0.4,
+      "claims": [
+        "eachEye",
+        "opticNerve"
+      ],
+      "speed": 1.25
+    },
+    {
+      "id": "luz",
+      "text": "Ahí no hay ni conos ni bastones. ¡Nada que capte la luz!",
+      "pause": 0.6,
+      "claims": [
+        "noReceptors"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "lunas",
+      "text": "¡Y es enorme! En ese hueco cabrían unas diez lunas llenas, en fila.",
+      "pause": 0.7,
+      "claims": [
+        "size",
+        "moon"
+      ],
+      "speed": 1.1
+    },
+    {
+      "id": "prueba",
+      "text": "Pruébalo: tapa tu ojo izquierdo... y mira fijamente la cruz.",
+      "pause": 0.5,
+      "claims": [
+        "test"
+      ],
+      "speed": 1.05
+    },
+    {
+      "id": "acerca",
+      "text": "Acerca o aleja el móvil, despacio, a un palmo de la cara... hasta que el punto desaparezca.",
+      "pause": 1.5,
+      "claims": [
+        "test",
+        "distance"
+      ],
+      "speed": 1.05
+    },
+    {
+      "id": "ajusta",
+      "text": "¿Se ha ido? Si no, prueba un poco más cerca, o más lejos.",
+      "pause": 1.0,
+      "claims": [
+        "distance"
+      ],
+      "speed": 1.05
+    },
+    {
+      "id": "relleno",
+      "text": "No ves un agujero: tu cerebro lo rellena con lo que hay al lado.",
+      "pause": 0.6,
+      "claims": [
+        "fill"
+      ],
+      "speed": 1.1
+    },
+    {
+      "id": "mariotte",
+      "text": "Lo descubrió Mariot en 1668... ¡con dos papelitos en una pared!",
+      "pause": 0.5,
+      "claims": [
+        "mariotte",
+        "papers"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "error",
+      "text": "¡Pero sacó la conclusión equivocada! Pensó que no vemos con la retina.",
+      "pause": 0.6,
+      "claims": [
+        "choroid"
+      ],
+      "speed": 1.1
+    },
+    {
+      "id": "pulpo",
+      "text": "¿Y el pulpo? Sus cables salen por detrás de la retina... y no tiene punto ciego.",
+      "pause": 0.6,
+      "claims": [
+        "inverted",
+        "octopus"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "final",
+      "text": "Tú sí, en cada ojo. Y tu cerebro lleva toda la vida tapándolo.",
+      "pause": 0.5,
+      "claims": [
+        "eachEye",
+        "unnoticed"
+      ],
+      "speed": 1.05
+    }
+  ],
+  "description": "Cada uno de tus ojos tiene un punto ciego: la zona de la retina por donde salen las fibras nerviosas que forman el nervio óptico. Ahí no hay conos ni bastones, así que esa zona no capta la luz. No es pequeño: mide unos 5 por 8 grados de tu campo de visión, lo bastante para que quepan unas diez lunas llenas una al lado de otra. Aun así, nunca lo notas: con los dos ojos abiertos, cada ojo cubre el hueco del otro, y con uno cerrado el cerebro lo rellena con lo que hay alrededor. Cómo lo hace exactamente todavía se discute.\n\nPara probarlo: tapa tu ojo izquierdo, mira fijamente la cruz con el derecho y acerca o aleja el móvil despacio, más o menos a un palmo de la cara (unos 20 cm), hasta que el punto negro desaparezca. Depende del tamaño de tu pantalla, así que si no pasa, prueba un poco más cerca o más lejos, y sin mover el ojo. Si no te funciona, normalmente es cuestión de distancia o de mantener la mirada quieta.\n\nLo descubrió el francés Edme Mariotte en 1668: pegó dos papelitos redondos en una pared, cerró un ojo y, a unos tres metros, uno de ellos desapareció. La Royal Society de Londres publicó un resumen ese mismo año. Pero Mariotte sacó una conclusión equivocada: pensó que no vemos con la retina, sino con la coroides, la capa que hay detrás. En los pulpos, las fibras nerviosas salen por detrás de la retina, y su ojo no tiene punto ciego.\n\nVoz generada por ordenador. Dibujos y animación propios; Mariotte es un personaje genérico, no un retrato.",
+  "hashtags": [
+    "puntociego",
+    "ojo",
+    "cerebro",
+    "ciencia"
+  ]
+}

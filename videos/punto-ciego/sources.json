@@ -1,0 +1,152 @@
+{
+  "consulted": "2026-12-15",
+  "verification": "Quotes checked verbatim against raw page text (curl + tag stripping, pdftotext for PDFs), except wang, read through a summarising fetch tool (near-verbatim). NBK11145 blocked automated access (reCAPTCHA); its main text was read via a public mirror, and Box A from the 3rd-edition PDF (purves3). Degree signs restored in PDF extractions. See research.md.",
+  "sources": {
+    "ncbi": "https://www.ncbi.nlm.nih.gov/books/NBK11145/",
+    "purves3": "https://www.mbfys.ru.nl/~johnvo/InfoInternships/StartupPapers/Purves-Ch10-Ch13.pdf",
+    "webvision": "https://webvision.med.utah.edu/book/part-i-foundations/simple-anatomy-of-the-retina/",
+    "scholarpedia": "http://www.scholarpedia.org/article/The_Blind_Spot",
+    "meermeier": "https://www.uni-muenster.de/imperia/md/content/psyifp/ae_lappe/meermeier_2023.pdf",
+    "wang": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5522496",
+    "nasamoon": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html",
+    "philtrans": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-101271/",
+    "wikisource": "https://en.wikisource.org/wiki/Philosophical_Transactions/Volume_3/Number_35",
+    "dsb": "https://www.encyclopedia.com/people/science-and-technology/physics-biographies/edme-mariotte",
+    "lindahall": "https://www.lindahall.org/about/news/scientist-of-the-day/edme-mariotte",
+    "yoshida": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4652037/",
+    "wikibs": "https://en.wikipedia.org/wiki/Blind_spot_(vision)"
+  },
+  "claims": {
+    "hole": {
+      "support": [
+        "purves3",
+        "scholarpedia"
+      ],
+      "quote": "all of us have a physiological scotoma of which we are quite unaware, the so-called \"blind spot.\" The blind spot is the substantial gap in each monocular visual field / resulting in a hole in the photoreceptor mosaic."
+    },
+    "unnoticed": {
+      "support": [
+        "purves3"
+      ],
+      "quote": "How can we be unaware of such a large defect in the visual field (typically about 5°×8°)? / When the world is viewed monocularly, the visual system appears to \"fill-in\" the missing part of the scene based on the information supplied by the regions surrounding the optic disk."
+    },
+    "eachEye": {
+      "support": [
+        "purves3"
+      ],
+      "quote": "The blind spot is the substantial gap in each monocular visual field that corresponds to the location of the optic disk, the receptor-free region of the retina where the optic nerve leaves the eye"
+    },
+    "opticNerve": {
+      "support": [
+        "ncbi",
+        "purves3",
+        "scholarpedia"
+      ],
+      "quote": "Ganglion cell axons exit the retina through a circular region in its nasal part called the optic disk (or optic papilla), where they bundle together to form the optic nerve. / The natural blind spot occurs where axons passing over the front of the retina converge to form the head of the optic nerve"
+    },
+    "noReceptors": {
+      "support": [
+        "ncbi",
+        "purves3"
+      ],
+      "quote": "This region of the retina contains no photoreceptors and, because it is insensitive to light, produces the perceptual phenomenon known as the blind spot (Box A)."
+    },
+    "size": {
+      "support": [
+        "purves3",
+        "meermeier"
+      ],
+      "quote": "typically about 5°×8° / ranges in length from 5° to 7° on the horizontal meridian and from 7.5° to 10° on the vertical meridian"
+    },
+    "moon": {
+      "support": [
+        "nasamoon",
+        "purves3",
+        "meermeier"
+      ],
+      "quote": "Apparent diameter (seconds of arc) 1896 (= 0.527°). Our arithmetic, not a sourced figure: a width of 5–5.5° divided by 0.527° gives about 9.5–10.4 full moons side by side, so the video says «unas diez»."
+    },
+    "test": {
+      "support": [
+        "purves3",
+        "scholarpedia"
+      ],
+      "quote": "To find the \"blind spot\" of the right eye, close the left eye and fixate on the X shown in the figure here / Fixate the O with only the right eye open, and move your head slowly nearer and further until at a certain distance (about 25 cm) the X will disappear, when it falls on the blind spot of the open right eye."
+    },
+    "distance": {
+      "support": [
+        "scholarpedia",
+        "meermeier",
+        "wang"
+      ],
+      "quote": "move your head slowly nearer and further until at a certain distance (about 25 cm) the X will disappear / Located approximately 15 to 20 degrees in the temporal periphery / Mean and standard deviation of horizontal and vertical NBSL were 14.33° ± 1.37° and −2.06° ± 1.27°. (Phone layout: marks about 910 px apart on a 1080 px-wide frame; our own geometry gives about 20 cm on a typical phone, which is why the video says «a un palmo» and asks to move nearer or further. Untested on real phones.)"
+    },
+    "fill": {
+      "support": [
+        "purves3",
+        "scholarpedia"
+      ],
+      "quote": "the visual system appears to \"fill-in\" the missing part of the scene based on the information supplied by the regions surrounding the optic disk. / They are either filled in perceptually (a remarkable phenomenon) or they are ignored and so not seen."
+    },
+    "mariotte": {
+      "support": [
+        "philtrans",
+        "wikisource",
+        "dsb"
+      ],
+      "quote": "Numb. 35. PHILOSOPHICAL TRANSACTIONS. Monday, May, 18. 1668. / an Epistle of the Discoverer Monsieur L' Abbe Mariotte, of Dyons, to Monsieur Pecquet / Also in 1668 Mariotte published his first work, Nouvelle découverte touchant la veüe"
+    },
+    "papers": {
+      "support": [
+        "philtrans",
+        "lindahall"
+      ],
+      "quote": "I fastn'd on an obscure Wall about the hight of my Eye, a small round paper, to serve me for a fixt point of Vision; and I fastned such an other on the side thereof towards my right hand, at the distance of about 2. foot; but somewhat lower than the first / being about 10. foot distant, the second paper totally disappear'd. (On screen: «a unos 3 metros», from «about 10. foot».)"
+    },
+    "choroid": {
+      "support": [
+        "philtrans",
+        "dsb"
+      ],
+      "quote": "This Experiment hath given me cause to doubt, Whether Vision was indeed perform'd in the Retina (as is the Common opinion) or rather in that other Membrane, which at the bottom of the Eye is seen through the Retina, and is called the Choroides. / startled him into abandoning the traditional (and correct) view that images in the eye are formed on the retina"
+    },
+    "inverted": {
+      "support": [
+        "ncbi",
+        "webvision",
+        "scholarpedia"
+      ],
+      "quote": "light rays must pass through various non-light-sensitive elements of the retina as well as the retinal vasculature … before reaching the outer segments of the photoreceptors / Light must, therefore, travel through the thickness of the retina before striking and activating the rods and cones / axons passing over the front of the retina converge to form the head of the optic nerve"
+    },
+    "octopus": {
+      "support": [
+        "scholarpedia",
+        "yoshida",
+        "wikibs"
+      ],
+      "quote": "Natural blind spots are present only in the eyes of vertebrates; cephalopods, such as octopus, more rationally have retinal axons that pass over the back of the retina, so the optic nerve does not have to pass through the photoreceptor layer to exit the eye. / The visual neurons of cephalopods are located outside of the retina. / In octopus eyes, the nerve fibers route behind the retina, and do not block light or disrupt the retina."
+    }
+  },
+  "not_used": [
+    "«Más de cien lunas» by area (our own estimate from a 5°×8° oval; not a sourced figure)",
+    "An exact moon count; the video says «unas diez», and on screen «≈ 10»",
+    "Scholarpedia's size (about 4°) and position (about 10°): they contradict the textbook and measurement papers",
+    "«Asombró a la corte francesa» (Purves only), Louis XIV seeing it in person, and Mariotte presenting at the Royal Society in person: not supported",
+    "Mariotte as «abad» (clerical status uncertain) and any birth year (unknown)",
+    "Mariotte predicting the blind spot from dissections before testing it (true per Phil. Trans., left out for time)",
+    "King Charles II «beheading» courtiers with his blind spot: hearsay only",
+    "Why the retina is built this way (pigment epithelium and choroid nourish the photoreceptors) and Müller cells as light guides (press article only): left out; the video never says the eye is badly designed",
+    "«El pulpo ve mejor que nosotros»: not supported; not said",
+    "Exact position (about 15° to the side, slightly below the horizontal): used only to lay out the test, not narrated",
+    "Whether filling-in is active painting or the gap being ignored: unsettled; the narration uses the textbook framing «lo rellena con lo que hay al lado»",
+    "The Paris demonstration in the king's library (true per Phil. Trans., left out for time); the 3 m distance appears only as on-screen text and in the description (primary: «about 10. foot»)"
+  ],
+  "dramatised": [
+    "Eyes, the brain and the octopus have cartoon faces; the brain «painting» the gap is a visual metaphor for filling-in, not a mechanism.",
+    "The eye cross-sections are simplified diagrams: nerve fibres are drawn as a few thick «cables», and the layers, vessels and proportions are not to scale.",
+    "Edme Mariotte is a generic 17th-century figure with a wig, not a likeness (no portrait of him is known to us).",
+    "The ten moons are drawn across a cartoon blind spot to show the comparison; they are not an image of the real visual field.",
+    "The narration spells his name «Mariot» so the synthetic voice says it closer to the French; the screen shows «Edme Mariotte».",
+    "The phone test layout (cross at x = 90 px, dot at x = 1000 px, y = 430 px) is our own geometry from the sourced angles, not tested on real phones."
+  ]
+}
