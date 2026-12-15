@@ -15,7 +15,7 @@ export function create(T) {
   const L = Object.fromEntries(T.lines.map(l => [l.id, l])), cut = id => L[id].start - .14;
   const duration = Math.round((L.final.end + .75) * 30) / 30;
   const k0 = {
-    coco: when('hook', 'coco'), mira: when('hook', 'pues'), quien: when('hook', 'quién'), go: when('hook', 'pulpo'),
+    desm: when('hook', 'desmontada'),
     arena: when('arena', 'arena'), esc: when('arena', 'escondites'), blanda: when('arena', 'tiene'), bocado: when('arena', 'bocado'),
     halla: when('coco', 'encuentra'), saca: when('coco', 'saca'), limpia: when('coco', 'limpia'), agua: when('coco', 'agua', 'end'),
     apila: when('zancos', 'encaja'), encaja: when('zancos', 'dentro'), sienta: when('zancos', 'sienta'), ocho: when('zancos', 'ocho'), zancos: when('zancos', 'zancos'), anda: when('zancos', 'echa'),
@@ -25,19 +25,18 @@ export function create(T) {
     reido: when('risa', 'reído'), pulpo: when('final', 'pulpo'), mudanza: when('final', 'mudanza'),
   };
 
-  // 1: "¿Ves este coco?" A coconut alone on the sand, then eight arms come out and it stands up and walks off
+  // 1: in medias res, the silliest walk in the sea
   function hook(c, t) {
-    const R = k0.quien - .08, go = k0.go, tw = ring(t, k0.coco + .15, 5, 6);
-    const grow = t < R ? 0 : ease.back(inv(R, R + .38, t)), rise = ease.out(inv(R + .12, R + .62, t));
-    const X = t < go ? 0 : SPEED * ((t - go) - .25 * (1 - Math.exp(-(t - go) / .25)));
-    const pull = ease.io(inv(R, R + .95, t));
-    const cam = camera(X * .92 + lerp(0, 25, pull), lerp(-95, -370, pull), lerp(2.05, 1.1, pull), t > R && t < R + .12 ? 6 : 0, t);
+    const x = t * SPEED, d = k0.desm, j = ring(t, d, 4, 3.4);
+    const cam = camera(x + 25, keys(t, [[0, -350], [.9, -370], [d, -370], [d + .3, -440]]), keys(t, [[0, 1.26], [.9, 1.1], [d - .1, 1.1], [d + .25, 1.3], [9, 1.34]]));
     sea(c, cam, t);
     world(c, cam, () => stilts(c, {
-      x: X, t, grow, rise, sink: keys(t, [[k0.mira - .05, 420], [k0.mira + .2, 175, ease.back], [R, 175], [R + .3, 0, ease.out]]), walk: t < go ? 0 : 1, stiff: () => ease.out(inv(R + .2, R + .5, t)), tilt: tw * .07, dy: -Math.abs(tw) * 14, sq: ring(t, R + .5, 4, 5) * .14,
-      look: t < R ? [Math.sin(t * 6) * .8, .6] : t < go ? [0, .2] : [.9, .1], lid: t < R + .2 ? .3 : Math.max(.1, blink(t)), brow: t < go ? .5 : -.2, lag: -.34 * inv(go, go + .5, t),
+      x, t, sep: .42 + tween(t, d - .05, d + .12, ease.out) * 1.15 * (1 - tween(t, d + .75, d + .95, ease.in)), tilt: j * .13, sq: j * .12,
+      look: [lerp(.1, .2, inv(d, d + .2, t)), t > d ? .75 : .1], lid: Math.max(.12, blink(t)), brow: -.2,
     }));
     for (let i = 0; i < 4; i++) bubbles(c, t, .3 + i * .9, 420, 560, 4, { r: 12 });
+    const tag = ease.back(inv(.15, .45, t)) * (1 - ease.in(inv(cut('arena') - .35, cut('arena') - .05, t))); // it is real: say where it was filmed
+    if (tag > 0) at(c, CX, 150, -.03, tag * .88, tag * .88, () => { c.beginPath(); c.roundRect(-330, -62, 660, 124, 62); ink(c, '#ffd84a', 10); text(c, 'Filmado en Indonesia', 0, 2, 66, { lw: 0, fill: INK }); });
   }
 
   // 2: from the palm trees down to an empty plain
@@ -318,7 +317,7 @@ export function create(T) {
   const cue = (t, sfx, gain = 1, o = {}) => ({ t: +Math.max(0, t).toFixed(3), sfx, gain, ...o }), stride = 210 / SPEED / 4;
   const steps = (a, b, gain) => Array.from({ length: Math.max(0, Math.floor((b - a) / stride)) }, (_, i) => cue(a + i * stride, 'tap', gain * (i % 2 ? .8 : 1), { pitch: 1 + (i % 4) * .06 }));
   const cues = [
-    cue(k0.coco + .15, 'clonk', .7, { pitch: .9 }), cue(k0.mira - .05, 'slide_up', .35, { pitch: 1.3 }), cue(k0.quien - .1, 'pop', .9), cue(k0.quien, 'slide_up', .6), cue(k0.quien + .5, 'boing', .7), ...steps(k0.go + .1, cut('arena') - .1, .5),
+    ...steps(.1, cut('arena') - .1, .5), cue(k0.desm - .03, 'clonk', .9), cue(k0.desm + .9, 'clonk', .8, { pitch: .85 }),
     cue(cut('arena') + .55, 'whoosh', .9), cue(cut('arena') + .9, 'bubbles', .7, { dur: 1 }), cue(k0.blanda + .4, 'boing', .8), cue(k0.bocado - .06, 'pop', .9), cue(k0.bocado + .1, 'shimmer', .6),
     cue(k0.saca + .18, 'pop'), cue(k0.saca + .2, 'whoosh', .6), cue(k0.limpia + .18, 'jet', .9, { dur: k0.agua - k0.limpia - .15 }), cue(k0.agua, 'shimmer', .7),
     cue(k0.encaja + .12, 'clonk'), cue(k0.sienta - .12, 'slide_up', .5), cue(k0.sienta + .4, 'thud', .7), cue(k0.sienta + .41, 'clonk', .6, { pitch: .8 }),
@@ -328,6 +327,6 @@ export function create(T) {
     ...[0, 1, 2].map(i => cue(cut('tool') + .34 + i * .22, 'pop', .5, { pitch: 1 + i * .15 })), cue(k0.herr, 'shimmer', .7), cue(k0.impro, 'whoosh', .7), cue(k0.lleva + .15, 'clonk', .8), cue(k0.caso, 'pop', .5, { pitch: 1.4 }),
     cue(k0.reido - .6, 'laugh_bubbles', .8, { dur: 2.2 }), ...steps(cut('final') + .1, duration - .2, .45), cue(k0.pulpo, 'boing', .7), cue(k0.mudanza - .62, 'thud', .6), cue(k0.mudanza - .55, 'clonk', .6),
   ].sort((a, b) => a.t - b.t);
-  const music = { bpm: 112, sections: [{ t: 0, mood: 'sneaky' }, { t: k0.quien - .1, mood: 'walk' }, { t: cut('arena'), mood: 'sneaky' }, { t: cut('zancos'), mood: 'walk' }, { t: k0.peligro - .9, mood: 'danger' }, { t: cut('tool'), mood: 'warm' }, { t: cut('final'), mood: 'walk' }] };
+  const music = { bpm: 112, sections: [{ t: 0, mood: 'walk' }, { t: cut('arena'), mood: 'sneaky' }, { t: cut('zancos'), mood: 'walk' }, { t: k0.peligro - .9, mood: 'danger' }, { t: cut('tool'), mood: 'warm' }, { t: cut('final'), mood: 'walk' }] };
   return { duration, shots, cues, music };
 }

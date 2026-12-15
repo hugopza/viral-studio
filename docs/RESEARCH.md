@@ -40,3 +40,11 @@ Hypotheses to test later: (1) one concrete, strange protagonist beats a generic 
 - YouTube asks to disclose *realistic* AI content; "Creators don't need to disclose non-realistic content that's made with AI" ([source](https://support.google.com/youtube/answer/14328491)). Nothing found specifically about TTS.
 - YouTube does not monetise "content that is repetitive or mass-produced", naming AI content from "generic or unoriginal templates" ([source](https://support.google.com/youtube/answer/1311392)). Hence new scenes per topic.
 - TikTok requires labels on realistic-looking AI content ([source](https://www.tiktok.com/community-guidelines/en/integrity-authenticity)). API posts from unaudited clients stay private ([source](https://developers.tiktok.com/doc/content-posting-api-get-started/)), so start with manual upload.
+
+## Hooks: what the evidence says (subagent, 2026-12-15)
+No peer-reviewed study isolates what to say or show in the first seconds of a short video. What exists:
+- TikTok's official ads guidance: hook in the first 6 s, "introduce your content proposition in the first 3 seconds", use text overlays. Unquantified. https://ads.tiktok.com/help/article/creative-best-practices?lang=en
+- YouTube defines "stayed to watch" (past the first seconds of a Short) but publishes no benchmark or hook advice. https://support.google.com/youtube/answer/12220281
+- Mukherjee, Dutta & De Bruyn (2022), J. Acad. Marketing Science 50(3): clickbait headlines raised perceived missing information but got fewer shares in a field study of 19,386 articles. Headlines, not video. https://pmc.ncbi.nlm.nih.gov/articles/PMC8799425
+- Loewenstein (1994) information-gap theory supports opening a question; not tested on video hooks (papers not read, summaries only).
+Working rules: state the premise in the first sentence; open a question the video answers; keep the promise; on-screen text that adds context instead of repeating the narration; then compare "stayed to watch" between variants in YouTube Studio.

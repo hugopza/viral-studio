@@ -4,32 +4,32 @@
   "title": "El pulpo que se lleva la casa a cuestas",
   "voice": {
     "engine": "supertonic",
-    "name": "M4",
-    "speed": 1.12
+    "name": "M1",
+    "speed": 1.0
   },
   "lines": [
     {
       "id": "hook",
-      "text": "¿Ves este coco? Pues mira quién lo lleva. Un pulpo, con la casa a cuestas.",
-      "pause": 0.35,
+      "text": "Este pulpo se lleva la casa a cuestas. Y la lleva desmontada.",
+      "pause": 0.5,
       "claims": [
         "carry",
-        "stilts"
+        "assemble",
+        "place"
       ]
     },
     {
       "id": "arena",
-      "text": "Lo han filmado en Indonesia, sobre un fondo de arena casi sin escondites. Y tiene el cuerpo blando: un bocado perfecto.",
-      "pause": 0.35,
+      "text": "Y le hace falta: en ese fondo de arena hay pocos escondites. Y tiene el cuerpo blando. Un bocado fácil.",
+      "pause": 0.45,
       "claims": [
-        "place",
         "habitat",
         "soft"
       ]
     },
     {
       "id": "coco",
-      "text": "Pero a veces encuentra medio coco enterrado. Lo saca, y lo limpia a chorros de agua.",
+      "text": "Pero a veces encuentra mitades de coco enterradas. Las saca, y las limpia a chorros de agua.",
       "pause": 0.3,
       "claims": [
         "dig"
@@ -37,16 +37,17 @@
     },
     {
       "id": "zancos",
-      "text": "Luego encaja una mitad dentro de otra, se sienta encima, pone los ocho brazos rígidos como zancos, y echa a andar.",
+      "text": "Encaja una mitad dentro de otra, y se sienta encima. Con los ocho brazos rígidos como zancos, echa a andar.",
       "pause": 0.55,
       "claims": [
+        "carry",
         "stilts"
       ]
     },
     {
       "id": "metros",
-      "text": "Así puede recorrer hasta veinte metros. Y lo más raro: mientras camina, los cocos no le protegen de nada.",
-      "pause": 0.3,
+      "text": "Así puede recorrer hasta veinte metros. Lo raro es que, al andar, los cocos no le protegen de nada.",
+      "pause": 0.55,
       "claims": [
         "distance",
         "noprotection"
@@ -54,7 +55,7 @@
     },
     {
       "id": "peligro",
-      "text": "¿Y para qué los carga, entonces? Para luego. Si aparece un peligro, junta las dos mitades, se mete dentro, y cierra.",
+      "text": "¿Y para qué los carga, entonces? Para luego. Si hay peligro, junta las mitades. Se mete dentro, y cierra.",
       "pause": 0.55,
       "claims": [
         "assemble"
@@ -62,16 +63,16 @@
     },
     {
       "id": "tool",
-      "text": "Por eso los investigadores hablan de herramientas: no improvisa un escondite, se lo lleva por si acaso.",
-      "pause": 0.3,
+      "text": "Por eso los investigadores hablan de herramientas. No improvisa un escondite: se lo lleva por si acaso.",
+      "pause": 0.45,
       "claims": [
         "tool"
       ]
     },
     {
       "id": "risa",
-      "text": "Uno de ellos, Julian Finn, contó que nunca se había reído tanto bajo el agua.",
-      "pause": 0.3,
+      "text": "Y verlo andar tenía su gracia. Julian Finn contó que nunca se había reído tanto bajo el agua.",
+      "pause": 0.6,
       "claims": [
         "laugh"
       ]
@@ -79,7 +80,6 @@
     {
       "id": "final",
       "text": "Normal. Acababa de ver a un pulpo haciendo la mudanza.",
-      "speed": 1.02,
       "pause": 0.5,
       "claims": [
         "laugh"

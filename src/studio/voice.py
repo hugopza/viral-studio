@@ -55,20 +55,44 @@ def srt_time(t):
     return f"{ms // 3600000:02}:{ms // 60000 % 60:02}:{ms // 1000 % 60:02},{ms % 1000:03}"
 
 
-def captions(words, max_chars=26, max_words=4):
-    """Group words into short captions, breaking on punctuation and line ends."""
-    caps, cur = [], []
+LEADS = set("a al con de del el en la las le lo los mas para por que se sin sobre su sus un una unos y o ni como".split())
+
+
+def chunk_cost(ws, max_chars, last, n_clause=2):
+    """How bad a caption made of these words is: too long, ends on a word that leads on, one lonely word, too fast to read."""
+    text = " ".join(w["w"] for w in ws)
+    if len(text) > max_chars and len(ws) > 1:
+        return float("inf")
+    cps = len(text) / max(0.25, ws[-1]["end"] - ws[0]["start"])
+    return (1 + (0 if last or norm(ws[-1]["w"]) not in LEADS else 12) + (8 if len(ws) == 1 and n_clause > 1 else 0)
+            + max(0.0, cps - 24) * 2 + abs(len(text) - 17) / 12)
+
+
+def captions(words, max_chars=26):
+    """Group words into short captions: split each clause (up to punctuation or line end) where the chunks read best."""
+    clauses, cur = [], []
     for w in words:
-        if cur and (w["line"] != cur[-1]["line"] or len(" ".join(x["w"] for x in cur + [w])) > max_chars):
-            caps.append(cur); cur = []
+        if cur and w["line"] != cur[-1]["line"]:
+            clauses.append(cur); cur = []
         cur.append(w)
-        if len(cur) >= max_words or re.search(r"[.,:;?!…]$", w["w"]):
-            caps.append(cur); cur = []
+        if re.search(r"[.,:;?!…]$", w["w"]):
+            clauses.append(cur); cur = []
     if cur:
-        caps.append(cur)
-    for p, c in zip(caps, caps[1:]):  # no one-word leftovers when the previous caption can lend a word
-        if len(c) == 1 and len(p) >= 3 and p[-1]["line"] == c[0]["line"] and not re.search(r"[.,:;?!…]$", p[-1]["w"]) and len(p[-1]["w"] + c[0]["w"]) < max_chars:
-            c.insert(0, p.pop())
+        clauses.append(cur)
+    caps = []
+    for cl in clauses:  # dynamic programming over the split points of one clause
+        n, best = len(cl), [(0.0, 0)] + [(float("inf"), 0)] * len(cl)
+        for b in range(1, n + 1):
+            for a in range(max(0, b - 6), b):
+                c = best[a][0] + chunk_cost(cl[a:b], max_chars, b == n, n)
+                if c < best[b][0]:
+                    best[b] = (c, a)
+        cuts, b = [], n
+        while b:
+            cuts.append(b); b = best[b][1]
+        prev = 0
+        for b in reversed(cuts):
+            caps.append(cl[prev:b]); prev = b
     out = []
     for c in caps:  # too brief to read on its own: join it to the next one
         p = out[-1] if out else None

@@ -10,8 +10,9 @@ Updated 2026-12-15. Phase 1: Hugo watched cut 1, liked the story, asked for a st
 
 ## Decisions
 - Canvas 2D in headless Chromium, not Remotion: both agents reached it independently. Revisit if iteration in an editor becomes the bottleneck.
-- Voice: Supertonic 3 `M4` at speed 1.12 (final line 1.02), provisional until Hugo listens. Tasting of 11 voices with the new hook: `experiments/tts/tasting.py` -> `output/voice_tasting/` (report.md). Every Kokoro voice lost the question in "¿Ves este coco?" (Whisper heard "Es este coco"); M4 was the only one transcribed word for word. Supertonic weights are OpenRAIL-M: each published video must disclose that the voice is machine-generated.
-- Hook (cut 2): "¿Ves este coco? Pues mira quién lo lleva. Un pulpo, con la casa a cuestas." A bare stack of shells; the octopus peeks out on "Pues", arms come out on "quién", it walks on "pulpo". Codex ranked this reveal first and advised against opening on the closed sphere (it would spoil the danger payoff).
+- Voice: Supertonic 3 `M1` at speed 1.0, chosen by Hugo by ear from `output/voice_tasting/` (2026-12-15). Supertonic weights are OpenRAIL-M: each published video must disclose that the voice is machine-generated.
+- Cut 3 (2026-12-15), after Hugo's notes on cut 2 ("the new hook doesn't tie in with the video; some sentences don't connect and/or are said too fast"): the cut 1 hook is back, with a "Filmado en Indonesia" tag in the first 3 s (on-screen text that adds context, per the hook research in RESEARCH.md). Narration rewritten for flow from Codex's review (`.agents-log/a8-flow.md`), keeping "¿Y para qué los carga?" because the shot shows a question mark. Longer pauses. Captions are now split per clause by a small search that avoids ending on "de", "un", etc. and keeps reading speed under 26 chars/s.
+- Tried and rejected by Hugo: hook "¿Ves este coco? Pues mira quién lo lleva" (cut 2).
 - Repo authors use the GitHub noreply address, not a personal email.
 - No framework, database, dashboard or permanent agents yet.
 
@@ -33,6 +34,9 @@ Not applied: rewriting the hook (loses the joke) and removing the tools gag (the
 
 ## Next
 Two more topics in different worlds (for instance one historical, one about the human body) to find out what really is reusable, before automating topic discovery.
+
+## Measurements, cut 3 (2026-12-15)
+58.1 s, 18 of 18 checks, -13.9 LUFS, fastest caption 24.0 chars/s. Whisper match per line 0.83 (hook: "se lleva a la casa acuestas") to 1.0. Build 3 min 10 s with cached narration.
 
 ## Measurements, cut 2 (2026-12-15)
 50.8 s, 18 of 18 checks, -14.0 LUFS, voice 15.6 dB above the bed, fastest caption 24.4 chars/s. Whisper match per line 0.93 to 1.0. Build 4 min 16 s. Nobody has listened to it yet.
