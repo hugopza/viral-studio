@@ -39,7 +39,10 @@ def check(mp4: Path, timing: dict, cues: list, shots: list, sound: dict) -> dict
         "captions_no_overlap": all(x["end"] <= y["start"] + 1e-6 for x, y in zip(caps, caps[1:])),
         "caption_speed_ok": cps <= 26,
         "asr_matches_script": min(r["match"] for r in timing["asr"]) >= 0.8,
-        "shots_follow_lines": [s["name"] for s in shots] == list(lines) and shots[0]["start"] == 0 and all(0 <= lines[s["name"]]["start"] - s["start"] < 0.3 for s in shots),
+        # every line opens its own shot just before it is spoken; extra shots inside a line are allowed, in time order
+        "shots_follow_lines": [s["name"] for s in shots if s["name"] in lines] == list(lines) and shots[0]["start"] == 0
+            and all(0 <= lines[s["name"]]["start"] - s["start"] < 0.3 for s in shots if s["name"] in lines)
+            and all(x["start"] < y["start"] for x, y in zip(shots, shots[1:])),
         "cues_inside": all(0 <= c["t"] < dur for c in cues),
     }
     return {"passed": all(checks.values()), "checks": checks, "measures": {

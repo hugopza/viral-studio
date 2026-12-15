@@ -1,0 +1,113 @@
+{
+  "consulted": "2026-12-15",
+  "verification": "Quotes below were checked verbatim by Claude against the raw HTML of each page (curl), not only through a summarising fetch tool.",
+  "sources": {
+    "nps": "https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm",
+    "historylink": "https://www.historylink.org/File/5037",
+    "cutlar_homestead": "https://www.nps.gov/places/lyman-cutlar-homestead.htm",
+    "wikipedia": "https://en.wikipedia.org/wiki/Pig_War_(1859)"
+  },
+  "claims": {
+    "date": {
+      "support": [
+        "nps",
+        "historylink"
+      ],
+      "quote": "The crisis came on June 15, 1859, when Lyman Cutlar , an American, shot and killed a company pig"
+    },
+    "crisis": {
+      "support": [
+        "nps"
+      ],
+      "quote": "officials from both nations ... were shocked that Cutlar's pig murder had grown into a potentially explosive international incident"
+    },
+    "claimed": {
+      "support": [
+        "nps"
+      ],
+      "quote": "The San Juan Islands lay between, and both sides claimed the entire island group."
+    },
+    "shot": {
+      "support": [
+        "historylink",
+        "cutlar_homestead"
+      ],
+      "quote": "Cutlar found the pig, owned by Hudson's Bay Company manager Charles Griffin, rooting for potatoes in his garden, and shot it.",
+      "note": "Cutlar was 'an American settler' (HL); 'farmer' per the NPS homestead page."
+    },
+    "owner": {
+      "support": [
+        "historylink",
+        "nps"
+      ],
+      "quote": "a pig belonging to the British Hudson's Bay Company"
+    },
+    "demand": {
+      "support": [
+        "cutlar_homestead"
+      ],
+      "quote": "threatening to arrest him if he did not pay the high sum of $100 (more than 6 times the hog's value)",
+      "note": "The often-told $10 offer appears only in Wikipedia among the sources read; not used."
+    },
+    "protection": {
+      "support": [
+        "nps",
+        "historylink"
+      ],
+      "quote": "When British authorities threatened to arrest Cutlar and evict all Americans from the island as trespassers, a delegation sought military protection"
+    },
+    "pickett": {
+      "support": [
+        "nps"
+      ],
+      "quote": "Pickett's 64-man unit landed on July 27",
+      "note": "HistoryLink says 66."
+    },
+    "warships": {
+      "support": [
+        "nps",
+        "historylink"
+      ],
+      "quote": "Hornby was soon joined by two more warships, HMS Satellite and HMS Plumper"
+    },
+    "august": {
+      "support": [
+        "nps",
+        "historylink"
+      ],
+      "quote": "By August 31, 461 Americans were encamped ... protected by 14 field cannons. / Opposing them were five British warships carrying 167 guns and 2,140 troops.",
+      "note": "Gun counts differ between sources (167 HL, 70 Wikipedia), so the script gives none."
+    },
+    "baynes": {
+      "support": [
+        "nps"
+      ],
+      "quote": "Baynes, appalled at the situation, advised Douglas that he would not \"involve two great nations in a war over a squabble about a pig.\""
+    },
+    "occupation": {
+      "support": [
+        "nps",
+        "historylink"
+      ],
+      "quote": "San Juan Island remained under joint military occupation for the next 12 years. / camps on opposite ends of the island"
+    },
+    "kaiser": {
+      "support": [
+        "nps",
+        "historylink"
+      ],
+      "quote": "On October 21, 1872, the Kaiser ruled that the boundary should run through Haro Strait, giving the San Juan Islands to the United States",
+      "note": "NPS: the Kaiser referred it to a three-man commission, which ruled 'through the kaiser'."
+    },
+    "casualty": {
+      "support": [
+        "nps",
+        "historylink"
+      ],
+      "quote": "the \"war\" in which the only casualty was a pig"
+    }
+  },
+  "dramatised": [
+    "Characters' looks, expressions and gestures are invented; the pig's halo is a joke."
+  ]
+}

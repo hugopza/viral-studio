@@ -1,0 +1,96 @@
+{
+  "id": "guerra-cerdo",
+  "language": "es",
+  "title": "La guerra que empezó por un cerdo",
+  "voice": {
+    "engine": "supertonic",
+    "name": "M1",
+    "speed": 1.0
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Estados Unidos y Gran Bretaña casi entran en guerra. ¿El motivo? Un cerdo.",
+      "pause": 0.5,
+      "claims": [
+        "crisis",
+        "date"
+      ]
+    },
+    {
+      "id": "isla",
+      "text": "Los dos países reclamaban la misma isla.",
+      "pause": 0.35,
+      "claims": [
+        "claimed"
+      ]
+    },
+    {
+      "id": "patatas",
+      "text": "Allí, un granjero estadounidense pilló a un cerdo escarbando en sus patatas. Y le disparó.",
+      "pause": 0.5,
+      "claims": [
+        "shot"
+      ]
+    },
+    {
+      "id": "dueno",
+      "text": "Pero el cerdo era de una compañía británica. Le exigieron cien dólares, o lo detendrían.",
+      "pause": 0.45,
+      "claims": [
+        "owner",
+        "demand"
+      ]
+    },
+    {
+      "id": "escalada",
+      "text": "Los colonos pidieron soldados, y llegaron sesenta y cuatro. Los británicos respondieron con buques de guerra.",
+      "pause": 0.4,
+      "claims": [
+        "protection",
+        "pickett",
+        "warships"
+      ]
+    },
+    {
+      "id": "cifras",
+      "text": "En agosto ya había cientos de soldados y catorce cañones, frente a cinco buques con más de dos mil hombres.",
+      "pause": 0.5,
+      "claims": [
+        "august"
+      ]
+    },
+    {
+      "id": "almirante",
+      "text": "Pero el almirante británico se plantó: no iba a meter a dos grandes naciones en una guerra por una pelea sobre un cerdo.",
+      "pause": 0.55,
+      "claims": [
+        "baynes"
+      ]
+    },
+    {
+      "id": "ocupacion",
+      "text": "Así que se quedaron los dos. Doce años, cada uno en una punta de la isla.",
+      "pause": 0.45,
+      "claims": [
+        "occupation"
+      ]
+    },
+    {
+      "id": "kaiser",
+      "text": "Al final arbitró el emperador de Alemania. Y le dio la isla a Estados Unidos.",
+      "pause": 0.55,
+      "claims": [
+        "kaiser"
+      ]
+    },
+    {
+      "id": "final",
+      "text": "¿Bajas en toda la guerra? Una. El cerdo.",
+      "pause": 0.5,
+      "claims": [
+        "casualty"
+      ]
+    }
+  ]
+}

@@ -55,7 +55,8 @@ def srt_time(t):
     return f"{ms // 3600000:02}:{ms // 60000 % 60:02}:{ms // 1000 % 60:02},{ms % 1000:03}"
 
 
-LEADS = set("a al con de del el en la las le lo los mas para por que se sin sobre su sus un una unos y o ni como".split())
+LEADS = set("a al con de del el en la las le lo los mas para por que se sin sobre su sus un una unos y o ni como"
+             " dos tres cuatro cinco seis siete ocho nueve diez veinte treinta cuarenta cincuenta sesenta setenta ochenta noventa cien mil".split())
 
 
 def chunk_cost(ws, max_chars, last, n_clause=2):
