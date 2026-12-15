@@ -1,0 +1,106 @@
+{
+  "id": "loteria-cadiz",
+  "language": "es",
+  "title": "La Lotería de Navidad nació en Cádiz, en plena guerra",
+  "voice": {
+    "engine": "supertonic",
+    "name": "M1",
+    "speed": 1.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "La Lotería de Navidad nació en plena guerra... ¡con Napoleón a las puertas de Cádiz!",
+      "pause": 0.6,
+      "claims": ["war", "siege"],
+      "speed": 1.15
+    },
+    {
+      "id": "ocupada",
+      "text": "Media España estaba ocupada por los franceses. El gobierno resistía en Cádiz...",
+      "pause": 0.4,
+      "claims": ["occupied", "cortes"],
+      "speed": 1.25
+    },
+    {
+      "id": "dinero",
+      "text": "¡y necesitaba dinero urgente!",
+      "pause": 0.7,
+      "claims": ["war"],
+      "speed": 1.05
+    },
+    {
+      "id": "idea",
+      "text": "¿Cómo conseguirlo sin apretar más a la gente? ¡Con una lotería!",
+      "pause": 0.7,
+      "claims": ["noburden"],
+      "speed": 1.15
+    },
+    {
+      "id": "marzo",
+      "text": "El primer sorteo se celebró en marzo, con la ciudad sitiada.",
+      "pause": 0.5,
+      "claims": ["firstdraw", "siege"],
+      "speed": 1.2
+    },
+    {
+      "id": "agosto",
+      "text": "En agosto, los franceses levantaron el sitio. Y la lotería empezó a venderse en más ciudades.",
+      "pause": 0.6,
+      "claims": ["siegeends", "spread"],
+      "speed": 1.25
+    },
+    {
+      "id": "bolas",
+      "text": "Mientras, un artesano de Cádiz fabricaba miles de bolas de madera...",
+      "pause": 0.7,
+      "claims": ["balls"],
+      "speed": 1.2
+    },
+    {
+      "id": "diciembre",
+      "text": "Y en diciembre, en Cádiz, se celebró el primer sorteo de Navidad.",
+      "pause": 0.8,
+      "claims": ["xmasdraw"],
+      "speed": 1.15
+    },
+    {
+      "id": "numero",
+      "text": "¿El número ganador? ¡Este!",
+      "pause": 0.6,
+      "claims": ["number"],
+      "speed": 1.05
+    },
+    {
+      "id": "premio",
+      "text": "Quien lo compró pagó unas monedas... ¡y se llevó una fortuna!",
+      "pause": 0.7,
+      "claims": ["prize"],
+      "speed": 1.15
+    },
+    {
+      "id": "nombre",
+      "text": "Eso sí: el nombre de Sorteo de Navidad no llegó hasta muchos años después.",
+      "pause": 0.6,
+      "claims": ["name", "madrid"],
+      "speed": 1.2
+    },
+    {
+      "id": "invento",
+      "text": "Un invento para sacar dinero en plena guerra...",
+      "pause": 0.6,
+      "claims": ["war"],
+      "speed": 1.2
+    },
+    {
+      "id": "final",
+      "text": "¡que hoy, cada diciembre, ilusiona al país entero!",
+      "pause": 0.5,
+      "claims": ["today"],
+      "speed": 1.0
+    }
+  ],
+  "description": "La Lotería de Navidad tiene un origen inesperado: nació en Cádiz, en plena guerra contra la Francia de Napoleón. Con media España ocupada, Ciriaco González Carvajal, ministro del Consejo y Cámara de Indias, propuso ante las Cortes de Cádiz una lotería nacional para aumentar los ingresos del Estado sin cargar más a los contribuyentes. El primer sorteo se celebró el 4 de marzo de 1812, con la ciudad sitiada por el ejército francés, y al principio solo se vendía en Cádiz y San Fernando.\n\nEl 25 de agosto de 1812 los franceses levantaron el sitio y la venta se fue extendiendo, primero por Andalucía y después por el resto de España. En octubre, un tornero de Cádiz firmó un contrato para fabricar 25.000 bolas de madera de boj, a entregar entre el 15 y el 20 de diciembre. Y el 18 de diciembre de 1812 se celebró en Cádiz el primer sorteo de Navidad: el primer premio fue para el número 03604, y su comprador, que había pagado 40 reales, ganó 8.000 pesos. En 1814 la lotería se trasladó a Madrid, y el nombre de «Sorteo de Navidad» no llegó oficialmente hasta 1892. Hoy se celebra cada 22 de diciembre.\n\nFuentes principales: Archivo Histórico Provincial de Cádiz (Junta de Andalucía) y Archivos de la Comunidad de Madrid. Voz generada por ordenador. Dibujos y animación propios; el billete que aparece es un diseño inventado, y los personajes son figuras genéricas, no retratos.",
+  "hashtags": ["loteriadenavidad", "navidad", "cadiz", "historia"],
+  "cover": { "t": 4.1, "lines": ["NACIÓ EN UNA GUERRA", "CÁDIZ, 1812"] }
+}

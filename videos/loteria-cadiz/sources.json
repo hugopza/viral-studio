@@ -1,0 +1,74 @@
+{
+  "consulted": "2026-12-15",
+  "verification": "Quotes checked verbatim against raw text (curl + tag stripping, or pdftotext) in research.md. SELAE (loteriasyapuestas.es, selae.es) refused every request (HTTP 403), so nothing here rests on SELAE. No 1811-1812 primary text was read in full except the Banetti contract of 14 Oct 1812 as transcribed by the Archivo Histórico Provincial de Cádiz; no 1812 document seen uses the word «Navidad» (the archive calls the 18 Dec 1812 draw «extraordinario de Navidad»). The 2026 date comes from the press, not SELAE. On-screen extras («1814 Madrid», «80 años») follow the same sources. See research.md.",
+  "sources": {
+    "ahpca": "https://www.juntadeandalucia.es/export/drupaljda/61eeeac67e46d-DM1214_-_LV.pdf",
+    "arcm": "https://www.comunidad.madrid/archivos/images/EXPOSICIONES_VIRTUALES/NAVIDAD/3.pdf",
+    "dipu": "https://www.dipucadiz.es/export/sites/default/publicaciones/documentos_pdf/la_guerra_independencia_bahia_cadiz.pdf",
+    "pub21": "https://www.publico.es/sociedad/celebro-primer-sorteo-loteria-navidad.html",
+    "ara": "https://es.ara.cat/sociedad/loteria-navidad-2026-premios-horario-has-sorteo-gorda_1_5933462.html",
+    "ele": "https://www.elespanol.com/sociedad/20260701/loteria-navidad-venta-espana-precio-decimo-premios-fecha-limite-comprar/1003744306016_0.html"
+  },
+  "claims": {
+    "war": {
+      "support": ["ahpca", "pub21"],
+      "quote": "Esta Lotería Nacional fue creada en el contexto de la Guerra de Independencia. Ciriaco González Carvajal [...] pensó en un medio de aumentar los ingresos del erario público, acuciado por la guerra contra los franceses [...] / «para ocurrir a las urgentísimas necesidades de la Patria» (Carvajal, Memoria, quoted by AHPCA) / [PUB21] «En plena guerra de la independencia contra los franceses, el ministro [...] ideó un sorteo de lotería con el fin de recaudar fondos para la lucha.» (The video says «Lotería de Navidad nació en plena guerra»: the lottery that holds the Christmas draw was created in wartime Cádiz, and its first Christmas draw, Dec 1812, was also during the war, which ran to 1814.)"
+    },
+    "siege": {
+      "support": ["dipu", "ahpca"],
+      "quote": "[DIPU] the siege of Cádiz «desde el 5 de febrero de 1810» until «la madrugada del 25 de agosto de 1812, fecha en la que Puerto Real fue definitivamente abandonado por el Ejército ocupante que levantaba el sitio de Cádiz». [AHPCA] first draw «se celebró el 4 de marzo». So the lottery's birth (March 1812) was in the besieged city. «Napoleón a las puertas» is a figure of speech for the French army across the bay; the silhouette on screen is a generic figure."
+    },
+    "occupied": {
+      "support": ["ahpca", "dipu"],
+      "quote": "[AHPCA] «Al principio estuvo circunscrito a Cádiz y San Fernando, pasando luego a Ceuta y, conforme se iban retirando los ejércitos napoleónicos se extendió su venta al resto de Andalucía primero y posteriormente al resto de España». The video says «media España», not «toda». The occupied area on the map is a schematic drawing, not a historical map."
+    },
+    "cortes": {
+      "support": ["ahpca"],
+      "quote": "«ante las Cortes Generales y Extraordinarias de Cádiz, presentó un proyecto de Lotería» / Carvajal's Memoria was addressed to the Regency, Cádiz, 1812."
+    },
+    "noburden": {
+      "support": ["ahpca"],
+      "quote": "«pensó en un medio de aumentar los ingresos del erario público [...] que no causara mayores quebrantos a los contribuyentes.» (On screen: «¿Más impuestos?» crossed out; voice: «sin apretar más a la gente».)"
+    },
+    "firstdraw": {
+      "support": ["ahpca"],
+      "quote": "«El primer sorteo, que comenzó con una pequeña emisión de números para minimizar los riesgos entre oferta y demanda, se celebró el 4 de marzo.» (Year 1812 from the same document: Instrucción of 13 Feb 1812.)"
+    },
+    "siegeends": {
+      "support": ["dipu"],
+      "quote": "«La retirada de las tropas francesas de la Villa tuvo lugar en la madrugada del 25 de agosto de 1812, fecha en la que Puerto Real fue definitivamente abandonado por el Ejército ocupante que levantaba el sitio de Cádiz.»"
+    },
+    "spread": {
+      "support": ["ahpca"],
+      "quote": "«conforme se iban retirando los ejércitos napoleónicos se extendió su venta al resto de Andalucía primero y posteriormente al resto de España» (the map lights only Andalusian towns, unnamed)."
+    },
+    "balls": {
+      "support": ["ahpca"],
+      "quote": "Contract of 14 Oct 1812 (AHPCA, Protocolo 5131, fols. 152r-155v): the woodturner Antonio Banetti, 25,000 boxwood balls: «Que el juego de las veinte y cinco mil bolas deberá estar concluido del quinze a el veinte de diciembre». The video says «un artesano» and does not say these were the first balls ever used."
+    },
+    "xmasdraw": {
+      "support": ["ahpca", "arcm"],
+      "quote": "[AHPCA] «se celebraría el primer sorteo extraordinario de Navidad de la Lotería Nacional en Cádiz el 18 de diciembre de 1812» / [ARCM] «se celebró en Cádiz el primer sorteo navideño, el 18 de diciembre de 1812». The siege had ended in August, so the video does not call the city besieged in December."
+    },
+    "number": {
+      "support": ["ahpca", "arcm"],
+      "quote": "[AHPCA] «resultando agraciado el número 03604» / [ARCM] «El primer premio ‘Gordo’ fue a parar al número 03604.»"
+    },
+    "prize": {
+      "support": ["ahpca", "arcm"],
+      "quote": "[AHPCA] «el ganador obtuvo 8000 reales de a ocho tras una inversión de 40» / [ARCM] 40 reales, 8.000 pesos fuertes. A real de a ocho is a peso, so the screen says «8.000 pesos», never pesetas."
+    },
+    "name": {
+      "support": ["arcm", "pub21"],
+      "quote": "[ARCM] «El nombre de ‘Sorteo de Navidad’ llegó oficialmente en 1892 y sustituyó al de ‘Prósperos de Premios’» / [PUB21] «En 1892 pasó a llamarse Sorteo de Navidad [...] aunque no fue hasta 1897 cuando se imprimieron los primeros billetes bajo el nuevo nombre.» 1892 - 1812 = 80 years."
+    },
+    "madrid": {
+      "support": ["ahpca"],
+      "quote": "«siendo el último sorteo que se celebró en Cádiz el 27 de enero de 1814, fecha tras la cual se estableció definitivamente en Madrid.» (On screen only: «1814 Madrid».)"
+    },
+    "today": {
+      "support": ["ara", "ele", "pub21"],
+      "quote": "[ARA] «El sorteo extraordinario de Navidad se celebrará el martes 22 de diciembre de 2026 en el Teatro Real de Madrid.» / [ELE] «El sorteo se celebrará el 22 de diciembre» / [PUB21] «desde 1992 se ha celebrado el día 22 de diciembre sin excepciones». «Para a todo un país» is our phrase for its popularity, not a measured claim."
+    }
+  }
+}
