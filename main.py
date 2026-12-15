@@ -3,8 +3,10 @@
   python main.py build <video-id>            voice -> sound -> render -> mux -> checks (reuses unchanged narration)
   python main.py build <video-id> --voice    force a new narration
   python main.py sheet <video-id> 1.5 12 40  contact sheet of given times
+  python main.py youtube-auth                 sign in to YouTube once (browser)
+  python main.py upload <video-id> [--privacy private|unlisted|public] [--dry-run]   private by default
 
-Offline and deterministic: no AI calls happen here. Script, sources and scene live in videos/<id>/.
+Offline and deterministic: no AI calls happen here (upload is the only network step, and only on request). Script, sources and scene live in videos/<id>/.
 """
 import argparse
 import hashlib
@@ -69,9 +71,18 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
     b = sub.add_parser("build"); b.add_argument("video"); b.add_argument("--voice", action="store_true"); b.add_argument("--workers", type=int, default=3)
     s = sub.add_parser("sheet"); s.add_argument("video"); s.add_argument("times", type=float, nargs="+")
+    sub.add_parser("youtube-auth")
+    u = sub.add_parser("upload"); u.add_argument("video"); u.add_argument("--privacy", default="private"); u.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
     if a.cmd == "build":
         raise SystemExit(build(a.video, a.voice, a.workers))
+    if a.cmd in ("youtube-auth", "upload"):
+        from studio import youtube
+        if a.cmd == "youtube-auth":
+            youtube.credentials(interactive=True); print("YouTube sign-in saved in secrets/youtube_token.json")
+        else:
+            print(json.dumps(youtube.upload(a.video, a.privacy, a.dry_run), ensure_ascii=False, indent=1))
+        return
     from studio import render
     dst = ROOT / "output/review" / f"{a.video}-sheet.jpg"
     render.sheet(a.video, a.times, dst)
