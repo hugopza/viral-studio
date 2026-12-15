@@ -49,3 +49,7 @@ Two more topics in different worlds (for instance one historical, one about the 
 ## Voice decision (2026-12-15)
 
 Hugo keeps Supertonic M1 at 1.2. Chatterbox was rejected because it takes 10-28 min per video and Hugo heard a roomy sound. Expressiveness comes from direction instead: short contrasting lines, per-line `speed` (slower just before a punchline), longer pauses before reveals, and exclamation and question marks. See experiments/tts_expressive/README.md.
+
+## Temporary seasonal focus (from 2026-12-15 until about 6 Jan 2027)
+
+Hugo asked for Christmas and winter topics: traditions, Christmas films and their shoots, winter sports, cold, snow and ice science, Christmas stories, New Year and the Three Kings, and winter customs abroad. Order follows the calendar. Brand (Parece Mentira), style, Spanish content and the pipeline stay the same. Films: no likenesses, no copyrighted characters or music. The backlog is in docs/TOPIC_BACKLOG_INVIERNO.md.
