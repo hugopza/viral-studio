@@ -10,6 +10,7 @@ Updated 2026-12-15. Phase 1: Hugo watched cut 1, liked the story, asked for a st
 
 ## Decisions
 - Canvas 2D in headless Chromium, not Remotion: both agents reached it independently. Revisit if iteration in an editor becomes the bottleneck.
+- New videos: voice speed 1.1 by default (Hugo, 2026-12-15: "una mica més ràpida"; 1.12 with M4 had felt rushed). Hugo also wants an expressive voice with varied tones for future videos; candidates being tested in `experiments/tts_expressive/`.
 - Voice: Supertonic 3 `M1` at speed 1.0, chosen by Hugo by ear from `output/voice_tasting/` (2026-12-15). Supertonic weights are OpenRAIL-M: each published video must disclose that the voice is machine-generated.
 - Cut 3 (2026-12-15), after Hugo's notes on cut 2 ("the new hook doesn't tie in with the video; some sentences don't connect and/or are said too fast"): the cut 1 hook is back, with a "Filmado en Indonesia" tag in the first 3 s (on-screen text that adds context, per the hook research in RESEARCH.md). Narration rewritten for flow from Codex's review (`.agents-log/a8-flow.md`), keeping "¿Y para qué los carga?" because the shot shows a question mark. Longer pauses. Captions are now split per clause by a small search that avoids ending on "de", "un", etc. and keeps reading speed under 26 chars/s.
 - Tried and rejected by Hugo: hook "¿Ves este coco? Pues mira quién lo lleva" (cut 2).
