@@ -32,7 +32,7 @@ Hypotheses to test later: (1) one concrete, strange protagonist beats a generic 
 | Kokoro v1.0 | Apache-2.0 (kokoro-onnx: MIT) | Apache-2.0; part of the training data is CC BY, source table **not reviewed in full** |
 | espeak-ng (phonemes, used by Kokoro) | GPL-3.0, runs locally, not redistributed | |
 | Whisper small / faster-whisper | MIT | MIT |
-| Supertonic 3 (not used) | MIT | OpenRAIL-M; asks to disclose machine-generated content |
+| Supertonic 3 (narration from cut 2) | MIT | OpenRAIL-M; asks to disclose machine-generated content |
 | Lilita One | SIL OFL 1.1, `assets/fonts/LilitaOne-OFL.txt` | |
 | Drawings, music, SFX | ours | |
 

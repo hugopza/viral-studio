@@ -227,13 +227,21 @@ export function stilts(c, o) {
     const back = i < 4, f = foot(i, x, s), st = stiff(i), gx = x + (f.x - x) * lerp(.95, 1, st), gy = y + (back ? -44 : 14) * s - f.lift * (o.walk === 0 ? 0 : 1), d = Math.sign(HOME[i]);
     const root = [x + d * 70 * s, hip + 4 * s], rim = [x + d * (Math.abs(HOME[i]) < 200 ? 150 : 192) * s, hip + (back ? -4 : 14) * s];
     const knee = [lerp(rim[0], gx, .45) + d * lerp(70, 8, st) * s + (1 - st) * Math.sin(t * 5 + i) * 16 * s, lerp(rim[1], gy, .5) - (1 - st) * 30 * s];
-    const toe = [gx + d * 26 * s * (1 - .5 * st), gy], leg = [root, rim, knee, [gx, gy - 12 * s], toe], g = o.gesture?.[i];
-    arm(c, g ? leg.map((p, j) => j ? [lerp(p[0], g.pts[j - 1][0] + x, g.k), lerp(p[1], g.pts[j - 1][1] + hip, g.k)] : p) : leg, { w: 48 * s, tip: 15 * s, back, side: -d });
+    const toe = [gx + d * 26 * s * (1 - .5 * st), gy], gr = o.grow ?? 1, g = o.gesture?.[i];
+    if (gr < .04) return; // grow: 0 = arms still tucked under the shells, 1 = full length
+    const leg = [root, rim, knee, [gx, gy - 12 * s], toe].map(p => [root[0] + (p[0] - root[0]) * gr, root[1] + (p[1] - root[1]) * gr]);
+    arm(c, g ? leg.map((p, j) => j ? [lerp(p[0], g.pts[j - 1][0] + x, g.k), lerp(p[1], g.pts[j - 1][1] + hip, g.k)] : p) : leg, { w: 48 * s * lerp(.6, 1, gr), tip: 15 * s, back, side: -d });
   };
   [0, 1, 2, 3].forEach(legs);
   for (let i = shells - 1; i >= 0; i--) coco(c, x, hip + 18 * s + i * (58 + sep * 70) * s, { r: r * (1 - i * .0), rot: roll * .8 + (o.tilt ?? 0) * (i ? -1 : 1), open: .2 });
   [4, 5, 6, 7].forEach(legs);
-  body(c, { ...o, x, y: hip + 8 * s - (o.hop ?? 0), s, rot: roll + (o.rot ?? 0), lag: (o.lag ?? -.32) - step * .06, sq: (o.sq ?? 0) + step * .025, t });
+  const sink = o.sink ?? 0; // > 0: the mantle hides down inside the top shell, cut at its rim
+  if (sink > 0) { // visible: above the top shell's rim, plus its opening (the front lip stays in front)
+    const yc = hip + 18 * s, B = 3000 * s; c.save(); c.beginPath(); c.moveTo(x - B, yc); c.lineTo(x - B, yc - B); c.lineTo(x + B, yc - B); c.lineTo(x + B, yc);
+    c.lineTo(x + r * .97, yc); c.ellipse(x, yc, r * .97, r * .2 * .9, 0, 0, Math.PI); c.closePath(); c.clip();
+  }
+  if (sink < 400 * s) body(c, { ...o, x, y: hip + 8 * s - (o.hop ?? 0) + sink, s, rot: roll + (o.rot ?? 0), lag: (o.lag ?? -.32) - step * .06, sq: (o.sq ?? 0) + step * .025, t });
+  if (sink > 0) c.restore();
   extra?.(hip);
 }
 // Hides the blunt root of an arm that passes in front of the body, so limb and mantle read as one skin.

@@ -72,30 +72,49 @@ def captions(words, max_chars=26, max_words=4):
     out = []
     for c in caps:  # too brief to read on its own: join it to the next one
         p = out[-1] if out else None
-        if p and p[-1]["line"] == c[0]["line"] and p[-1]["end"] - p[0]["start"] < 0.55 and not re.search(r"[.?!…]$", p[-1]["w"]) and len(" ".join(w["w"] for w in p + c)) <= max_chars:
+        if p and p[-1]["line"] == c[0]["line"] and p[-1]["end"] - p[0]["start"] < 0.6 and not re.search(r"[.?!…]$", p[-1]["w"]) and len(" ".join(w["w"] for w in p + c)) <= max_chars:
             p += c
         else:
             out.append(c)
     return out
 
 
+def synthesizer(v: dict):
+    """Return speak(text, speed) -> float32 mono at SR for the script's voice settings."""
+    if v["engine"] == "kokoro":
+        from kokoro_onnx import Kokoro
+        k = Kokoro(str(ROOT / "models/kokoro/kokoro-v1.0.onnx"), str(ROOT / "models/kokoro/voices-v1.0.bin"))
+
+        def speak(text, speed):
+            a, sr = k.create(text, voice=v["name"], speed=speed, lang="es")
+            assert sr == SR
+            return np.asarray(a, np.float32)
+        return speak
+    if v["engine"] == "supertonic":  # weights: OpenRAIL-M, requires disclosing machine-generated content
+        from supertonic import TTS
+        tts = TTS(model="supertonic-3", model_dir=str(ROOT / "models/supertonic-3"), auto_download=False)
+        style = tts.get_voice_style(voice_name=v["name"])
+
+        def speak(text, speed):
+            a, _ = tts.synthesize(text=text, lang="es", voice_style=style, total_steps=v.get("steps", 8), speed=speed)
+            a = np.asarray(a, np.float32).squeeze()
+            return a if tts.sample_rate == SR else resample_poly(a, SR, tts.sample_rate).astype(np.float32)
+        return speak
+    raise ValueError(f"unknown voice engine {v['engine']}")
+
+
 def build(video_dir: Path, work: Path) -> dict:
     script = json.loads((video_dir / "script.json").read_text("utf8"))
     v = script["voice"]
-    if v["engine"] != "kokoro":
-        raise ValueError(f"unknown voice engine {v['engine']}")
-    from kokoro_onnx import Kokoro
-    k = Kokoro(str(ROOT / "models/kokoro/kokoro-v1.0.onnx"), str(ROOT / "models/kokoro/voices-v1.0.bin"))
+    speak = synthesizer(v)
     parts, lines, t = [np.zeros(int(LEAD * SR), np.float32)], [], LEAD
     for ln in script["lines"]:
-        a, sr = k.create(ln["text"], voice=v["name"], speed=ln.get("speed", v["speed"]), lang="es")
-        assert sr == SR
-        a = trim(np.asarray(a, np.float32), SR)
+        a = trim(speak(ln["text"], ln.get("speed", v["speed"])), SR)
         lines.append({"id": ln["id"], "text": ln["text"], "start": t, "end": t + len(a) / SR, "audio": a})
         gap = np.zeros(int(ln["pause"] * SR), np.float32)
         parts += [a, gap]
         t += (len(a) + len(gap)) / SR
-    del k
+    del speak
     from faster_whisper import WhisperModel
     asr = WhisperModel("small", device="cpu", compute_type="int8", download_root=str(ROOT / "models/whisper"))
     words, report = [], []

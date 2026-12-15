@@ -3,18 +3,18 @@
   "language": "es",
   "title": "El pulpo que se lleva la casa a cuestas",
   "voice": {
-    "engine": "kokoro",
-    "name": "em_alex",
-    "speed": 1.04
+    "engine": "supertonic",
+    "name": "M4",
+    "speed": 1.12
   },
   "lines": [
     {
       "id": "hook",
-      "text": "Este pulpo se lleva la casa a cuestas. Y la lleva desmontada.",
+      "text": "¿Ves este coco? Pues mira quién lo lleva. Un pulpo, con la casa a cuestas.",
       "pause": 0.35,
       "claims": [
         "carry",
-        "assemble"
+        "stilts"
       ]
     },
     {
@@ -79,6 +79,7 @@
     {
       "id": "final",
       "text": "Normal. Acababa de ver a un pulpo haciendo la mudanza.",
+      "speed": 1.02,
       "pause": 0.5,
       "claims": [
         "laugh"
