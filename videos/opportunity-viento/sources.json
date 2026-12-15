@@ -1,0 +1,109 @@
+{
+  "consulted": "2026-12-15",
+  "verification": "Quotes checked verbatim against raw page text (curl + tag stripping), except jplhunker, read through a summarising fetch tool (near-verbatim); see research.md.",
+  "sources": {
+    "jplend": "https://www.jpl.nasa.gov/news/nasas-opportunity-rover-mission-on-mars-comes-to-end/",
+    "mission": "https://science.nasa.gov/mission/mer-opportunity/",
+    "spring": "https://www.jpl.nasa.gov/news/cleaner-nasa-rover-sees-its-shadow-in-martian-spring/",
+    "selfie": "https://www.jpl.nasa.gov/news/nasa-rover-opportunitys-selfie-shows-clean-machine/",
+    "recovery": "https://www.jpl.nasa.gov/news/update-on-opportunity-rover-recovery-efforts/",
+    "jplhunker": "https://www.jpl.nasa.gov/news/opportunity-hunkers-down-during-dust-storm/",
+    "marathon": "https://www.nasa.gov/news-release/nasas-opportunity-mars-rover-finishes-marathon-clocks-in-at-just-over-11-years",
+    "laist": "https://laist.com/news/jpl-mars-rover-opportunity-battery-is-low-and-its-getting-dark",
+    "snopes": "https://www.snopes.com/fact-check/opportunity-rovers-final-words/"
+  },
+  "claims": {
+    "design": {
+      "support": ["jplend", "mission"],
+      "quote": "Designed to last just 90 Martian days and travel 1,100 yards (1,000 meters) / Opportunity was designed to have a lifetime of 90 sols (Martian days)—about three Earth months."
+    },
+    "years": {
+      "support": ["recovery", "jplend"],
+      "quote": "The rover has lasted nearly 15 years / Designed to run for 90 days, the exploration spanned more than 15 years from 2004 to 2019."
+    },
+    "wind": {
+      "support": ["spring", "selfie", "mission"],
+      "quote": "The rover experienced a partial cleaning of dust from its solar panels by Martian wind this week / A “selfie” from March 2014 showed a rover swept clean by wind earlier in the month. This raised hopes for continuing the mission."
+    },
+    "solar": {
+      "support": ["spring", "recovery"],
+      "quote": "boosting electrical output from the array by about 10 percent / a layer of dust deposited on the rover's solar panels ... is blocking sunlight that could recharge its batteries"
+    },
+    "dust": {
+      "support": ["selfie", "recovery"],
+      "quote": "shows that much of the dust on the rover's solar arrays has been removed since a similar portrait from January 2014 / a layer of dust deposited on the rover's solar panels by the recent global dust storm is blocking sunlight"
+    },
+    "boost": {
+      "support": ["spring", "selfie"],
+      "quote": "boosting electrical output from the array by about 10 percent, following a similar event last week / Cleaning effects of wind events in March boosted the amount of electricity available for the rover's work."
+    },
+    "marathon": {
+      "support": ["marathon"],
+      "quote": "completed its first Red Planet marathon Tuesday — 26.219 miles (42.195 kilometers) – with a finish time of roughly 11 years and two months. / This is the first time any human enterprise has exceeded the distance of a marathon on the surface of another world"
+    },
+    "distance": {
+      "support": ["jplend"],
+      "quote": "the rover traveled more than 28 miles (45 kilometers) by the time it reached its most appropriate final resting spot on Mars - Perseverance Valley."
+    },
+    "storm": {
+      "support": ["recovery", "jplend"],
+      "quote": "A planet-encircling dust storm on Mars, which was first detected May 30 and halted operations for the Opportunity rover / a severe Mars-wide dust storm blanketed its location in June 2018"
+    },
+    "myth": {
+      "support": ["laist", "snopes"],
+      "quote": "The last message they received was basically, “My battery is low and it’s getting dark.” (Margolis tweet) / My tweet is an interpretation of what two scientists from the Mars Exploration Rover Mission told me. / The Opportunity Rover didn't actually send the words \"My battery is low and it's getting dark\"; this was a poetic translation of the rover's more technical transmission."
+    },
+    "lastdata": {
+      "support": ["mission", "recovery"],
+      "quote": "June 10, 2018: Last communication with Opportunity / It last communicated on June 10 before being forced into hibernation by the growing dust storm."
+    },
+    "nopower": {
+      "support": ["laist", "snopes"],
+      "quote": "It basically said we had no power left, and that was the last time we heard from it. (Abigail Fraeman) / a bare-bones data dump indicating it was low on power"
+    },
+    "night": {
+      "support": ["laist", "jplhunker"],
+      "quote": "It also told us the skies were incredibly dark, to the point where no sunlight gets through. It's night time during the day. (John Callas) / A dark, perpetual night has settled over the rover's location in Mars' Perseverance Valley."
+    },
+    "commands": {
+      "support": ["jplend"],
+      "quote": "After more than a thousand commands to restore contact, engineers ... made their last attempt to revive Opportunity Tuesday, to no avail. / ended a multifaceted, eight-month recovery strategy"
+    },
+    "hope": {
+      "support": ["recovery", "laist"],
+      "quote": "Winds could increase in the next few months at Opportunity's location on Mars, resulting in dust being blown off the rover's solar panels. / They hoped that the windy season would clear dust off the solar panels (if that was the problem)."
+    },
+    "notintime": {
+      "support": ["jplend", "recovery"],
+      "quote": "the massive dust storm that took shape in the summer of 2018 proved too much for history's most senior Mars explorer. / (Hoped-for wind cleaning, Oct. 2018; no signal by the last attempt, Feb. 12, 2019.)"
+    },
+    "valley": {
+      "support": ["jplend"],
+      "quote": "I cannot think of a more appropriate place for Opportunity to endure on the surface of Mars than one called Perseverance Valley"
+    },
+    "end": {
+      "support": ["mission", "jplend"],
+      "quote": "Feb. 13, 2019: NASA declares End of Mission / Farewell, Opportunity, and well done. (John Callas)"
+    }
+  },
+  "not_used": [
+    "Opacity tau 10.8 and the site's usual tau of about 0.5 (the 0.5 figure comes from a search summary only)",
+    "'60 times its planned life' (NASA's round figure; our own arithmetic gives about 57)",
+    "45.16 km (Wikipedia only); the video says 'más de 45 km' on screen",
+    "Billie Holiday's 'I'll Be Seeing You' played in the control room on the last night (true per The Planetary Society and AP, but left out for time; never played or imitated, copyright)",
+    "Wake-up songs tradition (press only; faded and revived in 2018)",
+    "The 2007 dust storm, the twin rover Spirit, hematite and water, 217,000 images (left out for time)",
+    "Cause of death: unknown; the video says only that the wind did not arrive in time, not what failed",
+    "'Worst dust storm ever observed' (The Planetary Society's wording, not NASA's)",
+    "Dust devils as the cleaner for Opportunity (NASA pages say 'wind', not dust devils)",
+    "Whether the off-world driving record still stands in 2026 (not checked)"
+  ],
+  "dramatised": [
+    "The rover has a cartoon face and expressions; it is a simplified drawing, not the real rover's layout.",
+    "Wind gusts are drawn as visible swirls of air; the cleaning mechanism is not explained in the sources and is not shown in detail.",
+    "Control-room people are generic cartoon figures, not likenesses of the real team.",
+    "The quote «Mi batería está baja y está oscureciendo» is shown only as a journalist's paraphrase, labelled and then crossed out as the rover's words.",
+    "The dimming sun and dark sky are our drawings of 'night during the day', not real images.",
+    "Odometer figures shown: 1 km planned, 42 km marathon (2015), more than 45 km total, all from NASA pages."
+  ]
+}

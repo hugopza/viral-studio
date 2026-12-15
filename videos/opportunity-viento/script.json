@@ -1,0 +1,126 @@
+{
+  "id": "opportunity-viento",
+  "language": "es",
+  "title": "Opportunity: el viento le limpiaba los paneles en Marte",
+  "voice": {
+    "engine": "supertonic",
+    "name": "M1",
+    "speed": 1.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Este robot debía durar 90 días en Marte. ¡Y aguantó casi 15 años... con ayuda del viento!",
+      "pause": 0.6,
+      "claims": [
+        "design",
+        "years",
+        "wind"
+      ],
+      "speed": 1.1
+    },
+    {
+      "id": "paneles",
+      "text": "Opportunity vivía del sol. Pero el polvo de Marte le iba tapando los paneles.",
+      "pause": 0.4,
+      "claims": [
+        "solar",
+        "dust"
+      ],
+      "speed": 1.25
+    },
+    {
+      "id": "rafaga",
+      "text": "A veces, el viento se lo soplaba... ¡y volvía a tener energía!",
+      "pause": 0.6,
+      "claims": [
+        "wind",
+        "boost"
+      ],
+      "speed": 1.15
+    },
+    {
+      "id": "maraton",
+      "text": "Y llegó a correr un maratón: ¡el primero en otro mundo!",
+      "pause": 0.55,
+      "claims": [
+        "marathon"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "tormenta",
+      "text": "Hasta que en 2018, una tormenta de polvo cubrió todo el planeta.",
+      "pause": 0.65,
+      "claims": [
+        "storm"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "mito",
+      "text": "Dicen que su último mensaje fue: «Mi batería está baja y está oscureciendo».",
+      "pause": 0.75,
+      "claims": [
+        "myth"
+      ],
+      "speed": 1.15
+    },
+    {
+      "id": "nunca",
+      "text": "¡Pero nunca lo dijo! Esa frase la escribió un periodista.",
+      "pause": 0.45,
+      "claims": [
+        "myth"
+      ],
+      "speed": 1.05
+    },
+    {
+      "id": "datos",
+      "text": "El 10 de junio solo llegaron datos: sin energía, y de noche en pleno día.",
+      "pause": 0.6,
+      "claims": [
+        "lastdata",
+        "nopower",
+        "night"
+      ],
+      "speed": 1.15
+    },
+    {
+      "id": "llamadas",
+      "text": "La NASA le mandó más de mil órdenes en ocho meses, esperando al viento.",
+      "pause": 0.7,
+      "claims": [
+        "commands",
+        "hope"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "final",
+      "text": "Pero esta vez, el viento no llegó a tiempo.",
+      "pause": 0.8,
+      "claims": [
+        "notintime"
+      ],
+      "speed": 1.05
+    },
+    {
+      "id": "valle",
+      "text": "Opportunity se quedó para siempre en un lugar llamado... Valle de la Perseverancia.",
+      "pause": 0.5,
+      "claims": [
+        "valley",
+        "end"
+      ],
+      "speed": 1.05
+    }
+  ],
+  "description": "Opportunity, el robot de la NASA, aterrizó en Marte en enero de 2004. Lo diseñaron para durar 90 días marcianos y recorrer un kilómetro. Funcionaba con paneles solares, y el polvo marciano los iba cubriendo y le quitaba energía. Pero de vez en cuando el viento de Marte le limpiaba parte de ese polvo: en marzo de 2014, por ejemplo, una de esas limpiezas le subió la energía cerca de un 10 %. Con esa ayuda, y con el trabajo de su equipo en la Tierra, siguió en marcha año tras año. En 2015 completó la distancia de un maratón, algo que nadie había hecho antes en otro mundo, y acabó recorriendo más de 45 kilómetros.\n\nEn 2018, una tormenta de polvo cubrió todo el planeta y sobre el robot se hizo de noche en pleno día. El 10 de junio de 2018 envió sus últimos datos: casi sin energía y un cielo oscurísimo. La famosa frase «mi batería está baja y está oscureciendo» no la escribió el robot: es la traducción poética que hizo un periodista de lo que le contaron dos científicos de la misión.\n\nDurante ocho meses, la NASA le envió más de mil órdenes, con la esperanza de que la temporada de viento le limpiara los paneles. No hubo respuesta. El 13 de febrero de 2019 la NASA dio la misión por terminada, casi 15 años después del aterrizaje. Opportunity se quedó en un lugar llamado Valle de la Perseverancia. No sabemos con certeza qué falló al final.\n\nVoz generada por ordenador. Dibujos y animación propios; el robot y las personas son dibujos simplificados, no retratos.",
+  "hashtags": [
+    "opportunity",
+    "marte",
+    "nasa",
+    "espacio"
+  ]
+}
