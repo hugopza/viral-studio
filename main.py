@@ -3,6 +3,7 @@
   python main.py build <video-id>            voice -> sound -> render -> mux -> checks (reuses unchanged narration)
   python main.py build <video-id> --voice    force a new narration
   python main.py sheet <video-id> 1.5 12 40  contact sheet of given times
+  python main.py tiktok <video-id> [--mode draft|queue|now] [--dry-run]   via Buffer; a Buffer draft by default
   python main.py youtube-auth                 sign in to YouTube once (browser)
   python main.py upload <video-id> [--privacy private|unlisted|public] [--dry-run]   private by default
 
@@ -72,10 +73,15 @@ def main():
     b = sub.add_parser("build"); b.add_argument("video"); b.add_argument("--voice", action="store_true"); b.add_argument("--workers", type=int, default=3)
     s = sub.add_parser("sheet"); s.add_argument("video"); s.add_argument("times", type=float, nargs="+")
     sub.add_parser("youtube-auth")
+    k = sub.add_parser("tiktok"); k.add_argument("video"); k.add_argument("--mode", default="draft"); k.add_argument("--dry-run", action="store_true")
     u = sub.add_parser("upload"); u.add_argument("video"); u.add_argument("--privacy", default="private"); u.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
     if a.cmd == "build":
         raise SystemExit(build(a.video, a.voice, a.workers))
+    if a.cmd == "tiktok":
+        from studio import buffer
+        print(json.dumps(buffer.post(a.video, a.mode, a.dry_run), ensure_ascii=False, indent=1))
+        return
     if a.cmd in ("youtube-auth", "upload"):
         from studio import youtube
         if a.cmd == "youtube-auth":
