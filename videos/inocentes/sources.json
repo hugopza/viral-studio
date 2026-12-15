@@ -1,0 +1,132 @@
+{
+  "consulted": "2026-12-15",
+  "verification": "From videos/inocentes/research.md. Quotes marked «Verbatim: yes» there were checked against raw page or PDF text (curl + tag stripping or pdftotext). Not re-fetched for this file. The 1957 programme itself was not watched. Max Harris, Sacred Folly (2011) was not read. No Spanish media inocentada is used.",
+  "sources": {
+    "bbc_otd": "http://news.bbc.co.uk/onthisday/hi/dates/stories/april/1/newsid_2819000/2819261.stm",
+    "bbc_2004": "https://news.bbc.co.uk/2/hi/uk_news/england/southern_counties/3591687.stm",
+    "bbc_2014": "https://www.bbc.com/news/magazine-26723188",
+    "hoax_spag": "https://hoaxes.org/archive/permalink/the_swiss_spaghetti_harvest/",
+    "hoax_af": "https://hoaxes.org/af_database/permalink/origin_of_april_fools_day/",
+    "rae_inocente": "https://dle.rae.es/inocente",
+    "rae_inocentada": "https://dle.rae.es/inocentada",
+    "rae_monigote": "https://dle.rae.es/monigote",
+    "rae_estilo": "https://www.rae.es/libro-estilo-lengua-espa%C3%B1ola/may%C3%BAsculas",
+    "ce_fools": "https://www.newadvent.org/cathen/06132a.htm",
+    "ce_boy": "https://www.newadvent.org/cathen/02725a.htm",
+    "fraile": "https://dra.revistas.csic.es/index.php/dra/article/download/40/41/41",
+    "iv_burgos": "https://infovaticana.com/2025/12/28/burgos-celebra-la-tradicional-fiesta-del-obispillo/",
+    "wiki_ino_es": "https://es.wikipedia.org/wiki/D%C3%ADa_de_los_Santos_Inocentes"
+  },
+  "claims": {
+    "choristers": {
+      "support": [
+        "ce_fools"
+      ],
+      "quote": "[CE-FOOLS] citing John Beleth (12th c.): «as the deacons had a special celebration on St. Stephen's day (26 Dec.), the priests on St. John the Evangelist's day (27. Dec.), and again the choristers and mass-servers on that of Holy Innocents (28 Dec.) ...». The narration says «en las catedrales de la Edad Media, también era la fiesta de los niños del coro»; «Hace siglos» in the hook."
+    },
+    "boybishop": {
+      "support": [
+        "ce_boy"
+      ],
+      "quote": "[CE-BOY] «The boy-bishop was chosen from among the children of the monastery school, the cathedral choir, or pupils of the grammar-school. Elected on St. Nicholas's day (6 December), he was dressed in pontifical vestments ... He then took possession of the church, where he presided at all the ceremonies and offices until Holy Innocents' day (28 December).» Narration: «un niño del coro hacía de obispo... y mandaba en la catedral», «con mitra y todo», «presidía las ceremonias». «Mandaba en la catedral» is our plain-words gloss of «took possession of the church ... presided at all the ceremonies». The mitre is drawn as part of the «pontifical vestments»."
+    },
+    "date": {
+      "support": [
+        "wiki_ino_es",
+        "rae_estilo"
+      ],
+      "quote": "[WIKI-INO-ES] 28 Dec commemorates the children of Bethlehem in Matthew 2:16–18 (lead only; the date is common knowledge). [RAE-ESTILO] «Se escriben con mayúscula ... los nombres de festividades: ... los Santos Inocentes». One neutral line («un relato muy triste de la Biblia»); nothing of the episode is shown: only a calendar page and a candle."
+    },
+    "banned": {
+      "support": [
+        "ce_boy",
+        "ce_fools"
+      ],
+      "quote": "[CE-BOY] «On the Continent it was suppressed by the Council of Basle in 1431, but was revived in some places from time to time, even as late as the eighteenth century.» [CE-FOOLS] «ecclesiastical authority repeatedly condemned the license of the Feast of Fools in the strongest terms». The screen shows «1431»; the narration says «un concilio lo prohibió»."
+    },
+    "burgos": {
+      "support": [
+        "iv_burgos"
+      ],
+      "quote": "[IV-BURGOS] «la tradicional fiesta del obispillo, una costumbre de origen medieval ligada a la festividad de los Santos Inocentes, en la que uno de los niños de la escolanía de la Catedral asume de manera simbólica el papel de obispo durante una jornada.» Press only. The year of the revival is uncertain and is not given. The cathedral drawn is generic, not Burgos."
+    },
+    "noorigin": {
+      "support": [
+        "ce_boy",
+        "ce_fools",
+        "hoax_af"
+      ],
+      "quote": "No source read traces a documented line from the boy bishop to modern inocentadas (research §2, «Why jokes?»). The narration follows the research's «use with care» phrasing: «No se sabe bien de dónde vienen... pero ese día ya era el mundo al revés». [HOAX-AF] on April Fools: «the origin of the 'custom of making April Fools' remains as much a mystery to us as it was back in 1708.»"
+    },
+    "monigote": {
+      "support": [
+        "fraile",
+        "rae_monigote"
+      ],
+      "quote": "[FRAILE] (CSIC, peer-reviewed) «... maza se llamó también a los monigotes de papel que el día de los Inocentes llevaban los más descuidados prendidos en la espalda. Entonces era cuando los pilluelos les decían: Borriquito de San Vicente, / lleva la carga y no lo siente (Guadalix de la Sierra).» [RAE-MONIGOTE] «Muñeco o figura ridícula hecha de trapo o cosa semejante.» «La broma clásica» is our gloss of a widely known custom; the source documents it in the Madrid area and gives no date."
+    },
+    "fish": {
+      "support": [
+        "hoax_af"
+      ],
+      "quote": "[HOAX-AF] «Pranksters would surreptitiously stick paper fish to their backs. The victims of this prank were thus called Poisson d'Avril, or April Fish -- which, to this day, remains the French term for April Fools». Only the custom is used; the calendar-change origin story on the same page is not."
+    },
+    "bbc": {
+      "support": [
+        "bbc_otd",
+        "bbc_2004"
+      ],
+      "quote": "[BBC-OTD] «The hoax Panorama programme ... featured a family from Ticino in Switzerland carrying out their annual spaghetti harvest. It showed women carefully plucking strands of spaghetti from a tree and laying them in the sun to dry.» [BBC-2004] «The programme attracted eight million viewers on 1 April 1957». Narration: «otro uno de abril, la tele británica enseñó a una familia suiza... recogiendo espaguetis de los árboles». The screen shows «1957»."
+    },
+    "viewers": {
+      "support": [
+        "bbc_2004"
+      ],
+      "quote": "[BBC-2004] «The programme attracted eight million viewers on 1 April 1957». Narration: «Lo vieron millones»."
+    },
+    "calls": {
+      "support": [
+        "bbc_otd"
+      ],
+      "quote": "[BBC-OTD] caption: «The BBC received hundreds of calls from viewers wanting to buy spaghetti bushes.» Also: «Others, however, were so intrigued they wanted to find out where they could purchase their very own spaghetti bush.» Narration: «cientos llamaron: ¿dónde compro un arbusto de espaguetis?»"
+    },
+    "director": {
+      "support": [
+        "bbc_2014"
+      ],
+      "quote": "[BBC-2014] «Among those hoaxed included the then-BBC Director General, Sir Ian Jacob.» Narration: «¡Hasta su director picó!» («su» = la tele británica). Not named on screen."
+    },
+    "word": {
+      "support": [
+        "rae_inocente",
+        "rae_inocentada"
+      ],
+      "quote": "[RAE-INOCENTE] «1.a. adj. Libre de culpa.» and «2.a. adj. Cándido, sin malicia, fácil de engañar.» [RAE-INOCENTADA] «Broma o chasco que se da a alguien en el día de los Santos Inocentes.» Used as a wink about the word, not as the cause of the jokes."
+    }
+  },
+  "not_used": [
+    "Any image or detail of the biblical episode (soldiers, swords, babies): one neutral spoken line only; the screen shows a calendar page and a candle.",
+    "«Las inocentadas vienen de la Fiesta de los Locos / de las Saturnales» as fact; the pagan / Roman root is omitted altogether (scholars disagree).",
+    "The Feast of Fools (1 Jan.): not named, to avoid merging it with 28 Dec.",
+    "Spanish TV or newspaper pranks (TV3 1984, ABC 1905, the 1993 TVE gala): unverified, and some involve living people.",
+    "The calendar-change story (France 1564) as the origin of April Fools.",
+    "The Catholic Encyclopedia's «1512» date for Henry VIII.",
+    "BBC «In Context» claims about Romans, Celts and Holi.",
+    "The tomato-sauce reply to callers (only on hoaxes.org; not on the BBC pages read).",
+    "The «spaghetti weevil» and the narrator's and producer's names (Richard Dimbleby, David Wheeler); Sir Ian Jacob is named only here, not in the video.",
+    "The monigote's older name «maza» and its link with things tied to dogs' tails (not family-friendly in tone).",
+    "Ibi's Enfarinats, Jalance, the Catalan «llufa», «Inocente palomita» and the Gala Inocente, Inocente: left out for length or secondary sources.",
+    "The revival date of Burgos's obispillo (uncertain)."
+  ],
+  "dramatised": [
+    "The cathedral is a generic Gothic interior drawn by us, not Burgos Cathedral; no coat of arms.",
+    "The choirboy-bishop, the grown-up clerics and the family are our own cartoons, not portraits.",
+    "The concilio is shown as a seal stamping «1431» on a parchment; no real document is copied.",
+    "The 1950s TV set is blank («TELE · 1957»): no BBC logo, no Panorama titles, no frames of the real footage. The spaghetti orchard on a Swiss-style hillside is invented.",
+    "The telephone calls are shown as a ringing phone and speech bubbles; the wording is our paraphrase of «wanting to buy spaghetti bushes».",
+    "The director is a generic cartoon man in a suit with a fork of spaghetti, not Sir Ian Jacob.",
+    "The paper doll and the paper fish are generic shapes.",
+    "«¡8 MILLONES!» on screen rounds [BBC-2004] «eight million viewers»; the narration says only «millones».",
+    "The closing dictionary card quotes the RAE senses of «inocente» abridged («1. Libre de culpa. 2. Fácil de engañar.»); the RAE's sense 2 reads «Cándido, sin malicia, fácil de engañar»."
+  ]
+}

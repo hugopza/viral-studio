@@ -1,0 +1,157 @@
+{
+  "id": "inocentes",
+  "language": "es",
+  "title": "Día de los Inocentes: el día que un niño hacía de obispo",
+  "voice": {
+    "engine": "supertonic",
+    "name": "M1",
+    "speed": 1.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Hace siglos, un niño del coro hacía de obispo... ¡y mandaba en la catedral!",
+      "pause": 0.5,
+      "claims": [
+        "boybishop",
+        "choristers"
+      ],
+      "speed": 1.15
+    },
+    {
+      "id": "fecha",
+      "text": "Era el día de los Santos Inocentes, que recuerda un relato triste de la Biblia.",
+      "pause": 0.4,
+      "claims": [
+        "choristers",
+        "date"
+      ],
+      "speed": 1.3
+    },
+    {
+      "id": "coro",
+      "text": "Pero en la Edad Media, también era la fiesta de los niños del coro.",
+      "pause": 0.4,
+      "claims": [
+        "choristers"
+      ],
+      "speed": 1.3
+    },
+    {
+      "id": "mitra",
+      "text": "Elegían a uno como obispo, con mitra y todo... ¡y presidía las ceremonias!",
+      "pause": 0.6,
+      "claims": [
+        "boybishop"
+      ],
+      "speed": 1.15
+    },
+    {
+      "id": "concilio",
+      "text": "A la Iglesia no le hizo gracia: acabó prohibiéndolo.",
+      "pause": 0.4,
+      "claims": [
+        "banned"
+      ],
+      "speed": 1.25
+    },
+    {
+      "id": "burgos",
+      "text": "Pero en Burgos, aún hoy hay un obispillo por un día.",
+      "pause": 0.6,
+      "claims": [
+        "burgos"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "bromas",
+      "text": "¿Y las bromas? No se sabe... pero ese día ya era el mundo al revés.",
+      "pause": 0.5,
+      "claims": [
+        "noorigin",
+        "choristers",
+        "boybishop"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "monigote",
+      "text": "En España, la clásica: un monigote de papel... ¡pegado en la espalda!",
+      "pause": 0.5,
+      "claims": [
+        "monigote"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "pez",
+      "text": "En Francia es el uno de abril... ¡y el monigote es un pez!",
+      "pause": 0.6,
+      "claims": [
+        "fish"
+      ],
+      "speed": 1.15
+    },
+    {
+      "id": "tele",
+      "text": "Y otro uno de abril, la tele británica enseñó a una familia suiza...",
+      "pause": 0.6,
+      "claims": [
+        "bbc"
+      ],
+      "speed": 1.25
+    },
+    {
+      "id": "arboles",
+      "text": "¡Recogiendo espaguetis de los árboles!",
+      "pause": 0.5,
+      "claims": [
+        "bbc"
+      ],
+      "speed": 1.05
+    },
+    {
+      "id": "llamadas",
+      "text": "Lo vieron millones... ¡y cientos llamaron para comprarse uno!",
+      "pause": 0.5,
+      "claims": [
+        "viewers",
+        "calls"
+      ],
+      "speed": 1.15
+    },
+    {
+      "id": "jefe",
+      "text": "¡Hasta su director picó!",
+      "pause": 0.6,
+      "claims": [
+        "director"
+      ],
+      "speed": 1.1
+    },
+    {
+      "id": "final",
+      "text": "Y ojo: «inocente» también es quien se deja engañar... ¡mírate la espalda!",
+      "pause": 0.5,
+      "claims": [
+        "word"
+      ],
+      "speed": 1.05
+    }
+  ],
+  "description": "Hace siglos, en muchas catedrales de Europa, el 28 de diciembre, día de los Santos Inocentes, era la fiesta de los niños del coro. Uno de ellos era elegido «obispo» (según la Catholic Encyclopedia, el día de San Nicolás, el 6 de diciembre), se vestía con ropas de obispo y presidía las ceremonias hasta el día de los Inocentes. A la Iglesia no le gustaba: el Concilio de Basilea lo prohibió en 1431, aunque en algunos sitios volvió de vez en cuando. Hoy, en Burgos, un niño de la escolanía de la catedral sigue siendo «obispillo» por un día. Ese mismo día, la Iglesia recuerda el relato de los niños de Belén del Evangelio de Mateo.\n\n¿Y las inocentadas? No hemos encontrado ninguna fuente que demuestre que vienen del niño obispo; solo que ese día ya era el mundo al revés. Un folclorista del CSIC documenta en la zona de Madrid los monigotes de papel que el día de los Inocentes llevaban prendidos en la espalda los más despistados, con su copla: «Borriquito de San Vicente, lleva la carga y no lo siente». En Francia la broma toca el 1 de abril, con un pez de papel en la espalda. Y el 1 de abril de 1957, el programa Panorama de la BBC emitió un reportaje sobre una familia del Tesino, en Suiza, que cosechaba espaguetis de los árboles. Lo vieron unos ocho millones de personas, cientos llamaron para preguntar dónde comprar un arbusto de espaguetis, y hasta el director general de la BBC se lo creyó. Por cierto, el diccionario de la RAE da dos sentidos de «inocente»: «libre de culpa» y «fácil de engañar».\n\nFuentes: BBC News (On This Day, 2004 y 2014), Museum of Hoaxes, diccionario y libro de estilo de la RAE, Catholic Encyclopedia (artículos «Boy-Bishop» y «Feast of Fools»), José Manuel Fraile Gil en la Revista de Dialectología y Tradiciones Populares (CSIC, 2007) e Infovaticana (Burgos, 2025). No hemos visto el programa de 1957 ni hemos leído el libro de Max Harris sobre la Fiesta de los Locos. Voz generada por ordenador. Dibujos y animación propios: la catedral, el niño obispo, el televisor y el huerto de espaguetis son genéricos; no copian ningún fotograma del programa ni muestran ningún logotipo.",
+  "hashtags": [
+    "inocentes",
+    "inocentadas",
+    "navidad",
+    "historia"
+  ],
+  "cover": {
+    "t": 48.6,
+    "lines": [
+      "UN NIÑO OBISPO",
+      "Y ESPAGUETIS EN ÁRBOLES"
+    ]
+  }
+}
