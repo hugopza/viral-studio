@@ -1,0 +1,79 @@
+{
+  "consulted": "2026-12-15",
+  "verification": "Quotes checked verbatim against raw page or PDF text (curl + tag stripping / pdftotext); see research.md.",
+  "sources": {
+    "flaw": "https://science.nasa.gov/mission/hubble/observatory/design/optics/hubbles-mirror-flaw/",
+    "sm1": "https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-1/",
+    "optics": "https://science.nasa.gov/mission/hubble/observatory/design/optics/",
+    "allen": "https://ntrs.nasa.gov/api/citations/19910003124/downloads/19910003124.pdf",
+    "nasm": "https://airandspace.si.edu/stories/editorial/repairing-hubble"
+  },
+  "claims": {
+    "glasses": {
+      "support": ["flaw", "sm1"],
+      "quote": "COSTAR acted like a pair of eyeglasses for Hubble's remaining scientific instruments"
+    },
+    "hair": {
+      "support": ["sm1", "optics", "nasm"],
+      "quote": "roughly equal to one-fiftieth the thickness of a human hair / a mere 1/50th the width of a human hair"
+    },
+    "launch": {
+      "support": ["flaw"],
+      "quote": "Launched on April 24, 1990"
+    },
+    "blurry": {
+      "support": ["flaw", "sm1"],
+      "quote": "Instead of focusing incoming light to a single point, Hubble had multiple foci that made the telescope's first images look fuzzy."
+    },
+    "mirror": {
+      "support": ["flaw", "allen"],
+      "quote": "Its primary mirror is one large 7.9-foot (2.4-meter) diameter disk / It was too flat near its outer edge."
+    },
+    "corrector": {
+      "support": ["allen", "flaw"],
+      "quote": "When the Board measured the RNC, the lens was incorrectly spaced from the mirrors. ... the measured amount, 1.3 mm, accounts in detail for the amount and character of the observed image blurring."
+    },
+    "cap": {
+      "support": ["allen"],
+      "quote": "It appears that the operator obtained reflection from the field cap where the nonreflecting material was absent, rather than the rod end, causing the 1.3-mm misspacing."
+    },
+    "warnings": {
+      "support": ["allen"],
+      "quote": "It, too, clearly showed the error in the primary mirror. Both indicators of error were discounted at the time as being themselves flawed."
+    },
+    "mission": {
+      "support": ["sm1", "flaw"],
+      "quote": "Space Shuttle: Endeavour It took five back-to-back space walks totaling 35 hours and 28 minutes to complete Hubble's first servicing mission"
+    },
+    "fix": {
+      "support": ["flaw", "sm1", "nasm"],
+      "quote": "They redesigned WFPC2 to include internal optics that brought Hubble's blurry data into focus. / COSTAR ... placed five pairs of corrective mirrors, some as small as a U.S. nickel coin, on deployable arms"
+    },
+    "sharp": {
+      "support": ["flaw"],
+      "quote": "This before (left) WFPC and after (right) WFPC2 image of the core of the galaxy M100 shows the dramatic improvement in Hubble's view of the universe after the first servicing mission in December 1993."
+    },
+    "removed": {
+      "support": ["flaw", "nasm"],
+      "quote": "all instruments installed after the flaw's discovery had built-in corrective optics. This eventually made COSTAR obsolete. Astronauts removed COSTAR in May 2009"
+    },
+    "museum": {
+      "support": ["flaw", "sm1"],
+      "quote": "They returned COSTAR to Earth where visitors to the Smithsonian National Air and Space Museum in Washington, D.C. can see it on display."
+    }
+  },
+  "not_used": [
+    "Error size in microns: NASA SM1 page says 2.2 microns, NASA Optics page says less than one millionth of a meter",
+    "COSTAR size: 'large refrigerator' (NASA flaw page) vs 'telephone booth-sized' (NASA SM1 page)",
+    "COSTAR officially nicknamed 'glasses': not found in a primary source; NASA only compares it to eyeglasses",
+    "'Undocumented washer' (Spaceflight Now, search snippet only; the Allen report says spacers)",
+    "Costs of the telescope and the repair (not checked in a primary source)",
+    "Mirror maker Perkin-Elmer by name (verified, left out by choice)"
+  ],
+  "dramatised": [
+    "Astronauts and technicians are generic cartoon figures, not likenesses of the real crew.",
+    "Telescope, shuttle, test rig and COSTAR are simplified drawings; the cartoon glasses are a visual metaphor taken from NASA's own comparison.",
+    "The blurry and sharp galaxy are our drawings, not the real M100 images.",
+    "On-screen years: 1990 (launch), 1993 (SM1), 2009 (SM4), all from NASA pages."
+  ]
+}
