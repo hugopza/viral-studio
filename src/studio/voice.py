@@ -1,4 +1,5 @@
 """Narration: script.json -> narration.wav + timing.json (real word times) + subtitles.srt."""
+import zlib
 import difflib, json, re, unicodedata
 from pathlib import Path
 import numpy as np, soundfile as sf
@@ -121,6 +122,7 @@ def synthesizer(v: dict):
         style = tts.get_voice_style(voice_name=v["name"])
 
         def speak(text, speed):
+            np.random.seed(zlib.crc32(f"{text}|{speed}".encode()))  # Supertonic samples noise from np.random: fix it per line
             a, _ = tts.synthesize(text=text, lang="es", voice_style=style, total_steps=v.get("steps", 8), speed=speed)
             a = np.asarray(a, np.float32).squeeze()
             return a if tts.sample_rate == SR else resample_poly(a, SR, tts.sample_rate).astype(np.float32)
