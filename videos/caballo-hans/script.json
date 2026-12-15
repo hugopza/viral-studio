@@ -1,0 +1,110 @@
+{
+  "id": "caballo-hans",
+  "language": "es",
+  "title": "El caballo que acertaba sumas si tú sabías la respuesta",
+  "voice": {
+    "engine": "supertonic",
+    "name": "M1",
+    "speed": 1.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Este caballo acertaba sumas casi siempre... ¡si tú sabías la respuesta!",
+      "pause": 0.6,
+      "claims": ["questions", "knowledge"],
+      "speed": 1.15
+    },
+    {
+      "id": "patio",
+      "text": "Berlín, mil novecientos cuatro. Hans respondía dando golpes con la pezuña.",
+      "pause": 0.4,
+      "claims": ["berlin", "taps"],
+      "speed": 1.25
+    },
+    {
+      "id": "sumas",
+      "text": "Sumas, fracciones, fechas... ¡y paraba justo en el número correcto!",
+      "pause": 0.6,
+      "claims": ["questions"],
+      "speed": 1.2
+    },
+    {
+      "id": "expertos",
+      "text": "Trece expertos lo examinaron, entre ellos el director del zoo. ¡Y no encontraron ningún truco!",
+      "pause": 0.7,
+      "claims": ["commission", "notrick"],
+      "speed": 1.2
+    },
+    {
+      "id": "pfungst",
+      "text": "Entonces el psicólogo Oskar Pfungst probó algo sencillo: que el que pregunta no sepa la respuesta.",
+      "pause": 0.7,
+      "claims": ["pfungst", "knowledge"],
+      "speed": 1.2
+    },
+    {
+      "id": "cifras",
+      "text": "Sabiéndola, Hans acertaba el noventa y ocho por ciento. Sin saberla... ¡el ocho!",
+      "pause": 0.6,
+      "claims": ["knowledge"],
+      "speed": 1.15
+    },
+    {
+      "id": "anteojeras",
+      "text": "Y con anteojeras, sin ver a quien preguntaba: dos aciertos de treinta y cinco.",
+      "pause": 0.7,
+      "claims": ["blinkers"],
+      "speed": 1.2
+    },
+    {
+      "id": "cabeza",
+      "text": "¿La clave? Al llegar al número correcto, el que preguntaba levantaba la cabeza...",
+      "pause": 0.6,
+      "claims": ["lean", "jerk"],
+      "speed": 1.2
+    },
+    {
+      "id": "milimetro",
+      "text": "casi nunca más de un milímetro. ¡Y sin darse cuenta!",
+      "pause": 0.7,
+      "claims": ["millimetre", "involuntary"],
+      "speed": 1.05
+    },
+    {
+      "id": "dueno",
+      "text": "Su dueño no engañaba a propósito: estaba convencido. ¡Y Pfungst también lo hacía sin querer!",
+      "pause": 0.6,
+      "claims": ["selfdeception", "pfungsttoo"],
+      "speed": 1.2
+    },
+    {
+      "id": "programa",
+      "text": "Hoy se llama efecto Clever Hans. En dos mil diecinueve, un programa reconocía caballos...",
+      "pause": 0.6,
+      "claims": ["effect", "tag"],
+      "speed": 1.2
+    },
+    {
+      "id": "etiqueta",
+      "text": "por una etiqueta en la esquina de la foto. ¡Se la ponían a un coche y decía: caballo!",
+      "pause": 0.7,
+      "claims": ["tag", "car"],
+      "speed": 1.15
+    },
+    {
+      "id": "final",
+      "text": "Hans no sabía sumar. ¡Te estaba leyendo a ti!",
+      "pause": 0.5,
+      "claims": ["cannotcount", "cue"],
+      "speed": 1.05
+    }
+  ],
+  "description": "En 1904, en un patio de Berlín, un caballo llamado Hans respondía preguntas dando golpes con la pata delantera derecha: sumas, fracciones, fechas del calendario. Su dueño, el señor von Osten, antiguo profesor de matemáticas, lo enseñaba gratis. El 12 de septiembre de 1904, un grupo de trece personas, entre ellas el director de un circo, el director del zoo de Berlín y el psicólogo Carl Stumpf, firmó que no había encontrado ningún truco ni señal intencionada, y pidió que se investigara más.\n\nLo investigó Oskar Pfungst, que trabajaba con Stumpf. Su prueba clave: que quien preguntaba no supiera la respuesta. Con tarjetas de números, cuando el que preguntaba la sabía, Hans acertó el 98 %; cuando no, el 8 %. Con unas anteojeras grandes, en las 35 pruebas en las que seguro que no veía a quien preguntaba, acertó solo 2. La señal era el cuerpo de quien preguntaba: se inclinaba un poco hacia delante al preguntar y, al llegar al número correcto, levantaba la cabeza con un movimiento minúsculo, casi nunca de más de un milímetro, sin darse cuenta. El propio Pfungst lo hacía sin querer, y después lo comprobó en el laboratorio con 25 personas: casi todas hacían el mismo gesto. Concluyó que von Osten no engañaba al público: se engañaba a sí mismo. Pfungst lo publicó en un libro en 1907; nosotros lo hemos leído en la traducción inglesa de 1911.\n\nHoy se habla del «efecto Clever Hans» (Hans el Listo) cuando alguien, persona, animal o máquina, acierta por una pista que no es la que creemos. En 2019, un estudio publicado en Nature Communications mostró que un programa antiguo de clasificación de imágenes reconocía muchos caballos por una pequeña etiqueta de origen en la esquina de las fotos: al ponérsela a la foto de un coche, decía «caballo». No todos los programas lo hacían.\n\nVoz generada por ordenador. Dibujos y animación propios; Hans, von Osten, Pfungst y el público son personajes genéricos, no retratos.",
+  "hashtags": [
+    "cleverhans",
+    "caballo",
+    "psicologia",
+    "ciencia"
+  ]
+}

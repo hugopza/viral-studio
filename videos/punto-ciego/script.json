@@ -130,5 +130,12 @@
     "ojo",
     "cerebro",
     "ciencia"
-  ]
+  ],
+  "cover": {
+    "t": 5.0,
+    "lines": [
+      "TIENES UN",
+      "PUNTO CIEGO"
+    ]
+  }
 }

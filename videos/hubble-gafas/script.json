@@ -109,5 +109,12 @@
     "nasa",
     "espacio",
     "curiosidades"
-  ]
+  ],
+  "cover": {
+    "t": 51.0,
+    "lines": [
+      "EL HUBBLE",
+      "NECESITÓ GAFAS"
+    ]
+  }
 }

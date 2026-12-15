@@ -122,5 +122,12 @@
     "marte",
     "nasa",
     "espacio"
-  ]
+  ],
+  "cover": {
+    "t": 9.5,
+    "lines": [
+      "IBA A DURAR 90 DÍAS",
+      "AGUANTÓ CASI 15 AÑOS"
+    ]
+  }
 }

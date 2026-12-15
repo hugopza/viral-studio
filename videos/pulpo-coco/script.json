@@ -92,5 +92,12 @@
     "animales",
     "ciencia",
     "curiosidades"
-  ]
+  ],
+  "cover": {
+    "t": 24,
+    "lines": [
+      "SE LLEVA",
+      "LA CASA A CUESTAS"
+    ]
+  }
 }
