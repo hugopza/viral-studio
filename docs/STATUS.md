@@ -45,3 +45,7 @@ Two more topics in different worlds (for instance one historical, one about the 
 ## Measurements, cut 1 (2026-12-14)
 50.5 s, 1080x1920, 30 fps, H.264 + AAC, -13.9 LUFS, -1.3 dBTP, voice 15.7 dB above the bed, 18 of 18 checks. Phases: voice 77 s, render 150 s, sound 6 s, mux and checks 9 s. Incremental cost 0 EUR. Codex calls: 6 (5 useful; the sixth could not reopen the paper).
 3D variant of the first 3.67 s (Codex, EEVEE): 5.4 s per frame against about 0.1 s in 2D; a 50 s film would take over 2 h. Its author also recommends 2D.
+
+## Voice decision (2026-12-15)
+
+Hugo keeps Supertonic M1 at 1.2. Chatterbox was rejected because it takes 10-28 min per video and Hugo heard a roomy sound. Expressiveness comes from direction instead: short contrasting lines, per-line `speed` (slower just before a punchline), longer pauses before reveals, and exclamation and question marks. See experiments/tts_expressive/README.md.
