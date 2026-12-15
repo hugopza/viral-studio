@@ -35,11 +35,11 @@ def check(mp4: Path, timing: dict, cues: list, shots: list, sound: dict) -> dict
         "no_silence_1s": "silence_start" not in det,
         "no_clipping": peak <= -0.5,
         "speech_over_bed": sound.get("speech_to_bed_db", 99) >= 10,
-        "words_monotonic": all(x["start"] <= x["end"] + 1e-6 and x["start"] <= y["start"] + 1e-6 for x, y in zip(words, words[1:])),
+        "words_monotonic": all(x["end"] - x["start"] > 0.03 for x in words) and all(x["end"] <= y["start"] + 0.02 for x, y in zip(words, words[1:])),
         "captions_no_overlap": all(x["end"] <= y["start"] + 1e-6 for x, y in zip(caps, caps[1:])),
         "caption_speed_ok": cps <= 26,
         "asr_matches_script": min(r["match"] for r in timing["asr"]) >= 0.8,
-        "shots_follow_lines": all(s["name"] in lines and s["start"] <= lines[s["name"]]["start"] for s in shots),
+        "shots_follow_lines": [s["name"] for s in shots] == list(lines) and shots[0]["start"] == 0 and all(0 <= lines[s["name"]]["start"] - s["start"] < 0.3 for s in shots),
         "cues_inside": all(0 <= c["t"] < dur for c in cues),
     }
     return {"passed": all(checks.values()), "checks": checks, "measures": {

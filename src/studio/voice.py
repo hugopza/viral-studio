@@ -42,6 +42,11 @@ def map_words(script_words, heard, start, end):
                 out[k] = [lo + (hi - lo) * size[k - i] / size[-1], lo + (hi - lo) * size[k - i + 1] / size[-1]]
             i = j
         i += 1
+    for i in range(1, len(out)):  # the ASR sometimes gives a word no length: share the previous word's span
+        if out[i][1] - out[i][0] < 0.05:
+            lo, hi = out[i - 1][0], max(out[i][1], out[i - 1][0] + 0.1)
+            mid = lo + (hi - lo) * len(a[i - 1]) / max(1, len(a[i - 1]) + len(a[i]))
+            out[i - 1], out[i] = [lo, mid], [mid, hi]
     return out, hits / max(1, len(a))
 
 
@@ -50,7 +55,7 @@ def srt_time(t):
     return f"{ms // 3600000:02}:{ms // 60000 % 60:02}:{ms // 1000 % 60:02},{ms % 1000:03}"
 
 
-def captions(words, max_chars=22, max_words=4):
+def captions(words, max_chars=26, max_words=4):
     """Group words into short captions, breaking on punctuation and line ends."""
     caps, cur = [], []
     for w in words:
@@ -61,7 +66,17 @@ def captions(words, max_chars=22, max_words=4):
             caps.append(cur); cur = []
     if cur:
         caps.append(cur)
-    return caps
+    for p, c in zip(caps, caps[1:]):  # no one-word leftovers when the previous caption can lend a word
+        if len(c) == 1 and len(p) >= 3 and p[-1]["line"] == c[0]["line"] and not re.search(r"[.,:;?!…]$", p[-1]["w"]) and len(p[-1]["w"] + c[0]["w"]) < max_chars:
+            c.insert(0, p.pop())
+    out = []
+    for c in caps:  # too brief to read on its own: join it to the next one
+        p = out[-1] if out else None
+        if p and p[-1]["line"] == c[0]["line"] and p[-1]["end"] - p[0]["start"] < 0.55 and not re.search(r"[.?!…]$", p[-1]["w"]) and len(" ".join(w["w"] for w in p + c)) <= max_chars:
+            p += c
+        else:
+            out.append(c)
+    return out
 
 
 def build(video_dir: Path, work: Path) -> dict:

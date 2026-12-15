@@ -88,6 +88,20 @@ def render(video, out: Path, fps=30, workers=3) -> dict:
     return {**meta, "frames": total, "render_s": round(time.time() - t0, 1)}
 
 
+def invariants(video):
+    """Cheap guard before a long render: a frame depends only on t, and planted feet do not slide."""
+    with stage(video) as (page, errors):
+        d = info(page)["duration"]
+        ts = [d * k / 7 for k in range(7)]
+        first = [grab(page, t) for t in ts]
+        if first[::-1] != [grab(page, t) for t in reversed(ts)]:
+            raise RuntimeError("a frame depends on drawing order, not only on t")
+        slip = page.evaluate("""async () => { const { foot } = await import('/src/stage/engine.js'); let worst = 0;
+            for (let i = 0; i < 8; i++) for (let X = 0; X < 900; X += 3) { const a = foot(i, X), b = foot(i, X + 3); if (!a.lift && !b.lift) worst = Math.max(worst, Math.abs(a.x - b.x)); } return worst; }""")
+        if slip > 1e-6 or errors:
+            raise RuntimeError(f"feet slide by {slip}px while planted; {errors}")
+
+
 def sheet(video, times, out: Path, cols=5, scale=0.3):
     """Contact sheet for review."""
     from PIL import Image, ImageDraw

@@ -35,13 +35,14 @@ def build(vid: str, force_voice=False, workers=3):
     from studio import qa, render, sound, voice
     script, out, work, phases = load_script(vid), ROOT / "output" / vid, ROOT / "output/voice" / vid, {}
     out.mkdir(parents=True, exist_ok=True)
-    key = hashlib.sha256(json.dumps([script["voice"], [(x["text"], x["pause"], x.get("speed")) for x in script["lines"]]], ensure_ascii=False).encode() + (ROOT / "src/studio/voice.py").read_bytes()).hexdigest()
+    key = hashlib.sha256(json.dumps([script["voice"], script["lines"]], ensure_ascii=False).encode() + (ROOT / "src/studio/voice.py").read_bytes()).hexdigest()
     stamp, t = work / "key.txt", time.time()
-    if force_voice or not stamp.exists() or stamp.read_text() != key or not (work / "narration.wav").exists():
+    if force_voice or not stamp.exists() or stamp.read_text() != key or not all((work / f).exists() for f in ("narration.wav", "timing.json", "subtitles.srt")):
         voice.build(ROOT / "videos" / vid, work)
         stamp.write_text(key)
         phases["voice_s"] = round(time.time() - t, 1)
     timing = json.loads((work / "timing.json").read_text("utf8"))
+    render.invariants(vid)
     t = time.time()
     meta = render.render(vid, out / "silent.mp4", workers=workers)
     phases["render_s"] = round(time.time() - t, 1)

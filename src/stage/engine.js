@@ -212,7 +212,7 @@ export function body(c, o) {
   });
 }
 // Eight planted feet: a foot only moves during its swing, so it can never skate.
-const HOME = [-300, -205, 205, 300, -262, -120, 128, 268], PH = [0, .5, .12, .62, .3, .8, .42, .92], STR = 210, SW = .36;
+export const HOME = [-372, -190, 196, 368, -262, -92, 104, 268], PH = [0, .5, .12, .62, .3, .8, .42, .92], STR = 210, SW = .36;
 export function foot(i, X, s = 1) {
   const L = STR * s, u = X / L + PH[i], n = Math.floor(u), f = u - n, k = inv(1 - SW, 1, f);
   return { x: HOME[i] * s + (n - PH[i] + (1 - SW) / 2 + ease.io(k)) * L, lift: Math.sin(k * Math.PI) * 62 * s, n };
@@ -221,16 +221,17 @@ export function foot(i, X, s = 1) {
 export function stilts(c, o) {
   const { x, y = 0, s = 1, rise = 1, t = 0, shells = 2, sep = 0, stiff = i => 1, extra } = o, r = 165 * s;
   const step = Math.sin(x / (STR * s) * TAU * 2), bob = o.walk === 0 ? 0 : step * 9 * s, roll = o.walk === 0 ? 0 : Math.sin(x / (STR * s) * TAU) * .035;
-  const depth = r * .98 + (shells - 1) * 46 * s, hip = y - depth - 10 * s - rise * 235 * s + bob + (o.dy ?? 0);
+  const depth = r * .98 + (shells - 1) * 58 * s, hip = y - depth - 10 * s - rise * 235 * s + bob + (o.dy ?? 0);
   shadow(c, x, y + 12 * s, 330 * s);
   const legs = i => {
     const back = i < 4, f = foot(i, x, s), st = stiff(i), gx = x + (f.x - x) * lerp(.95, 1, st), gy = y + (back ? -44 : 14) * s - f.lift * (o.walk === 0 ? 0 : 1), d = Math.sign(HOME[i]);
-    const root = [x + d * 70 * s, hip + 4 * s], rim = [x + d * (182 + (back ? 18 : 6)) * s, hip + (back ? -4 : 14) * s];
+    const root = [x + d * 70 * s, hip + 4 * s], rim = [x + d * (Math.abs(HOME[i]) < 200 ? 150 : 192) * s, hip + (back ? -4 : 14) * s];
     const knee = [lerp(rim[0], gx, .45) + d * lerp(70, 8, st) * s + (1 - st) * Math.sin(t * 5 + i) * 16 * s, lerp(rim[1], gy, .5) - (1 - st) * 30 * s];
-    const toe = [gx + d * 26 * s * (1 - .5 * st), gy]; arm(c, [root, rim, knee, [gx, gy - 12 * s], toe], { w: 48 * s, tip: 15 * s, back, side: -d });
+    const toe = [gx + d * 26 * s * (1 - .5 * st), gy], leg = [root, rim, knee, [gx, gy - 12 * s], toe], g = o.gesture?.[i];
+    arm(c, g ? leg.map((p, j) => j ? [lerp(p[0], g.pts[j - 1][0] + x, g.k), lerp(p[1], g.pts[j - 1][1] + hip, g.k)] : p) : leg, { w: 48 * s, tip: 15 * s, back, side: -d });
   };
   [0, 1, 2, 3].forEach(legs);
-  for (let i = shells - 1; i >= 0; i--) coco(c, x, hip + 18 * s + i * (46 + sep * 70) * s, { r: r * (1 - i * .0), rot: roll * .8 + (o.tilt ?? 0) * (i ? -1 : 1), open: .2 });
+  for (let i = shells - 1; i >= 0; i--) coco(c, x, hip + 18 * s + i * (58 + sep * 70) * s, { r: r * (1 - i * .0), rot: roll * .8 + (o.tilt ?? 0) * (i ? -1 : 1), open: .2 });
   [4, 5, 6, 7].forEach(legs);
   body(c, { ...o, x, y: hip + 8 * s - (o.hop ?? 0), s, rot: roll + (o.rot ?? 0), lag: (o.lag ?? -.32) - step * .06, sq: (o.sq ?? 0) + step * .025, t });
   extra?.(hip);
@@ -241,6 +242,7 @@ export const joint = (c, x, y, r) => { const g = c.createRadialGradient(x, y, r 
 export function rest(c, o) {
   const { x, y = 0, s = 1, t = 0, reach = {}, lift = 0 } = o, hip = y - 62 * s - lift; shadow(c, x, y + 10 * s, 260 * s);
   const a = i => {
+    if (reach[i] === null) return; // this arm is drawn by the scene
     const back = i < 4, d = Math.sign(HOME[i]), q = reach[i], root = [x + d * 66 * s, hip];
     const w = Math.sin(t * 2.2 + i * 1.7), hx = x + HOME[i] * .92 * s, gy = y + (back ? -34 : 16) * s;
     const p = q ? [root, ...q] : [root, [lerp(x, hx, .72), hip - (6 - w * 6) * s], [hx, gy - 14 * s], [hx + d * 62 * s, gy + 2 * s], [hx + d * 92 * s, gy - (34 + w * 12) * s], [hx + d * 66 * s, gy - (52 + w * 12) * s]];

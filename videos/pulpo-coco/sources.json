@@ -13,15 +13,91 @@
     "nbc": "https://www.nbcnews.com/id/wbna34417758"
   },
   "claims": {
-    "carry": {"support": ["cellpress", "natgeo"], "quote": "carrying stacked coconut shell halves beneath their body"},
-    "habitat": {"support": ["natgeo", "cordis"], "quote": "lives in sandy, exposed habitats that have little in the way of cover"},
-    "dig": {"support": ["nbc"], "quote": "extracting coconut shells buried under the surface and squirting jets of water at them to flush them clean of mud", "note": "seen in two individuals, hence 'a veces'"},
-    "stilts": {"support": ["cellpress", "natgeo"], "quote": "makes its eight arms rigid, and raises the whole assembly to amble on eight stilts"},
-    "distance": {"support": ["cellpress", "nbc"], "quote": "up to 20 meters", "note": "four occasions, hence 'puede ... hasta'"},
-    "noprotection": {"support": ["natgeo"], "quote": "gains no protection from its shells whatsoever when it carries them around in the stilt-walking fashion"},
-    "assemble": {"support": ["natgeo"], "quote": "If danger threatens, it can quickly assemble the two halves into a protective sphere, holding them in place with its suckers"},
-    "tool": {"support": ["cordis", "cellpress"], "quote": "collecting, arranging, transporting (awkwardly), and assembling portable armor as required", "note": "attributed to the authors; the definition of tool is debated"},
-    "laugh": {"support": ["cellpress", "cordis"], "quote": "I have never laughed so hard underwater (Julian Finn)"},
-    "soft": {"support": ["cellpress"], "quote": "the soft-bodied octopus"}
-  }
+    "carry": {
+      "support": [
+        "cellpress",
+        "natgeo"
+      ],
+      "quote": "carrying stacked coconut shell halves beneath their body"
+    },
+    "habitat": {
+      "support": [
+        "natgeo",
+        "cordis"
+      ],
+      "quote": "lives in sandy, exposed habitats that have little in the way of cover"
+    },
+    "dig": {
+      "support": [
+        "nbc"
+      ],
+      "quote": "extracting coconut shells buried under the surface and squirting jets of water at them to flush them clean of mud",
+      "note": "seen in two individuals, hence 'a veces'"
+    },
+    "stilts": {
+      "support": [
+        "cellpress",
+        "natgeo"
+      ],
+      "quote": "makes its eight arms rigid, and raises the whole assembly to amble on eight stilts"
+    },
+    "distance": {
+      "support": [
+        "cellpress",
+        "nbc"
+      ],
+      "quote": "up to 20 meters",
+      "note": "four occasions, hence 'puede ... hasta'"
+    },
+    "noprotection": {
+      "support": [
+        "natgeo"
+      ],
+      "quote": "gains no protection from its shells whatsoever when it carries them around in the stilt-walking fashion"
+    },
+    "assemble": {
+      "support": [
+        "natgeo"
+      ],
+      "quote": "If danger threatens, it can quickly assemble the two halves into a protective sphere, holding them in place with its suckers"
+    },
+    "tool": {
+      "support": [
+        "cordis",
+        "cellpress"
+      ],
+      "quote": "collecting, arranging, transporting (awkwardly), and assembling portable armor as required",
+      "note": "attributed to the authors; the definition of tool is debated"
+    },
+    "laugh": {
+      "support": [
+        "cellpress",
+        "cordis"
+      ],
+      "quote": "I have never laughed so hard underwater (Julian Finn)"
+    },
+    "soft": {
+      "support": [
+        "natgeo",
+        "cellpress"
+      ],
+      "quote": "the soft bodies that make them such excellent con artists also make them incredibly vulnerable"
+    },
+    "place": {
+      "support": [
+        "cordis",
+        "nbc"
+      ],
+      "quote": "off the coasts of Bali and northern Sulawesi in Indonesia"
+    }
+  },
+  "dramatised": [
+    "plate and cutlery",
+    "reef fish nibbling",
+    "predator hitting the shell and getting dizzy",
+    "eyes peeking out",
+    "hammer, spanner and screwdriver",
+    "removal box, plant and lamp",
+    "distance signs"
+  ]
 }

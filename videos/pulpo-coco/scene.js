@@ -1,6 +1,6 @@
 // "El pulpo que se lleva la casa a cuestas": choreography. Every action is keyed to a spoken word from timing.json.
 import * as E from '/src/stage/engine.js';
-const { clamp, lerp, inv, ease, tween, keys, ring, hash, camera, world, sea, body, rest, stilts, coco, fish, diver, bubble, bubbles, puff, shadow, arm, joint, text, at, ell, ink, INK, W, CX, CY, TAU } = E;
+const { clamp, lerp, inv, ease, tween, keys, ring, hash, camera, world, sea, body, rest, stilts, HOME, coco, fish, diver, bubble, bubbles, puff, shadow, arm, joint, text, at, ell, ink, INK, W, CX, CY, TAU } = E;
 const SPEED = 235; // px/s of the stilt walk
 const blink = t => { const k = (t * .37) % 1; return k > .96 ? Math.sin((k - .96) / .04 * Math.PI) : 0; };
 const jump = (t, a, b, h) => { const k = inv(a, b, t); return 4 * h * k * (1 - k); };
@@ -16,22 +16,22 @@ export function create(T) {
   const duration = Math.round((L.final.end + .75) * 30) / 30;
   const k0 = {
     desm: when('hook', 'desmontada'),
-    arena: when('arena', 'arena'), esc: when('arena', 'escondites'), blanda: when('arena', 'carne'), bocado: when('arena', 'bocado'),
+    arena: when('arena', 'arena'), esc: when('arena', 'escondites'), blanda: when('arena', 'tiene'), bocado: when('arena', 'bocado'),
     halla: when('coco', 'encuentra'), saca: when('coco', 'saca'), limpia: when('coco', 'limpia'), agua: when('coco', 'agua', 'end'),
-    apila: when('zancos', 'apila'), sienta: when('zancos', 'sienta'), ocho: when('zancos', 'ocho'), zancos: when('zancos', 'zancos'), anda: when('zancos', 'echa'),
+    apila: when('zancos', 'encaja'), encaja: when('zancos', 'dentro'), sienta: when('zancos', 'sienta'), ocho: when('zancos', 'ocho'), zancos: when('zancos', 'zancos'), anda: when('zancos', 'echa'),
     metros: when('metros', 'metros', 'end'), raro: when('metros', 'raro'), prot: when('metros', 'protegen'), nada: when('metros', 'nada'),
     luego: when('peligro', 'luego'), peligro: when('peligro', 'peligro'), junta: when('peligro', 'junta'), mete: when('peligro', 'mete'), cierra: when('peligro', 'cierra'),
-    herr: when('tool', 'herramientas'), impro: when('tool', 'improvisa'), lleva: when('tool', 'lleva'), caso: when('tool', 'acaso'),
-    reido: when('risa', 'reído'), huesos: when('final', 'huesos'), mudanza: when('final', 'mudanza'),
+    herr: when('tool', 'herramientas'), impro: when('tool', 'improvisa'), hablan: when('tool', 'hablan'), lleva: when('tool', 'lleva'), caso: when('tool', 'acaso'),
+    reido: when('risa', 'reído'), pulpo: when('final', 'pulpo'), mudanza: when('final', 'mudanza'),
   };
 
   // 1: in medias res, the silliest walk in the sea
   function hook(c, t) {
     const x = t * SPEED, d = k0.desm, j = ring(t, d, 4, 3.4);
-    const cam = camera(x + 25, keys(t, [[0, -400], [.9, -330], [d, -330], [d + .3, -290]]), keys(t, [[0, 1.34], [.9, 1.12], [d - .1, 1.12], [d + .25, 1.3], [9, 1.36]]));
+    const cam = camera(x + 25, keys(t, [[0, -350], [.9, -370], [d, -370], [d + .3, -440]]), keys(t, [[0, 1.26], [.9, 1.1], [d - .1, 1.1], [d + .25, 1.3], [9, 1.34]]));
     sea(c, cam, t);
     world(c, cam, () => stilts(c, {
-      x, t, sep: tween(t, d - .05, d + .12, ease.out) * 1.15 * (1 - tween(t, d + .75, d + .95, ease.in)), tilt: j * .13, sq: j * .12,
+      x, t, sep: .42 + tween(t, d - .05, d + .12, ease.out) * 1.15 * (1 - tween(t, d + .75, d + .95, ease.in)), tilt: j * .13, sq: j * .12,
       look: [lerp(.1, .2, inv(d, d + .2, t)), t > d ? .75 : .1], lid: Math.max(.12, blink(t)), brow: -.2,
     }));
     for (let i = 0; i < 4; i++) bubbles(c, t, .3 + i * .9, 420, 560, 4, { r: 12 });
@@ -138,14 +138,14 @@ export function create(T) {
   // 4: stack, sit, lock eight arms one by one, go
   const ORDER = [0, 2, 5, 7, 1, 3, 4, 6], stiffT = i => k0.ocho - .08 + ORDER[i] * (k0.zancos + .3 - k0.ocho) / 8;
   function stack(c, t) {
-    const s0 = cut('zancos'), drop = k0.apila + .42, sit = k0.sienta + .4, go = k0.anda + .05, up1 = k0.zancos + .3;
+    const s0 = cut('zancos'), drop = k0.encaja + .12, sit = k0.sienta + .4, go = k0.anda + .05, up1 = k0.zancos + .3;
     const X = t < go ? 0 : SPEED * ((t - go) - .25 * (1 - Math.exp(-(t - go) / .25)));
     const rise = keys(t, [[k0.ocho - .05, 0], [up1, 1, k => k >= 1 ? 1 : (Math.floor(k * 8) + ease.back(k * 8 % 1)) / 8]]);
     const cam = camera(keys(t, [[s0, -130], [sit, 0]]) + X * .92, keys(t, [[s0, -300], [k0.ocho, -260], [up1, -350]]), keys(t, [[s0, 1.02], [k0.ocho, 1.2], [up1, 1.06]]), t > drop && t < drop + .14 ? 8 : 0, t);
     sea(c, cam, t);
     world(c, cam, () => {
       if (t < sit) {
-        const land = t >= drop, y1 = land ? -218 - Math.abs(ring(t, drop, 3, 8)) * 46 : keys(t, [[s0, -420], [drop - .22, -520], [drop, -218, ease.in]]);
+        const land = t >= drop, y1 = land ? -230 - Math.abs(ring(t, drop, 3, 8)) * 46 : keys(t, [[s0, -430], [drop - .5, -450], [drop - .2, -540], [drop, -230, ease.in]]);
         const up = inv(k0.sienta - .12, sit, t), h = jump(t, k0.sienta - .12, sit, 330), jx = lerp(-340, 0, ease.io(up));
         shadow(c, 0, 10, 190); coco(c, 0, -172, { r: 165, open: .2 });
         coco(c, ring(t, drop, 5, 7) * 10, y1, { r: 165, open: .2, rot: ring(t, drop, 4, 6) * .1 + (land ? 0 : -.12) });
@@ -153,7 +153,7 @@ export function create(T) {
           const crouch = tween(t, k0.sienta - .3, k0.sienta - .12), reach = land ? {} : { 3: [[jx + 170, -150], [-150, y1 + 250], [-40, y1 + 190], [90, y1 + 150]], 7: over([[jx + 150, -120], [-130, y1 + 190], [-60, y1 + 168], [50, y1 + 160]]) };
           rest(c, { x: jx, t, s: .94, reach, sq: crouch * .34, look: [.9, land ? .1 : -.4], lid: blink(t), brow: land ? -.2 : .4, lag: land ? 0 : .12 });
         } else {
-          const fl = Math.sin(up * Math.PI), q = -lerp(58, 238, up) - h;
+          const fl = Math.sin(up * Math.PI), q = -lerp(58, 250, up) - h;
           for (let i = 0; i < 8; i++) { const d = i % 4 < 2 ? -1 : 1; arm(c, [[jx + d * 60, q], [jx + d * (130 + i * 7), q + 60 - fl * 110], [jx + d * (200 + i * 9), q + 80 - fl * 190 + (i % 4) * 28]], { back: i < 4, side: -d, w: 44 }); }
           body(c, { x: jx, y: q + 10, s: .96, t, sq: -.24 * fl, look: [.5, .9], eye: 1.08, lag: -.3 * fl });
         }
@@ -163,7 +163,7 @@ export function create(T) {
           x: X, t, rise, stiff: i => ease.back(inv(stiffT(i), stiffT(i) + .13, t)), walk: settled ? 0 : 1, sq: b * .3 + (settled ? ring(t, up1, 4, 5) * .12 : 0), tilt: b * .05,
           look: t < k0.ocho ? [0, .2] : settled ? [Math.sin(t * 9) * .7, .85] : [.9, 0], lid: t < k0.ocho ? .5 : Math.max(.08, blink(t)), brow: t < k0.ocho ? -.5 : settled ? .5 : -.1, lag: -.34 * inv(go, go + .5, t),
         });
-        for (let i = 4; i < 8; i++) puff(c, t, stiffT(i) + .1, [-300, -205, 205, 300][i - 4] * .95, 12, 6, { v: 80, r: 14, life: .45 });
+        for (let i = 4; i < 8; i++) puff(c, t, stiffT(i) + .1, HOME[i] * .95, 12, 6, { v: 80, r: 14, life: .45 });
       }
       puff(c, t, drop, 0, 0, 14, { v: 190 });
     });
@@ -177,27 +177,27 @@ export function create(T) {
       sea(c, cam, t);
       world(c, cam, () => {
         for (let i = 0; i < 3; i++) {
-          const px = lerp(-520, X20, i / 2) + 420; c.beginPath(); c.roundRect(px - 13, -250, 26, 250, 8); ink(c, '#a56a3d', 9);
-          at(c, px, -300, i % 2 ? .05 : -.04, 1, 1, () => { c.beginPath(); c.roundRect(-120, -74, 240, 136, 22); ink(c, '#e7b273', 10); text(c, `${i * 10} m`, 0, -2, 88, { lw: 0, fill: '#4b2032' }); });
+          const px = lerp(-520, X20, i / 2) + 340; c.beginPath(); c.roundRect(px - 13, -520, 26, 520, 8); ink(c, '#a56a3d', 9);
+          at(c, px, -560, i % 2 ? .05 : -.04, 1, 1, () => { c.beginPath(); c.roundRect(-120, -74, 240, 136, 22); ink(c, '#e7b273', 10); text(c, `${i * 10} m`, 0, -2, 88, { lw: 0, fill: '#4b2032' }); });
         }
         stilts(c, { x, t, s: .95, look: [.95, 0], lid: .16, brow: .35, lag: -.5 });
       });
       text(c, `${Math.round(m)} m`, 500, 420, 190, { s: 1 + .16 * Math.max(0, ring(t, arrive, 3, 5)), fill: m >= 19.5 ? '#ffd84a' : '#fff' });
       return;
     }
-    const x = SPEED * .7 * (t - bare), cam = camera(x + 10, -400, keys(t, [[bare, 1.0], [k0.prot, 1.02], [k0.nada, 1.05], [99, 1.06]])), bites = [k0.prot, k0.prot + .34, k0.nada, k0.nada + .3];
+    const x = SPEED * .7 * (t - bare), cam = camera(x - 10, -570, keys(t, [[bare, 1.14], [k0.prot, 1.2], [k0.nada, 1.3], [99, 1.32]])), bites = [k0.prot, k0.prot + .34, k0.nada, k0.nada + .3];
     sea(c, cam, t);
     world(c, cam, () => {
       const hit = bites.reduce((a, b) => a + ring(t, b, 4, 6), 0), seen = t > k0.prot - .5;
       stilts(c, { x, t, look: seen ? [-.95, -.55] : [.9, .1], lid: seen ? .02 : .3, eye: seen ? 1.1 : 1, brow: seen ? -1 : -.1, sq: hit * .12, lag: -.3 + hit * .35 });
-      const reef = [[-1, 0, ['#f2c230', '#c98a1b', '#ffe89a'], 260, 0], [1, .17, ['#4cc3c9', '#227f95', '#baf0e6'], 250, -40], [-1, .33, ['#e87fb0', '#a83f7c', '#ffd0e4'], 330, 190]];
+      const reef = [[-1, 0, ['#f2c230', '#c98a1b', '#ffe89a'], 256, 10], [1, .17, ['#4cc3c9', '#227f95', '#baf0e6'], 250, -40], [-1, .33, ['#e87fb0', '#a83f7c', '#ffd0e4'], 270, 190]];
       reef.forEach(([d, o, col, gap, dy], i) => { // little reef fish test the unprotected part
         const a = tween(t, k0.raro + .3 + i * .16, k0.prot + o * .4, ease.out), n = Math.sin((t - k0.prot - o) * 15);
-        fish(c, x - 40 + d * lerp(900, gap + Math.max(0, n) * 46, a), -760 + dy - 40 * (1 - a), .3, { flip: d, t: t + i, mouth: a > .95 ? Math.max(0, -n) * .8 : 0, angry: 0, col, rot: 0 });
+        fish(c, x - 30 + d * lerp(900, gap + Math.max(0, n) * 46, a), -760 + dy - 40 * (1 - a), .3, { flip: d, t: t + i, mouth: a > .95 ? Math.max(0, -n) * .8 : 0, angry: 0, col, rot: 0 });
       });
     });
     const s = tween(t, k0.nada - .05, k0.nada + .14, ease.back);
-    if (s > 0) text(c, '¡0 % protección!', 500, 265, 104, { s, rot: -.05, fill: '#ff6b57', stroke: '#fff8e6', lw: 22 });
+    if (s > 0) text(c, '¡Sin protección!', 500, 270, 112, { s, rot: -.05, fill: '#ff6b57', stroke: '#fff8e6', lw: 22 });
   }
 
   // 6: the point of it all
@@ -207,7 +207,7 @@ export function create(T) {
   }
   function danger(c, t) {
     const s0 = cut('peligro'), P = k0.peligro, leap = k0.junta - .12, inT = k0.mete, snap = k0.cierra + .12, dark = tween(t, P - .9, P + .1), shut = t > snap;
-    const cam = camera(keys(t, [[s0, 0], [P - .6, 0], [P + .2, 130], [inT, 40], [snap, 0]]), keys(t, [[s0, -450], [k0.junta, -400], [snap, -230]]), keys(t, [[s0, 1.04], [P - .6, 1.04], [P + .2, .84], [inT, 1.0], [snap, 1.2]]), shut && t < snap + .22 ? 13 : 0, t);
+    const cam = camera(keys(t, [[s0, 0], [P - .6, 0], [P + .2, 130], [inT, 40], [snap, 0]]), keys(t, [[s0, -600], [P - .6, -570], [P + .2, -410], [k0.junta, -400], [snap, -230]]), keys(t, [[s0, 1.4], [P - .6, 1.3], [P + .2, .84], [inT, 1.0], [snap, 1.2]]), shut && t < snap + .22 ? 13 : 0, t);
     sea(c, cam, t, { dark: dark * .72 });
     world(c, cam, () => {
       if (t < leap) {
@@ -215,16 +215,17 @@ export function create(T) {
         stilts(c, {
           x: 0, t, walk: 0, look: scared ? [.95, -.5] : asks ? [Math.sin(t * 5) * .5, -.8] : [.1, 0], lid: scared ? 0 : asks ? .3 : blink(t), brow: scared ? -1 : asks ? .3 : -.3, eye: scared ? 1.2 : 1,
           sq: scared ? .1 + Math.sin(t * 44) * .012 : 0, lag: scared ? -.5 : asks ? Math.sin(t * 3) * .12 : 0,
-          extra: h => { if (up > .01) arm(c, [[120, h - 10], [215, h - 80 * up], [222, h - 200 * up], [236, h - 330 * up]], { w: 46, side: 1 }); if (up > .01) joint(c, 120, h - 10, 32); },
+          gesture: up > .01 ? { 7: { k: up, pts: [[176, -24], [214, -120], [218, -230], [236, -330]] } } : undefined,
         });
-        if (asks) text(c, '?', 190, -930, 170, { rot: .15 + Math.sin(t * 6) * .1, s: tween(t, s0 + .1, s0 + .3, ease.back), fill: '#ffd84a' });
+        if (asks) text(c, '?', 215, -860, 170, { rot: .15 + Math.sin(t * 6) * .1, s: tween(t, s0 + .1, s0 + .3, ease.back), fill: '#ffd84a' });
       } else {
         const a = inv(leap, leap + .5, t), s = inv(inT - .1, snap - .2, t), cl = ease.in(inv(snap - .22, snap, t)), k = ring(t, snap, 6, 6), by = -158, peek = tween(t, snap + .24, snap + .36, ease.out);
         const tx = lerp(-310 * ease.out(a), 0, ease.io(s)), ty = lerp(lerp(lerp(-470, -600, ease.out(a)), -520, ease.io(s)) - Math.sin(s * Math.PI) * 250, by - 4, cl) - peek * 44, bx = k * 9, rot = -lerp(Math.PI * .8 * ease.io(a), Math.PI, ease.io(s)) + k * .05; // swings round the side, never over the face
         const oy = lerp(-560 - jump(t, leap, leap + .5, 60), by + 120, ease.io(s)), sc = lerp(1, .66, s);
-        shadow(c, 0, 12, 200); coco(c, bx, lerp(-430, by, ease.in(a)), { r: 165, open: .24 });
+        const ly = lerp(-420, by, ease.io(a)), rim = (u, v, r, g) => [u + Math.cos(r) * g, v + Math.sin(r) * g], hold = rim(tx, ty, rot, 150), other = rim(tx, ty, rot, -150), low = [bx + 150, ly - 4];
+        shadow(c, 0, 12, 200); coco(c, bx, ly, { r: 165, open: .24 });
         if (cl < 1) { // the animal goes between the bowl's back and front walls
-          for (let i = 0; i < 4; i++) { const d = i < 2 ? -1 : 1, e = i % 2; const q = ease.io(s), far = d < 0 ? [[-210, oy - 40], [-330, ty + 130], [-300 + e * 60, ty + 30]] : [[210, oy - 10], [285, oy + 70 + e * 50], [350, oy + 20 + e * 70 + Math.sin(t * 22 + e) * 16]], near = [[d * 120, oy - 60], [d * 150, lerp(oy, ty, .5)], [tx + d * 130, ty - 10]]; arm(c, [[d * 50 * sc, oy - 30], ...far.map((p, i) => [lerp(p[0], near[i][0], q), lerp(p[1], near[i][1], q)])], { back: !e, side: -d, w: 40 * sc }); }
+          for (let i = 0; i < 4; i++) { const d = i < 2 ? -1 : 1, e = i % 2; const q = ease.io(inv(.12, .62, s)), w = e * 16, far = d < 0 ? [[-190, oy - 20 + w], [lerp(-230, hold[0] - 40, .6), lerp(oy, hold[1], .6) + w], [hold[0] + w, hold[1]]] : [[200, oy - 6 + w], [265, lerp(oy, ly, .5)], [low[0] + w, low[1]]], near = [[d * 112, oy - 70 + w], [d * 158, lerp(oy, d < 0 ? hold[1] : other[1], .5)], d < 0 ? [hold[0] + w, hold[1]] : [other[0] - w, other[1]]]; arm(c, [[d * 50 * sc, oy - 30], ...far.map((p, i) => [lerp(p[0], near[i][0], q), lerp(p[1], near[i][1], q)])], { back: !e, side: -d, w: 40 * sc }); }
           c.save(); c.beginPath(); c.rect(-900, -2000, 1800, s > .35 ? 2000 + by + 60 : 2400); c.clip();
           body(c, { x: 0, y: oy, s: sc, t, look: [.95, -.4], eye: 1.18, brow: -1, sq: .1 + s * .28, lag: -.2 }); c.restore();
           if (s > .35) frontWall(c, bx, by);
@@ -257,9 +258,9 @@ export function create(T) {
     const cam = camera(0, keys(t, [[s0, -330], [toss, -340], [hug, -290]]), keys(t, [[s0, .96], [k0.herr, 1.02], [toss, 1.02], [hug, 1.02], [99, 1.24]]));
     sea(c, cam, t);
     world(c, cam, () => {
-      const w = Math.sin(t * 5) * 10, P = [[-335, -450], [335, -470], [-350, -190]], k = inv(toss, toss + .7, t), h = tween(t, hug, hug + .3, ease.back), cp = ease.back(inv(k0.herr - .12, k0.herr + .12, t));
+      const w = Math.sin(t * 5) * 10, P = [[-335, -450], [335, -470], [-350, -190]], k = inv(toss, toss + .7, t), h = tween(t, hug, hug + .3, ease.back), cp = ease.back(inv(k0.herr - .12, k0.herr + .12, t)); // tools first, then the real one
       const sway = i => w * (i % 2 ? 1 : -1), hand = P.map((p, i) => [lerp(p[0], Math.sign(p[0]) * 250, k), lerp(p[1] + sway(i), -60, k)]), cc = [lerp(320, 0, h), lerp(-250 + w, -16, h)];
-      const reach = t > toss + .45 && t < hug ? { 7: over([[190, -20], [290, -40], [cc[0] + 10, cc[1] + 90]]) } : t < hug ? { 0: [[-190, -150], [-300, -300], [hand[0][0], hand[0][1] + 70]], 3: [[190, -150], [300, -300], [hand[1][0], hand[1][1] + 70]], 4: over([[-200, -20], [-300, -60], [hand[2][0], hand[2][1] + 60]]), 7: over([[190, -20], [290, -40], [cc[0] + 10, cc[1] + 90]]) } : { 4: [[-190, -60], [-230, -60]], 7: [[190, -60], [230, -60]] };
+      const reach = t > toss + .45 && t < hug ? { 7: over([[190, -20], [290, -40], [cc[0] + 10, cc[1] + 90]]) } : t < hug ? { 0: [[-190, -150], [-300, -300], [hand[0][0], hand[0][1] + 70]], 3: [[190, -150], [300, -300], [hand[1][0], hand[1][1] + 70]], 4: over([[-200, -20], [-300, -60], [hand[2][0], hand[2][1] + 60]]), 7: over([[190, -20], [290, -40], [cc[0] + 10, cc[1] + 90]]) } : { 4: null, 7: null };
       rest(c, {
         x: 0, t, reach, look: t < k0.herr ? [Math.sin(t * 4) * .7, -.5] : t < toss ? [.95, .2] : h > .1 ? [0, .5] : [-.7, -.6], lid: h > .5 ? .34 : blink(t),
         wink: t > k0.caso ? Math.sin(inv(k0.caso, k0.caso + .5, t) * Math.PI) ** .5 : 0, brow: -.2, sq: ring(t, hug + .1, 4, 5) * .14,
@@ -280,7 +281,7 @@ export function create(T) {
 
   // 8: the scientist loses it
   function laugh(c, t) {
-    const s0 = cut('risa'), R = k0.reido, l = tween(t, R - .7, R - .1), x = -560 + 235 * (t - s0), cam = camera(0, -430, keys(t, [[s0, .86], [R, 1], [99, 1.06]]), l * 2.5, t);
+    const s0 = cut('risa'), R = k0.reido, l = tween(t, R - .7, R - .1), x = -620 + 140 * (t - s0), cam = camera(0, -430, keys(t, [[s0, .86], [R, 1], [99, 1.06]]), l * 2.5, t);
     sea(c, cam, t);
     world(c, cam, () => {
       diver(c, 160, -716 + Math.sin(t * 2) * 8, 1.0, t, .25 + .75 * l);
@@ -291,12 +292,12 @@ export function create(T) {
 
   // 9: moving day. Ends on the stride and framing of frame 0, so the loop is hard to spot.
   function move(c, t) {
-    const s0 = cut('final'), x = (t - duration) * SPEED, out = tween(t, duration - .34, duration, ease.in), bone = ring(t, k0.huesos, 3, 2.4);
-    const cam = camera(x + 25, lerp(-490, -400, out), lerp(keys(t, [[s0, .9], [duration - .4, .84]]), 1.34, out));
-    const a = tween(t, k0.mudanza - .95, k0.mudanza - .5, ease.back), fling = ease.in(inv(duration - .45, duration - .1, t)) * 1500;
+    const s0 = cut('final'), x = (t - duration) * SPEED, out = tween(t, duration - .34, duration, ease.in), bone = ring(t, k0.pulpo, 3, 2.4);
+    const cam = camera(x + 25, lerp(-490, -350, out), lerp(keys(t, [[s0, .9], [duration - .4, .84]]), 1.26, out));
+    const a = tween(t, k0.mudanza - .8, k0.mudanza - .4, ease.back), fling = ease.in(inv(duration - .45, duration - .1, t)) * 1500;
     sea(c, cam, t);
     world(c, cam, () => stilts(c, {
-      x, t, look: [.1, .1], lid: Math.max(.12, blink(t)), brow: -.2, lag: -.32 + bone * .9, sq: bone * .16,
+      x, t, sep: .42, look: [.1, .1], lid: Math.max(.12, blink(t)), brow: -.2, lag: -.32 + bone * .9, sq: bone * .16,
       extra: h => {
         if (a <= .01) return;
         at(c, x - 34 + bone * 40, h - 380 + Math.sin(t * 8) * 6 - fling, -.05 + Math.sin(t * 4) * .03 + fling * .0006, a, a, () => {
@@ -317,12 +318,12 @@ export function create(T) {
     ...steps(.1, cut('arena') - .1, .5), cue(k0.desm - .03, 'clonk', .9), cue(k0.desm + .9, 'clonk', .8, { pitch: .85 }),
     cue(cut('arena') + .55, 'whoosh', .9), cue(cut('arena') + .9, 'bubbles', .7, { dur: 1 }), cue(k0.blanda + .4, 'boing', .8), cue(k0.bocado - .06, 'pop', .9), cue(k0.bocado + .1, 'shimmer', .6),
     cue(k0.saca + .18, 'pop'), cue(k0.saca + .2, 'whoosh', .6), cue(k0.limpia + .18, 'jet', .9, { dur: k0.agua - k0.limpia - .15 }), cue(k0.agua, 'shimmer', .7),
-    cue(k0.apila + .42, 'clonk'), cue(k0.sienta - .12, 'slide_up', .5), cue(k0.sienta + .4, 'thud', .7), cue(k0.sienta + .41, 'clonk', .6, { pitch: .8 }),
+    cue(k0.encaja + .12, 'clonk'), cue(k0.sienta - .12, 'slide_up', .5), cue(k0.sienta + .4, 'thud', .7), cue(k0.sienta + .41, 'clonk', .6, { pitch: .8 }),
     ...ORDER.map((o, i) => cue(stiffT(i) + .08, 'clonk', .4, { pitch: 1.2 + .09 * o })),
     ...steps(k0.anda + .1, k0.raro - .3, .45), cue(k0.metros - .15, 'shimmer', .6), ...[k0.prot, k0.prot + .34, k0.nada, k0.nada + .3].map((x, i) => cue(x, 'pop', .6, { pitch: 1 + i * .12 })),
     cue(k0.luego, 'pop', .5), cue(k0.peligro - .1, 'sting'), cue(k0.junta - .12, 'whoosh', .8), cue(k0.mete - .05, 'slide_up', .4), cue(k0.cierra + .12, 'snap', 1.1), cue(k0.cierra + .14, 'thud', .9), cue(k0.cierra + .2, 'bubbles', .6, { dur: .5 }),
     ...[0, 1, 2].map(i => cue(cut('tool') + .34 + i * .22, 'pop', .5, { pitch: 1 + i * .15 })), cue(k0.herr, 'shimmer', .7), cue(k0.impro, 'whoosh', .7), cue(k0.lleva + .15, 'clonk', .8), cue(k0.caso, 'pop', .5, { pitch: 1.4 }),
-    cue(k0.reido - .6, 'laugh_bubbles', .8, { dur: 2.2 }), ...steps(cut('final') + .1, duration - .2, .45), cue(k0.huesos, 'boing', .7), cue(k0.mudanza - .9, 'thud', .6), cue(k0.mudanza - .8, 'clonk', .6),
+    cue(k0.reido - .6, 'laugh_bubbles', .8, { dur: 2.2 }), ...steps(cut('final') + .1, duration - .2, .45), cue(k0.pulpo, 'boing', .7), cue(k0.mudanza - .62, 'thud', .6), cue(k0.mudanza - .55, 'clonk', .6),
   ].sort((a, b) => a.t - b.t);
   const music = { bpm: 112, sections: [{ t: 0, mood: 'walk' }, { t: cut('arena'), mood: 'sneaky' }, { t: cut('zancos'), mood: 'walk' }, { t: k0.peligro - .9, mood: 'danger' }, { t: cut('tool'), mood: 'warm' }, { t: cut('final'), mood: 'walk' }] };
   return { duration, shots, cues, music };
