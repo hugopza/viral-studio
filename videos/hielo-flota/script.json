@@ -1,0 +1,28 @@
+{
+  "id": "hielo-flota",
+  "language": "es",
+  "title": "Si el hielo se hundiera, los lagos se helarían enteros",
+  "voice": {
+    "engine": "supertonic",
+    "name": "M1",
+    "speed": 1.2
+  },
+  "lines": [
+    {"id": "hook", "text": "Si el hielo se hundiera, los lagos se congelarían enteros... ¡con los peces dentro!", "pause": 0.7, "claims": ["freezeSolid"], "speed": 1.15},
+    {"id": "casi", "text": "Casi cualquier sólido se hunde en su propio líquido.", "pause": 0.35, "claims": ["mostSink"], "speed": 1.25},
+    {"id": "hielo", "text": "Pero el hielo, no. ¡Flota!", "pause": 0.65, "claims": ["floats"], "speed": 1.05},
+    {"id": "raros", "text": "Bueno, casi: el galio, el bismuto o el silicio también lo hacen.", "pause": 0.5, "claims": ["exceptions"], "speed": 1.2},
+    {"id": "dentro", "text": "¿Y por qué flota? Mira el agua por dentro.", "pause": 0.35, "claims": ["liquidClose"], "speed": 1.2},
+    {"id": "liquido", "text": "En el agua líquida, las moléculas van apretujadas, de aquí para allá.", "pause": 0.3, "claims": ["liquidClose"], "speed": 1.25},
+    {"id": "manos", "text": "Al congelarse, se dan la mano y forman hexágonos... ¡con huecos!", "pause": 0.65, "claims": ["lattice"], "speed": 1.12},
+    {"id": "sitio", "text": "¡Por eso el hielo ocupa más sitio que el agua!", "pause": 0.5, "claims": ["expands", "lattice"], "speed": 1.05},
+    {"id": "pesa", "text": "Pesa menos para su tamaño... y flota.", "pause": 0.6, "claims": ["density", "floats"], "speed": 1.15},
+    {"id": "lago", "text": "En invierno, el agua más fría se queda arriba, y el lago se hiela por encima.", "pause": 0.35, "claims": ["coldTop"], "speed": 1.25},
+    {"id": "tapa", "text": "El hielo hace de tapa y debajo el agua sigue líquida.", "pause": 0.6, "claims": ["lid"], "speed": 1.15},
+    {"id": "fondo", "text": "En el fondo, cerca de cuatro grados, los peces pasan el invierno descansando.", "pause": 0.75, "claims": ["bottom4", "fish"], "speed": 1.1},
+    {"id": "final", "text": "Si el hielo se hundiera... ¡lo tendrían muy crudo!", "pause": 0.5, "claims": ["freezeSolid", "fish"], "speed": 1.05}
+  ],
+  "description": "Casi cualquier sólido es más denso que su propio líquido y se hunde en él. El agua es una de las pocas excepciones: el hielo flota. No es la única, eso sí: el galio, el bismuto y el silicio, y también algunas sales y aleaciones, hacen lo mismo. Pero en el agua tiene consecuencias enormes.\n\nEn el agua líquida, las moléculas están más apretadas y se mueven sin orden. Al congelarse, los puentes de hidrógeno las fijan en una red hexagonal abierta, con huecos en medio. Por eso el agua, al helarse, ocupa alrededor de un 9 % más de volumen: el hielo tiene una densidad de unos 0,92 g/cm³, frente a unos 1,00 del agua, y por eso flota con más o menos una décima parte fuera.\n\nEn un lago de agua dulce, el agua líquida es más densa a unos 4 °C. En invierno, el agua más fría que eso se queda arriba y el lago se hiela desde la superficie. El hielo hace de tapa aislante, debajo el agua sigue líquida y en el fondo se queda cerca de 4 °C. Allí muchos peces se juntan y pasan el invierno descansando. Si el hielo se hundiera, los lagos se helarían enteros y lo que vive en ellos moriría. Fuentes: USGS, NOAA, LibreTexts, Royal Society of Chemistry, Universidad de Illinois y West Texas A&M. Voz generada por ordenador. Dibujos y animación propios; las moléculas y el lago son esquemáticos y no están a escala.",
+  "hashtags": ["ciencia", "invierno", "hielo", "agua"],
+  "cover": {"t": 9.5, "lines": ["CASI TODO SE HUNDE", "EL HIELO, NO"]}
+}

@@ -1,0 +1,85 @@
+{
+  "consulted": "2026-12-16",
+  "verification": "Quotes checked verbatim against raw page text (curl + tag stripping) by the research pass; see research.md. Britannica and LSBU could not be read and are not used. The pipe-bursting detail (Live Science) is left out of the video.",
+  "sources": {
+    "usgs": "https://www.usgs.gov/special-topics/water-science-school/science/water-density",
+    "lthc": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Map%3A_Inorganic_Chemistry_(Housecroft)/07%3A_Acids_bases_and_ions_in_aqueous_solution/7.02%3A_Properties_of_Water",
+    "ltck": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(CK-12)/15:_Water/15.02:_Structure_of_Ice",
+    "rsc": "https://edu.rsc.org/experiments/the-density-of-ice/1776.article",
+    "illel": "https://van.physics.illinois.edu/ask/listing/1588",
+    "ill4c": "https://van.physics.illinois.edu/ask/listing/1736",
+    "wtamu": "https://wtamu.edu/~cbaird/sq/2013/12/05/why-does-ice-form-on-the-top-of-a-lake/",
+    "noaa": "https://oceanservice.noaa.gov/facts/fish-freeze.html",
+    "iowa": "https://www.iowadnr.gov/news-release/2014-12-05/why-dont-fish-freeze-winter",
+    "ls": "https://www.livescience.com/43408-why-do-freezing-pipes-burst.html"
+  },
+  "claims": {
+    "freezeSolid": {
+      "support": ["ltck", "lthc"],
+      "quote": "If the ice were to sink as it froze, entire lakes would freeze solid. / if it all turned solid during the winter, it would kill all the life within it."
+    },
+    "mostSink": {
+      "support": ["usgs", "rsc", "ltck"],
+      "quote": "In most substances solids are more dense. If this were the case for water, ice would sink / Most solids are denser than their liquids. / Ice is one of few solids that is less dense than its liquid form."
+    },
+    "floats": {
+      "support": ["usgs", "lthc"],
+      "quote": "This is because ice is less dense than liquid water, which causes it to float. / Water however water has the anomalous property of becoming less dense when it is cooled to its solid form, ice."
+    },
+    "exceptions": {
+      "support": ["illel", "ltck"],
+      "quote": "While a number of compound materials (like salts and alloys) have this property, only 5 elements on the periodic table are known to have a density that is greater in their liquid phase. (Table: Bismuth 9.80 / 10.07, Gallium 5.90 / 6.09, Silicon 2.33 / 2.51.) / Ice is one of few solids that is less dense than its liquid form."
+    },
+    "liquidClose": {
+      "support": ["rsc", "usgs"],
+      "quote": "The structure of liquid water has water molecules more closely packed than this below 4 °C, leading to a higher density. / the molecules align themselves in a regular lattice rather than more randomly as in the liquid form."
+    },
+    "lattice": {
+      "support": ["ltck", "rsc", "wtamu", "ls"],
+      "quote": "In ice (right), the hydrogen bonds become permanent, resulting in an interconnected hexagonally-shaped framework of molecules. / a generally hexagonal structure with open spaces in the middle of the hexagons / The lower density of ice is caused by its open lattice structure, a hydrogen-bonded, tetrahedral network / When water freezes, its molecules crystalize into an open hexagonal arrangement, which takes up more space than when the molecules are in their liquid form"
+    },
+    "expands": {
+      "support": ["lthc", "ls"],
+      "quote": "when it freezes, it expands by approximately 9%. / Since water expands to occupy a 9% greater volume in the form of ice and is less dense, it floats on liquid water, as in icebergs. (On screen: «+9 % de volumen».)"
+    },
+    "density": {
+      "support": ["lthc", "ltck", "rsc", "usgs"],
+      "quote": "Solid ice has a density of 917 kg m -3 . / 0 (solid) 0.9168 / 0 (liquid) 0.9998 / The density of ice is about 0.92 g cm –3 and that of water is about 1.00 g cm –3 at 0 °C. / about 10 percent of an ice cube (or iceberg) will be above the water line. (On screen: «agua 1,00» and «hielo 0,92».)"
+    },
+    "coldTop": {
+      "support": ["wtamu", "ltck", "iowa"],
+      "quote": "Colder than 4° Celsius (39° Fahrenheit), water begins expanding and becomes less dense as it gets colder. As a result, close to freezing, colder water floats to the top and the warmer water sinks to the bottom. / Ponds or lakes begin to freeze at the surface, closer to the cold air. / ice forms at the surface first, not from the bottom up."
+    },
+    "lid": {
+      "support": ["noaa", "ltck", "ill4c"],
+      "quote": "The layer of ice that forms on top of a lake, pond, river, or stream provides some insulation that helps the waterbody retain its heat. / Since the ice does not sink, liquid water remains under the ice all winter long. / lakes stay liquid underneath, allowing fish and other life to survive."
+    },
+    "bottom4": {
+      "support": ["ill4c", "lthc", "usgs"],
+      "quote": "the temperature of water at the bottom of a lake in the winter is almost always 4 degrees C, since the densest water will settle to the bottom / The maximum density of liquid water occurs at 3.98 °C / 0.9998395 g/ml at 4.0° Celsius (Fresh water only; the video says «cerca de cuatro grados» and shows «≈ 4 °C».)"
+    },
+    "fish": {
+      "support": ["noaa", "ltck", "iowa"],
+      "quote": "Because warm water sinks in very cold freshwater, fish in these water bodies often gather in groups near the bottom. / most fish simply school in the deepest pools and take a \"winter rest.\" / This is important, as fish and other organisms are capable of surviving through winter."
+    }
+  },
+  "not_used": [
+    "«El agua es la única sustancia que…»: false; the video says «casi» and names gallium, bismuth and silicon (Illinois Physics Van).",
+    "«El hielo es un 9 % menos denso»: it is about 8 % (0.917 vs 1.00); the video says the ice takes up about 9 % more volume.",
+    "Arsenic, germanium, antimony, acetic acid and plutonium as examples (arsenic sublimes at normal pressure; the others were not verified or not needed).",
+    "The expansion percentages of gallium, bismuth and silicon (search summaries only).",
+    "Pipes bursting «where there is no ice» (Live Science, press source; the original Illinois research was not read). Bottles and pipes left out for time.",
+    "«Sin esto no habría vida en la Tierra»: not in any source read.",
+    "The 4 °C rule for the sea: sea water behaves differently; the video only shows a fresh-water lake.",
+    "That the textbook hydrogen-bond picture is debated at research level (CORDIS, search summary only): the video keeps the simple textbook explanation.",
+    "Shallow ponds and small creeks can freeze all the way through (Iowa DNR): true, left out for time; the video says «un lago»."
+  ],
+  "dramatised": [
+    "Water molecules are cartoon characters (a round oxygen head with two small hydrogen hands) that «hold hands»; the hand-holds stand for hydrogen bonds. The 2D honeycomb is a simplification of the real 3D lattice, and is tagged «(simplificado)».",
+    "The other solids sinking in their own liquid are generic coloured cubes, not a specific named material.",
+    "The gallium, bismuth and silicon characters are badges with their chemical symbols; their shapes and colours are invented, and how high they float in their own liquid is not to scale (the real difference in density is small).",
+    "The lake cross-section, thermometer and fish are schematic and not to scale; fish species are not identified. The «≈ 4 °C» label is a typical value for the bottom of a fresh-water lake in winter, not a measurement.",
+    "The hook shows a counterfactual (ice sinking and filling a lake from the bottom), labelled «¿Y si…?».",
+    "In the molecule shots the packed liquid and the open honeycomb differ in area far more than the real 9 %; the real figure is shown separately on a measuring cylinder («+9 % de volumen»)."
+  ]
+}
