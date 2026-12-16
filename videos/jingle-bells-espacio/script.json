@@ -1,0 +1,28 @@
+{
+  "id": "jingle-bells-espacio",
+  "language": "es",
+  "title": "Avisaron de un objeto en órbita… y sonó Jingle Bells",
+  "voice": {
+    "engine": "supertonic",
+    "name": "M1",
+    "speed": 1.2
+  },
+  "lines": [
+    {"id": "hook", "text": "A pocos días de Navidad, una nave en órbita avisa por radio: ¡Tenemos un objeto!", "pause": 0.5, "claims": ["date", "object"], "speed": 1.15},
+    {"id": "objeto", "text": "Parece un satélite. Va de norte a sur... y parece que va a reentrar pronto.", "pause": 0.45, "claims": ["object", "rendezvous"], "speed": 1.25},
+    {"id": "tension", "text": "En Control de Misión, las voces se ponen tensas.", "pause": 0.5, "claims": ["tense"], "speed": 1.15},
+    {"id": "entonces", "text": "Y entonces por la radio...", "pause": 0.75, "claims": ["jingle"], "speed": 1.15},
+    {"id": "jingle", "text": "¡suena Jingle Bells!", "pause": 0.7, "claims": ["jingle"], "speed": 1.05},
+    {"id": "broma", "text": "No había ningún objeto. ¡Era una broma de Navidad!", "pause": 0.5, "claims": ["prank"], "speed": 1.15},
+    {"id": "armonica", "text": "Uno tocaba una armónica de cuatro centímetros. El otro, unos cascabeles.", "pause": 0.45, "claims": ["instruments"], "speed": 1.2},
+    {"id": "colgados", "text": "Los colgaban en la pared de la cabina con hilo dental y velcro.", "pause": 0.45, "claims": ["hung"], "speed": 1.25},
+    {"id": "ensayo", "text": "Lo habían ensayado dos o tres veces... sin avisar a nadie en tierra.", "pause": 0.6, "claims": ["rehearsed"], "speed": 1.2},
+    {"id": "houston", "text": "Y desde Houston contestaron: ¡Sois de lo que no hay!", "pause": 0.6, "claims": ["reply"], "speed": 1.1},
+    {"id": "primeros", "text": "Fueron los primeros instrumentos que sonaron en el espacio.", "pause": 0.5, "claims": ["first", "sang1962"], "speed": 1.15},
+    {"id": "museo", "text": "Hoy los dos están en un museo de Washington. Y antes de donarla, el astronauta probó la armónica otra vez...", "pause": 0.7, "claims": ["museum", "retest"], "speed": 1.25},
+    {"id": "final", "text": "¡Funciona bastante bien!", "pause": 0.5, "claims": ["retest"], "speed": 1.05}
+  ],
+  "description": "El 15 de diciembre de 1965, las cápsulas Gemini 6 y Gemini 7 hicieron el primer encuentro de dos naves en órbita: se acercaron a menos de un metro y volaron juntas unas cinco horas. A la mañana siguiente, ya cerca de volver a la Tierra, la tripulación de Gemini 6 llamó por radio: «Tenemos un objeto, parece un satélite, va de norte a sur, probablemente en órbita polar… parece que va a reentrar pronto». Uno de ellos contó después que oía cómo se ponían tensas las voces en Control de Misión.\n\nNo había ningún objeto. Era una broma de Navidad: por la radio empezó a sonar Jingle Bells. Wally Schirra tocaba una armónica diminuta, de unos 4 centímetros, y Tom Stafford, un puñado de cascabeles. Los habían preparado con hilo dental y velcro para colgarlos en la pared de la cabina, y lo habían ensayado dos o tres veces antes del despegue sin decírselo a nadie en tierra. Desde Houston, el comunicador de la cápsula respondió: «You're too much, VI!». Según la NASA, el Smithsonian y Guinness, fueron los primeros instrumentos musicales que sonaron en el espacio; cantar, ya habían cantado unos cosmonautas soviéticos en 1962.\n\nHoy la armónica y los cascabeles están en el Museo Nacional del Aire y del Espacio del Smithsonian, en Washington, donados en 1967. Antes de entregarla, Schirra contó que había vuelto a probar la armónica: «funciona bastante bien». Fuentes: transcripción de las comunicaciones de Gemini VI (NASA, 1965), páginas de historia de la NASA, fichas de catálogo y artículo del Smithsonian, revista Smithsonian y Guinness World Records. Las palabras de radio son nuestra traducción.\n\nVoz generada por ordenador. Dibujos y animación propios: los astronautas, los controladores, las cápsulas y la vitrina son dibujos genéricos, no retratos ni reproducciones; sin logotipos ni insignias. La música y los efectos son sintéticos; no se usa el audio original.",
+  "hashtags": ["navidad", "espacio", "jinglebells", "historia"],
+  "cover": {"t": 3.2, "lines": ["\"TENEMOS UN OBJETO\"", "ERA JINGLE BELLS"]}
+}

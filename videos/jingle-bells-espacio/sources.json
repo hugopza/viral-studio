@@ -1,0 +1,98 @@
+{
+  "consulted": "2026-12-16",
+  "verification": "Quotes checked in research.md: the 1965 transcript (gt06) was read from the rendered page image of typed p. 116 (PDF p. 117); NASA, NASM and Smithsonian magazine pages were fetched with curl and the sentences found in the stripped text. The NASA-55 sentence placing the Capcom «in Mission Control in Houston» was re-checked with curl on 2026-12-16. The NASM catalogue images, the NASA audio and the Guinness «first song» page (404) are not used. Wikipedia was not used.",
+  "sources": {
+    "gt06": "https://www.nasa.gov/wp-content/uploads/2026/01/gt06-tec.pdf",
+    "nasa55": "https://www.nasa.gov/history/55-years-ago-the-spirit-of-76-the-first-rendezvous-in-space/",
+    "nasaiss": "https://www.nasa.gov/history/space-station-20th-music-on-iss/",
+    "nasmh": "https://airandspace.si.edu/collection-objects/harmonica-gemini-6/nasm_A19670148000",
+    "nasmb": "https://airandspace.si.edu/collection-objects/bells-gemini-6/nasm_A19670148001",
+    "nasmstory": "https://airandspace.si.edu/stories/editorial/tom-staffords-jingle-bells-and-wally-schirras-harmonica",
+    "smag2005": "https://www.smithsonianmag.com/history/day-two-astronauts-said-they-saw-ufo-santa-suit-109444898/",
+    "smag2025": "https://www.smithsonianmag.com/smithsonian-institution/sixty-years-ago-when-instruments-were-played-in-space-for-the-first-time-it-was-jingle-bells-all-the-way-180987851/",
+    "gwrinst": "https://www.guinnessworldrecords.com/world-records/674112-first-musical-instrument-in-space",
+    "gwrperf": "https://www.guinnessworldrecords.com/world-records/674115-first-musical-performance-in-space"
+  },
+  "claims": {
+    "date": {
+      "support": ["gt06", "nasa55", "gwrinst"],
+      "quote": "Lift-off 13:37:26 (gt06 p. 2); music at 23:58:03 ground elapsed time, so about 24 h after the launch of 15 Dec. / Schirra and Stafford tried to launch again on Dec. 15 … Early the next morning, the following exchange took place (nasa55) / … during the Gemini VI (also called Gemini 6A) mission on 16 December 1965 (gwrinst). (Narrated as «Diciembre de mil novecientos sesenta y cinco»; on screen «16 DIC 1965».)"
+    },
+    "object": {
+      "support": ["gt06", "nasa55"],
+      "quote": "23:57:30 C6 «Gemini VII, this is Gemini VI. We have an object, looks like a satellite going from north to south, probably in a polar orbit. … Looks like he might be going to reenter soon. Stand by one …» (gt06, typed p. 116). (Spanish translation is ours. The speaker is not named.)"
+    },
+    "rendezvous": {
+      "support": ["nasa55", "nasmstory"],
+      "quote": "He halted the approach at a distance of 130 feet, with no relative velocity between the two spacecraft, accomplishing the world’s first space rendezvous. (nasa55) / It was the first time in history that two vehicles had maneuvered to meet in space for a rendezvous. (nasmstory) (On screen only: «la víspera: primer encuentro de dos naves en órbita».)"
+    },
+    "tense": {
+      "support": ["smag2005"],
+      "quote": "«I could hear the voices at Mission Control getting tense,» … «when I talked about sighting something else up there with us.» (Stafford, recalled in the 2005 magazine article; a later memory, not in the transcript.)"
+    },
+    "jingle": {
+      "support": ["gt06", "nasmstory", "nasa55"],
+      "quote": "23:58:03 «(Music - JINGLE BELLS - from Spacecraft VI)» (gt06) / Schirra played the harmonica, while Stafford jingled the bells. (nasmstory)"
+    },
+    "prank": {
+      "support": ["nasmh", "nasmb"],
+      "quote": "astronauts Schirra and Stafford played «Jingle Bells» with these instruments and pretended to be a UFO called Santa Claus. (nasmh) / … and pretended to see a UFO called Santa Claus. (nasmb) (Narrated as «No había ningún objeto: era una broma de Navidad». No «ovni», no «Papá Noel», no «traje rojo» in the radio words.)"
+    },
+    "instruments": {
+      "support": ["nasmstory", "nasmh", "nasmb", "nasa55"],
+      "quote": "Schirra played the harmonica, while Stafford jingled the bells. (nasmstory) / 3-D (Harmonica): 4 × 1.3 × 1cm (nasmh) / 3-D: 8 × 8.5 × 1cm (nasmb) / an 8-note … harmonica and a handful of small bells (nasa55). (Brand never shown; «unos cascabeles», no count.)"
+    },
+    "hung": {
+      "support": ["nasmstory", "nasmh"],
+      "quote": "The two astronauts had prepared for the performance by attaching dental floss and Velcro to the instruments so they could be hung on the wall of the spacecraft when not being used. (nasmstory) / Materials: Steel, Wood, Nylon, Velcro, Nickel Plating, Varnish, Paint (nasmh)"
+    },
+    "rehearsed": {
+      "support": ["smag2005"],
+      "quote": "«Wally came up with the idea,» … «He could play the harmonica, and we practiced two or three times before we took off, but of course we didn't tell the guys on the ground.» (Stafford, quoted in smag2005) (Narrated as «sin avisar a nadie en tierra», not «de contrabando».)"
+    },
+    "reply": {
+      "support": ["gt06", "nasa55"],
+      "quote": "23:58:36 CC «You're too much, VI!» (gt06) / … astronaut Elliott M. See as the capsule communicator (Capcom) in Mission Control in Houston … Houston (See): You’re too much, Six. (nasa55) (Translated as «¡Sois de lo que no hay!»; the English is shown on screen.)"
+    },
+    "first": {
+      "support": ["nasa55", "nasaiss", "gwrinst", "smag2005"],
+      "quote": "… a handful of small bells, the first musical instruments played in outer space. (nasa55) / The first musical instruments in space were a … harmonica and a set of small bells … (gwrinst) / According to curator Margaret A. Weitekamp, the harmonica and bells were the first musical instruments ever played in space. (smag2005)"
+    },
+    "sang1962": {
+      "support": ["gwrperf"],
+      "quote": "The first musical performance in space took place during the dual-spacecraft Vostok 3/4 mission … to sing some songs together for the benefit of ground control. (On screen footnote only, so «primeros instrumentos» is not read as «primera canción».)"
+    },
+    "museum": {
+      "support": ["nasmh", "nasmb"],
+      "quote": "Inventory Number: A19670148000 … on display in Destination Moon at the National Air and Space Museum in Washington, DC (nasmh) / Inventory Number: A19670148001 (nasmb). Both donated in 1967."
+    },
+    "retest": {
+      "support": ["nasmh"],
+      "quote": "Ever the test pilot, Schirra reported that before he donated the instrument to the Smithsonian, he had «retested the harmonica and it performs quite well.» He gave it to the Museum in 1967. (Narrated as «el astronauta la volvió a probar… ¡funciona bastante bien!»)"
+    }
+  },
+  "not_used": [
+    "«La primera canción / la primera música en el espacio»: Soviet cosmonauts sang in orbit in August 1962 (gwrperf); the video says «los primeros instrumentos» and shows a footnote",
+    "The harmonica brand and model name: never in voice, on screen, in the drawing or in the description",
+    "«Traje rojo» / Santa Claus in the radio words: a later recollection (smag2005), not in the 1965 transcript",
+    "«Ovni» as fact, and NASA's cleaned-up line «trying to signal us» (not in the 1965 typescript)",
+    "«De contrabando» / smuggled (Guinness, unsourced); replaced by «sin avisar a nadie en tierra»",
+    "«Cinco cascabeles» (one 2005 article only); the video says «unos cascabeles»",
+    "Who made the «object» call: the transcript (C6) and the Smithsonian (Stafford) disagree; nobody is named",
+    "Closest distance between the two capsules (30 cm per NASA vs about 15 cm per the catalogue): left out",
+    "The first launch attempts (25 Oct scrub, 12 Dec pad abort): left out for time",
+    "Gemini VII's «We got them too» and Gemini VI's «That was live, not tape»: left out for time",
+    "The NASA audio of the broadcast and NASM photos (usage conditions apply): not used",
+    "The Jingle Bells melody: not played; the engine has no melody input, so the music is suggested by notes on screen and bell SFX"
+  ],
+  "dramatised": [
+    "The two astronauts are generic cartoon figures of our own design (white suits, round helmets, no names, no flags, no mission patch, no NASA logo); they are not likenesses of Schirra or Stafford.",
+    "The capsules are a simplified cone of our own drawing labelled «VI» and «VII» in our own type; not traced from NASA photos.",
+    "Mission Control is a generic 1960s room with consoles and headsets; the controllers are cartoon figures, no insignia, no real person.",
+    "The «object» track on the globe and the ground track on the wall screen are illustrations of the radio words, not real orbital data.",
+    "The harmonica and the bells are drawn from the catalogue dimensions and materials, not from the museum photos; no lettering. The number of bells in the drawing is not a claim.",
+    "The transcript card is our own retyping of the 1965 words, with our Spanish translation.",
+    "The museum case is our own drawing; it is not the real display. Only the inventory numbers are real.",
+    "The gift box that replaces the «object» dot is a visual joke for «broma de Navidad»."
+  ]
+}
