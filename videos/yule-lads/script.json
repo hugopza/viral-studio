@@ -1,0 +1,31 @@
+{
+  "id": "yule-lads",
+  "language": "es",
+  "title": "En Islandia, en vez de un Papá Noel, llegan 13 duendes",
+  "voice": {
+    "engine": "supertonic",
+    "name": "M1",
+    "speed": 1.2
+  },
+  "lines": [
+    {"id": "hook", "text": "En Islandia, en vez de un Papá Noel... ¡llegan trece!", "pause": 0.6, "claims": ["thirteen", "notSanta"], "speed": 1.15},
+    {"id": "gamberros", "text": "Y son unos gamberros.", "pause": 0.6, "claims": ["tricks"], "speed": 1.05},
+    {"id": "bajan", "text": "Bajan de las montañas, uno cada noche, del doce al veinticuatro de diciembre.", "pause": 0.4, "claims": ["mountains", "dates"], "speed": 1.25},
+    {"id": "zapato", "text": "Los niños ponen un zapato en la ventana... y cada noche, un regalito.", "pause": 0.5, "claims": ["shoe"], "speed": 1.2},
+    {"id": "patata", "text": "¿Y si te has portado mal? Dicen que... ¡una patata!", "pause": 0.7, "claims": ["potato"], "speed": 1.05},
+    {"id": "nombres", "text": "Y sus nombres lo dicen todo.", "pause": 0.35, "claims": ["names"], "speed": 1.25},
+    {"id": "cuchara", "text": "Lamecucharas, que lame... ¡la cuchara de remover!", "pause": 0.3, "claims": ["names", "spoon"], "speed": 1.1},
+    {"id": "portazos", "text": "Portazos, que no deja dormir a nadie.", "pause": 0.3, "claims": ["names", "door"], "speed": 1.15},
+    {"id": "salchichas", "text": "Birlasalchichas, que roba las salchichas del techo.", "pause": 0.3, "claims": ["names", "sausage"], "speed": 1.2},
+    {"id": "velas", "text": "Y el último, en Nochebuena: Pedivelas... ¡que viene a por velas!", "pause": 0.7, "claims": ["names", "candle"], "speed": 1.1},
+    {"id": "madre", "text": "Su madre es una ogra de las montañas.", "pause": 0.4, "claims": ["parents"], "speed": 1.2},
+    {"id": "gato", "text": "Y tienen un gato gigante que, dicen, se zampa a quien no estrena ropa en Navidad.", "pause": 0.6, "claims": ["cat"], "speed": 1.2},
+    {"id": "coco", "text": "Antes, eran el coco de los niños.", "pause": 0.4, "claims": ["bogeymen"], "speed": 1.2},
+    {"id": "ley", "text": "Hace casi trescientos años, una ley prohibió asustar a los niños...", "pause": 0.6, "claims": ["decree"], "speed": 1.15},
+    {"id": "fantasmas", "text": "¡con ellos o fantasmas!", "pause": 0.7, "claims": ["decree"], "speed": 1.05},
+    {"id": "final", "text": "Hoy ya no asustan: dejan regalos. Pero tú, por si acaso... ¡estrena calcetines!", "pause": 0.5, "claims": ["mellowed", "socks"], "speed": 1.05}
+  ],
+  "description": "En Islandia, la Navidad no la trae un solo personaje: llegan trece. Son los jólasveinar, los «muchachos de Navidad» (en inglés, Yule Lads), hijos de dos ogros del folclore islandés, Grýla y Leppalúði. Según el Museo Nacional de Islandia, bajan de las montañas uno por noche, del 12 al 24 de diciembre. Los niños dejan un zapato en el alféizar de la ventana y cada noche el que llega deja un pequeño regalo; si te has portado mal, según la oficina de turismo de Reikiavik y Smithsonian, puede tocarte una patata. Cada uno tiene su manía y su nombre: Þvörusleikir lame la cuchara de madera, Hurðaskellir da portazos por la noche, Bjúgnakrækir roba salchichas ahumadas desde las vigas y Kertasníkir, el último, persigue a los niños para quedarse con sus velas. Los nombres en español son traducciones nuestras, no oficiales.\n\nNo siempre fueron simpáticos. Empezaron como el coco con el que se asustaba a los niños, y la familia tiene además un gato enorme, el Jólakötturinn o gato de Navidad, del que se dice que se come a quien no estrena ropa por Navidad (hoy se cuenta en broma, y es la excusa perfecta para regalar calcetines). En 1746, una ordenanza sobre la disciplina en los hogares de Islandia, dictada por la corona danesa, incluía entre muchas otras normas la prohibición de asustar a los niños con jólasveinar «o con fantasmas». No era una ley sobre ellos, sino una línea dentro de una norma sobre la educación en casa. Hubo decenas de nombres distintos según la región (se conocen unos sesenta); el número trece aparece en un poema sobre Grýla del siglo XVIII, los nombres se publicaron en 1862 y un poema infantil de Jóhannes úr Kötlum, de 1932, fijó los trece nombres y su orden. Hoy son traviesos, pero entrañables, y en Islandia también se usa la palabra jólasveinn para el Papá Noel de rojo.\n\nFuentes principales: Museo Nacional de Islandia (Þjóðminjasafn Íslands), Instituto Árni Magnússon (artículo de Árni Björnsson), Vísindavefur de la Universidad de Islandia, Biblioteca Nacional de Islandia, Visit Reykjavík y Smithsonian Magazine. Los hábitos de cada uno son folclore. Voz generada por ordenador. Dibujos y animación propios: los duendes, la ogra y el gato son diseños nuestros, sin copiar ilustraciones conocidas; no se cita ni se canta ningún poema.",
+  "hashtags": ["navidad", "islandia", "yulelads", "tradiciones"],
+  "cover": {"t": 2.95, "lines": ["EN VEZ DE PAPÁ NOEL", "13 GAMBERROS"]}
+}

@@ -1,0 +1,88 @@
+{
+  "consulted": "2026-12-16",
+  "verification": "Quotes come from videos/yule-lads/research.md, where they were checked verbatim against raw page text (curl + tag stripping) or, for the National Museum's retired English Christmas pages, against Internet Archive raw snapshots. Not read: the 1746 ordinance itself (Alþingisbækur Íslands XIII:567), Terry Gunnell's own texts, and any museum page on the potato or on departures. The potato rests on Visit Reykjavík and Smithsonian (not the museum), so the narration says «Dicen que». Habits of each lad are folklore («dicen que» / descriptions, not facts). The Spanish names (Lamecucharas, Portazos, Birlasalchichas, Pedivelas) are our own translations; there is no official Spanish set. The 1746 decree is narrated as «una ley prohibió asustar a los niños con ellos... ¡o con fantasmas!», which is the wording Árni Björnsson reports (jólasveinar or ghosts); on screen it is shown as one line in a household-discipline ordinance. It does not name Grýla or the cat, and the motive for that line was not read, so no motive is narrated. The 1932 poem by Jóhannes úr Kötlum is not quoted, recited or sung (in copyright); the video does not mention it, the description says it fixed names and order (not invented them). Not used: «en Islandia no existe Papá Noel», the Dark Ages origin of the cat, the Reykjavík leaflet's joke bios, the rotting potato.",
+  "sources": {
+    "nmiEvent": "https://www.thjodminjasafn.is/en/vidburdir/jolasveinarnir-heimsaekja-safnid-12--24-desember",
+    "nmiLads": "http://web.archive.org/web/20241104150626/https://www.thjodminjasafn.is/english/christmas/the-jule-lads/",
+    "arna": "https://www.arnastofnun.is/is/utgafa-og-gagnasofn/pistlar/nofn-jolasveina",
+    "visinda": "https://www.visindavefur.is/svar.php?id=71233",
+    "lbs": "https://landsbokasafn.is/en/jolin-koma-ida-swieta/",
+    "visitRvk": "https://visitreykjavik.is/thirteen-footsteps-snow-story-icelands-yule-lads",
+    "smithLads": "https://www.smithsonianmag.com/smart-news/meet-the-thirteen-yule-lads-icelands-own-mischievous-santa-clauses-180948162/",
+    "smithCat": "https://www.smithsonianmag.com/smart-news/each-christmas-icelands-yule-cat-takes-fashion-policing-extreme-180961420/"
+  },
+  "claims": {
+    "thirteen": {
+      "support": ["nmiLads", "smithLads", "lbs"],
+      "quote": "[SMITH-LADS] «In Icelandic folklore, 13 merry but mischievous brothers known as the Yule Lads take turns visiting children on the 13 nights leading up to Christmas Day.» / [LBS] «Jólasveinarnir eru í bókinni þrettán talsins» (thirteen in the 1932 book that fixed the set)."
+    },
+    "notSanta": {
+      "support": ["nmiLads"],
+      "quote": "«The Icelandic jólasveinar (Yuletide Lads) have little connection with the international red-clothed Santa Claus.» («En vez de un Papá Noel» is framing; the video does not say Santa is absent from Iceland: jólasveinn is also the everyday word for Santa, as the description notes.)"
+    },
+    "tricks": {
+      "support": ["nmiLads", "visitRvk", "smithLads"],
+      "quote": "[NMI-LADS] «But they still tend to pilfer and play tricks.» / [VISITRVK] «they became playful tricksters» / [SMITH-LADS] «13 merry but mischievous brothers». («Gamberros» = mischievous pranksters.)"
+    },
+    "mountains": {
+      "support": ["visitRvk", "nmiEvent"],
+      "quote": "[VISITRVK] «Each stays for thirteen days, meaning as one arrives, another is already preparing to head back to the mountains.» / [NMI-EVENT, Icelandic] «Jólasveinarnir koma hver á fætur öðrum til byggða» (come down to the settlements one after another)."
+    },
+    "dates": {
+      "support": ["nmiEvent", "visitRvk", "nmiLads"],
+      "quote": "[NMI-EVENT] «Starting on 12 December, the Icelandic Yule Lads will arrive in town one by one ... up to and including 24 December.» / [VISITRVK] «The Yule Lads arrive one per night, starting on 12 December.»"
+    },
+    "shoe": {
+      "support": ["nmiLads", "visitRvk"],
+      "quote": "[NMI-LADS] «The eve before December 12, everyone who believes in the Yule Lads will put a shoe on the window sill ... Every night until Christmas, a new Yule Lad will visit the window and place a small gift in the shoe.»"
+    },
+    "potato": {
+      "support": ["visitRvk", "smithLads"],
+      "quote": "[VISITRVK] «A well-behaved child receives a small gift. A naughty one may find a potato.» / [SMITH-LADS] «children who have misbehaved are met with a rotting potato.» (Narrated as «Dicen que... ¡una patata!»; «rotting» left out; not confirmed by a museum page.)"
+    },
+    "names": {
+      "support": ["nmiLads", "arna", "lbs"],
+      "quote": "[NMI-LADS] list in order: «4. Þvörusleikir (Spoon Licker) ... 7. Hurðaskellir (Door Slammer) ... 9. Bjúgnakrækir (Sausage Swiper) ... 13. Kertasníkir (Candle Beggar) — 24th December». Spanish renderings are ours. Icelandic names shown small on screen."
+    },
+    "spoon": {
+      "support": ["visitRvk", "nmiLads"],
+      "quote": "Þvörusleikir, Spoon Licker: licks the wooden stirring spoon (þvara) (research.md section 4, from VISITRVK and the museum's lad page)."
+    },
+    "door": {
+      "support": ["visitRvk", "nmiLads"],
+      "quote": "Hurðaskellir, Door Slammer: slams doors at night and keeps everyone awake (research.md section 4, VISITRVK)."
+    },
+    "sausage": {
+      "support": ["visitRvk", "nmiLads"],
+      "quote": "Bjúgnakrækir, Sausage Swiper: hides in the rafters and swipes smoked sausages (research.md section 4, VISITRVK)."
+    },
+    "candle": {
+      "support": ["visitRvk", "nmiLads", "nmiEvent"],
+      "quote": "Kertasníkir, Candle Beggar (Candle Stealer), the 13th, 24 December: follows the children to get their candles (research.md section 4, museum lad page and VISITRVK). «Pedivelas» is our translation."
+    },
+    "parents": {
+      "support": ["nmiLads", "arna", "visitRvk"],
+      "quote": "[NMI-LADS] «They are the sons of two of the most hideous ogres ever known in Iceland, Grýla and Leppalúði.» / [ARNA] the earliest jólasveinar are called the children of Grýla and Leppalúði in a late-17th-century Grýla poem. (Grýla shown comic and grumpy; Leppalúði asleep.)"
+    },
+    "cat": {
+      "support": ["nmiLads", "visitRvk", "smithCat"],
+      "quote": "[NMI-LADS] «The Yule Cat is a huge and vicious cat who lurks about the snowy countryside during Christmas time and eats people who have not received any new clothes to wear before Christmas Eve.» / [VISITRVK] «The family also keeps an enormous Yule Cat – a beast said to devour anyone who doesn't receive new clothes for Christmas.» (Narrated «dicen»; never shown eating.)"
+    },
+    "bogeymen": {
+      "support": ["nmiLads", "visitRvk"],
+      "quote": "[NMI-LADS] «The Yuletide Lads are descended from trolls, and orginally they were bogeymen who were used to scare children.» / [VISITRVK] «From frightening figures, they became playful tricksters»."
+    },
+    "decree": {
+      "support": ["arna", "visinda", "smithLads"],
+      "quote": "[ARNA] «Í Tilskipan um húsagann á Íslandi frá 1746 er í danska textanum meðal margs annars bannað að hræða börn með 'den såkaldte julesvend eller spögelser' en í íslenska textanum er bannað að hræða börn með jólasveinum eður vofum» (among many other things, it forbids frightening children with jólasveinar or ghosts). / [VISINDA] «Svonefnd húsagatilskipun var gefin út 3. júní 1746.» «Hace casi trescientos años» = 1746 (280 years before 2026); «1746» on screen with «una línea de una ordenanza sobre la disciplina en casa»."
+    },
+    "mellowed": {
+      "support": ["nmiLads", "visitRvk", "smithLads"],
+      "quote": "[NMI-LADS] «During this century they have mellowed» / [VISITRVK] «Over time, the Yule Lads softened. From frightening figures, they became playful tricksters – and eventually, beloved visitors.» / [SMITH-LADS] «an unprecedented kindness toward children»."
+    },
+    "socks": {
+      "support": ["visitRvk"],
+      "quote": "«Today, that tale lives on more playfully, reminding everyone to gift socks, mittens, or something warm.» («Por si acaso, ¡estrena calcetines!» is a joke built on that.)"
+    }
+  }
+}
