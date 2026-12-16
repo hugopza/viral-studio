@@ -1,0 +1,26 @@
+{
+  "id": "calendario-1582",
+  "language": "es",
+  "title": "Santa Teresa murió el 4 de octubre y la enterraron el 15",
+  "voice": {
+    "engine": "supertonic",
+    "name": "M1",
+    "speed": 1.2
+  },
+  "lines": [
+    {"id": "hook", "text": "Santa Teresa murió la noche del jueves cuatro de octubre.", "pause": 0.6, "claims": ["death"], "speed": 1.15},
+    {"id": "entierro", "text": "Y la enterraron a la mañana siguiente... ¡el viernes quince de octubre!", "pause": 0.8, "claims": ["burial", "jump"], "speed": 1.05},
+    {"id": "velatorio", "text": "¿Once días de velatorio? ¡Qué va! Fue una sola noche.", "pause": 0.7, "claims": ["burial"], "speed": 1.15},
+    {"id": "salto", "text": "Es que, por ley, el calendario de España se saltó diez días de golpe.", "pause": 0.5, "claims": ["spainLaw", "jump"], "speed": 1.2},
+    {"id": "bula", "text": "Lo mandó el papa en una bula: había que borrar del cinco al catorce.", "pause": 0.5, "claims": ["tenDays"], "speed": 1.25},
+    {"id": "felipe", "text": "Y Felipe segundo lo hizo ley: ese octubre tendría veintiún días... ¡y no más!", "pause": 0.7, "claims": ["spainLaw"], "speed": 1.2},
+    {"id": "sueldo", "text": "Y el sueldo de esos diez días... ¡te lo descontaban!", "pause": 0.8, "claims": ["wages"], "speed": 1.05},
+    {"id": "porque", "text": "¿Y por qué tanto lío? El calendario antiguo hacía el año unos once minutos demasiado largo.", "pause": 0.5, "claims": ["elevenMinutes"], "speed": 1.25},
+    {"id": "nicea", "text": "Desde el Concilio de Nicea, esos minutos ya sumaban... ¡unos diez días!", "pause": 0.6, "claims": ["nicaea"], "speed": 1.1},
+    {"id": "pascua", "text": "Y la Pascua, que va con la primavera, se iba descolocando.", "pause": 0.7, "claims": ["easter"], "speed": 1.2},
+    {"id": "final", "text": "Por eso Santa Teresa, que murió el día cuatro... ¡se celebra el quince!", "pause": 0.5, "claims": ["death", "feast"], "speed": 1.05}
+  ],
+  "description": "Santa Teresa de Jesús murió en el convento de las carmelitas de Alba de Tormes la noche del jueves 4 de octubre de 1582, hacia las nueve. Su cuerpo quedó expuesto en la iglesia hasta el funeral y el entierro de la mañana siguiente, que ya no fue el viernes 5, sino el viernes 15 de octubre. No hubo once días de velatorio: con el nuevo calendario gregoriano, el día siguiente al 4 ya era el 15. La bula Inter gravissimas del papa Gregorio XIII (febrero de 1582) mandó quitar diez días de octubre, del 5 al 14, de modo que al día de San Francisco, el 4, le siguiera el 15. Por eso su fiesta se celebra el 15 de octubre.\n\nEn España lo hizo ley Felipe II con una pragmática firmada en Lisboa el 29 de septiembre de 1582: «tenga otubre este presente año veinte e un días e no más», y los sueldos de octubre se rebajaron en esos diez días, porque no se habían trabajado. ¿Por qué tanto lío? El calendario juliano contaba el año unos 11 minutos más largo que el año de las estaciones. Desde el Concilio de Nicea, en el año 325, eso sumaba unos diez días, y la fecha de la Pascua, que depende del equinoccio de primavera, se iba descolocando. La bula también fijó la regla de los bisiestos que seguimos usando: 1700, 1800 y 1900 no lo fueron, y 2000 sí.\n\nFuentes: bula Inter gravissimas (texto latino en IntraText y traducción inglesa en Wikisource, ambos desde la edición de Clavius de 1612); pragmática de Felipe II transcrita por M.ª Rosa Ayerbe Iríbar (Boletín de estudios históricos sobre San Sebastián, 2001); Carmelitas Descalzas de Alba de Tormes; Ayuntamiento de Alba de Tormes; ACI Prensa; Catholic Answers; Catholic Encyclopedia (1912); Royal Museums Greenwich. No hemos leído ningún relato del siglo XVI sobre el entierro: la fecha viene del convento y del Ayuntamiento. La noticia del cambio no llegó a todas partes a tiempo (a Guipúzcoa, semanas después), así que no sabemos cómo llamaron en Alba a aquella mañana. Voz generada por ordenador. Dibujos y animación propios: no mostramos a la santa; los calendarios, el convento y los documentos son dibujos genéricos que no copian ningún original.",
+  "hashtags": ["santateresa", "historia", "calendario", "curiosidades"],
+  "cover": {"t": 7.4, "lines": ["MURIÓ EL 4", "ENTERRADA EL 15"]}
+}

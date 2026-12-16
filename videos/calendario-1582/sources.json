@@ -1,0 +1,57 @@
+{
+  "consulted": "2026-12-16",
+  "verification": "From videos/calendario-1582/research.md. Every quote below is marked «Verbatim: yes» there (page or PDF fetched with curl, tags stripped, sentence found in the text). Not re-fetched for this file. No 16th-century account of the burial was read; the burial date rests on the Carmelite convent of Alba de Tormes and the Town Council. Britannica, the BNE and GREDOS copies of the pragmática, and any Vatican-hosted text of the bull were not read and are not used. No image from any source is used: the saint is never shown; calendars, convent, documents and the sun are our own drawings.",
+  "sources": {
+    "carmel_alba": "https://carmelitasalba.org/exposicion-publica-de-santa-teresa-de-jesus/",
+    "alba_town": "https://albadetormes.com/areas-municipales/cultura/centenarios-santa-teresa-2022/presentacion/biografia/",
+    "aci": "https://www.aciprensa.com/recurso/3753/ultimos-anos",
+    "newadvent": "https://www.newadvent.org/cathen/14515b.htm",
+    "cath_ans": "https://www.catholic.com/qa/is-it-true-that-10-days-were-lost-to-the-world-after-teresa-of-avila-died",
+    "bull_la": "https://www.intratext.com/IXT/LAT0682/_P1.HTM",
+    "bull_en": "https://en.wikisource.org/wiki/Translation:Inter_gravissimas",
+    "ayerbe": "https://dialnet.unirioja.es/descarga/articulo/9091348.pdf",
+    "rmg_cal": "https://www.rmg.co.uk/sites/default/files/Calendars-from-around-the-world.pdf"
+  },
+  "claims": {
+    "death": {
+      "support": ["carmel_alba", "alba_town", "aci", "newadvent"],
+      "quote": "[CARMEL-ALBA] «El cuatro de octubre de 1582 muere en su convento de Alba de Tormes la Madre Teresa de Jesús». [ALBA-TOWN] «Murió el 4 de octubre de 1582 a las 9 de la noche en una celda del convento». [ACI] «murió en brazos de la Beata Ana a las 9 de la noche del 4 de octubre de 1582». [NEWADVENT] \"passed away on 4 Oct., 1582\". Narration: «murió la noche del jueves cuatro de octubre»; «que murió el día cuatro». The weekday (Thursday) is computed (15 Oct 1582 Gregorian = Friday; weekdays did not change) and stated by [AYERBE]: «el viernes 15 de octubre siguiera al jueves 4». On screen: «9 de la noche», «Alba de Tormes, 1582»."
+    },
+    "burial": {
+      "support": ["carmel_alba", "alba_town"],
+      "quote": "[CARMEL-ALBA] «siendo expuesto su cuerpo en la primitiva iglesia hasta el funeral y entierro al día siguiente, 15 de octubre de 1582 por la mañana.» [ALBA-TOWN] «pero fue enterrada al día siguiente en la reja del coro bajo de la iglesia conventual, que aquel año se contó 15 de octubre, a causa de la reforma del calendario gregoriano». Narration: «la enterraron a la mañana siguiente... ¡el viernes quince de octubre!»; «¿Once días de velatorio? ¡Qué va! Fue una sola noche.» (died at 9 p.m., buried the next morning: one night). Not verified: no 16th-century account was read, and whether people in Alba called that morning «the 15th» is unknown; the narration follows the convent and the Town Council. The Town Council's «en toda Europa» is wrong and is not used."
+    },
+    "jump": {
+      "support": ["bull_en", "ayerbe", "newadvent", "cath_ans"],
+      "quote": "[BULL-EN] \"the day which follows the feast of St Francis (as usually celebrated on the fourth day before the Nones [i.e. 4 October]) shall be called the Ides of October [i.e. 15 October]\". [AYERBE], pragmática: «pasado el quarto día de otubre d'este año, el día seguientte, que se avían de contar çinco días, se diga e quente quinze». [NEWADVENT] \"the following day, owing to the reform of the calendar, being reckoned as 15 October.\" [CATH-ANS] \"Thus, the day after Teresa died was not October 5 but October 15.\" Narration: the day after the 4th was the 15th; «se saltó diez días de golpe»."
+    },
+    "tenDays": {
+      "support": ["bull_la", "bull_en"],
+      "quote": "[BULL-LA] «praecipimus et mandamus ut de mense octobris anni MDLXXXII decem dies inclusive a tertia nonarum usque ad pridie idus eximantur». [BULL-EN] \"ten days shall be removed from the month of October of the year 1582, from the third day before the Nones [i.e. 5 October] up to the day before the Ides [i.e. 14 October], inclusive\". Narration: «Lo mandó el papa en una bula: había que borrar del cinco al catorce.» On screen: «Inter gravissimas · 1582» on our own drawn parchment with a plain wax seal (no papal arms)."
+    },
+    "spainLaw": {
+      "support": ["ayerbe"],
+      "quote": "[AYERBE], Doc. 1 («1582, SEPTIEMBRE 29. LISBOA. PRAGMÁTICA REAL DE FELIPE II ORDENANDO SE AJUSTE EL REINO AL NUEVO CALENDARIO…»): «ordenamos y mandamos que del mes de otubre d'este año de ochenta y dos se quiten diez días, contando quinze días quando se avían de contar çinco, e así venga a tener y tenga otubre este presente año veinte e un días e no más.» Narration: «por ley, el calendario de España se saltó diez días»; «Y Felipe segundo lo hizo ley: ese octubre tendría veintiún días... ¡y no más!». On screen, in our own lettering, one short phrase: «veinte e un días e no más». Caveat: the news reached some places late (Madrid heard it on 3 October, Guipúzcoa weeks later), so «de golpe» describes the law, not what every town did. Transcription from a peer-reviewed article; the BNE/GREDOS copies were not found or not readable."
+    },
+    "wages": {
+      "support": ["ayerbe"],
+      "quote": "[AYERBE], pragmática: «Ottrosí mandamos que se rebarattan y bajen todos los salarios y sueldos del dicho mes de otubre los diez días que se an de contar menos, pues no serviéndolos ni aviéndolos no se deben ni es justo se paguen.» Narration: «Y el sueldo de esos diez días... ¡te lo descontaban!» No amounts are given or invented."
+    },
+    "elevenMinutes": {
+      "support": ["rmg_cal"],
+      "quote": "[RMG-CAL] \"The medieval church used a Julian year of 365.25 days despite astronomy showing that this produced an annual error of 11 minutes with respect to the tropical year.\" Our check: 365.25 − 365.24219 = 0.00781 days ≈ 11.2 min. Narration: «El calendario antiguo hacía el año unos once minutos demasiado largo.» («unos», not «exactamente»). The bull itself does not mention 11 minutes."
+    },
+    "nicaea": {
+      "support": ["bull_en", "rmg_cal"],
+      "quote": "[BULL-EN] \"to restore the vernal equinox to its original place from which it has already receded by about ten days since the Council of Nicaea\". [RMG-CAL] \"Finally, ten days were removed from the calendar to return the vernal equinox to March 21, its supposed date at the council of Nicea in 325 CE.\" Our check: 0.00781 d × 1,257 years ≈ 9.8 days. Narration: «Desde el Concilio de Nicea, esos minutos ya sumaban... ¡unos diez días!» The year 325 (on screen) is from RMG, not from the bull."
+    },
+    "easter": {
+      "support": ["rmg_cal", "bull_en"],
+      "quote": "[RMG-CAL] \"This meant that every 128 years, Easter … slipped one day with respect to the seasons.\" [BULL-EN] \"to restore the vernal equinox to its original place\". Narration: «Y la Pascua, que va con la primavera, se iba descolocando.» On screen the equinox marker on a March strip slides about ten days early (21 → 11 March); the strip is a diagram, not a dated observation."
+    },
+    "feast": {
+      "support": ["cath_ans", "aci"],
+      "quote": "[CATH-ANS] \"October 15 is her feast day on the liturgical calendar.\" [ACI] «Precisamente al día siguiente, entró en vigor la reforma gregoriana del calendario, que suprimió diez días, de suerte que la fiesta de la santa fue fijada, más tarde, el 15 de octubre.» Narration: «Por eso Santa Teresa, que murió el día cuatro... ¡se celebra el quince!»"
+    }
+  }
+}
