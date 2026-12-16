@@ -1,0 +1,93 @@
+{
+  "consulted": "2026-12-16",
+  "verification": "From videos/nieve-falsa/research.md. Quotes marked verbatim there were found in the curl-fetched, tag-stripped page text; the 1950 yearbook (MPPE-1950) was read as Internet Archive OCR text. oscars.org was read only via a summarising fetch tool and lists only competitive categories, so the Sci-Tech award rests on the yearbook. The Academy Awards Database and the AFI Catalog (both 403) were not read. Wikipedia is not used as evidence. Not verified: whether the 1949 award honoured exactly the 1946 method or a refinement; Class III vs Class II (yearbook says III); whether a Class III award was a certificate (no Academy source read, so the video says only «premio técnico de la Academia» and never shows a statuette).",
+  "sources": {
+    "mppe1950": "https://archive.org/download/motionpicturepro00holl_0/motionpicturepro00holl_0_djvu.txt",
+    "osc1949": "https://www.oscars.org/oscars/ceremonies/1949",
+    "oscnews": "https://newsletter.oscars.org/news/post/how-filmmakers-make-fake-snow",
+    "life": "https://time.com/3613817/its-a-wonderful-life-rare-photos-from-the-set-of-a-holiday-classic/",
+    "tcm": "https://www.tcm.com/articles/afi-top-100/022056/its-a-wonderful-life-1946",
+    "afispot": "https://alumniconnection.afi.com/?p=1988",
+    "nea": "https://www.arts.gov/stories/blog/2022/seven-things-you-might-not-know-about-its-wonderful-life",
+    "laist": "https://laist.com/news/arts-and-entertainment/christmas-movies-show-how-fake-snow-evolved-from-its-a-wonderful-life-to-harry-potter",
+    "mcgill": "https://www.mcgill.ca/oss/node/12188"
+  },
+  "claims": {
+    "film": {
+      "support": ["tcm", "mppe1950"],
+      "quote": "[TCM] article «It's a Wonderful Life (1946)». [MPPE1950] «1946 NOMINATIONS»: «It's a Wonderful Life», Liberty-RKO. Spanish release title «¡Qué bello es vivir!» (Spain 1948, eCartelera snippet only; used by Argentine and Chilean media, snippets). On screen the title is typed text only: «¡Qué bello es vivir! (1946)»."
+    },
+    "foam": {
+      "support": ["life", "nea", "oscnews", "tcm"],
+      "quote": "[LIFE] «Sherman's crew mixed foamite — the material used in fire extinguishers and sometimes marketed under the brand name Phomaide — with sugar and water (or, by some accounts, with soap flakes)». [NEA] «The mixture comprises water, soap flakes, foamite, and sugar.» [OSCNEWS] «filmmakers mixed Foamite (the material used in fire extinguishers) with sugar and water». [TCM] «Ivory Flakes soap and Foamite, used in fire extinguishers». The hook says «llevaba espuma de extintor» (it contained it), not that it was only foam."
+    },
+    "cornflakes": {
+      "support": ["life", "tcm", "oscnews", "laist"],
+      "quote": "[LIFE] «The most common stand-in for delicate crystalline precipitation — white-coated cornflakes, sometimes mixed with shaved gypsum». [TCM] «Rather than the customary cornflakes painted white for snow». [OSCNEWS] «white-painted cornflakes». [LAIST] «bleached cornflakes». Narrated as «solía nevar... copos de maíz pintados de blanco»."
+    },
+    "crunch": {
+      "support": ["life", "laist"],
+      "quote": "[LIFE] «produced so much audible crunching and crackling when actors walked across it». [LAIST] Jeremy Arnold: «The big problem with cornflakes is that they were loud … When they're on the ground, they're crunchy when you walk in them.»"
+    },
+    "dubbed": {
+      "support": ["life"],
+      "quote": "[LIFE] «that dialog was often over-dubbed afterwards.» Narrated as «a menudo había que volver a grabar los diálogos»."
+    },
+    "cotton": {
+      "support": ["oscnews", "laist"],
+      "quote": "[OSCNEWS] «Up until the late 1920s, Hollywood used cotton as their real snow alternative until it was deemed a fire risk by the Los Angeles Fire Department.» (Research lists LAist as agreeing; the verbatim quote is the Academy newsletter's, which gives no source.) Used only in the description; the narration line about cotton was cut for length."
+    },
+    "effects": {
+      "support": ["life", "tcm", "afispot"],
+      "quote": "[LIFE] «the RKO Effects Department received a Technical Award … for the development of the new white stuff». [TCM] «Capra had his team come up with a quieter mix». [AFISPOT] Shearman «was credited with creating a new, more realistic looking compound for the snow». Narrated as «el equipo de efectos probó otra cosa»; no person is named or drawn."
+    },
+    "recipe": {
+      "support": ["life", "nea", "oscnews", "tcm"],
+      "quote": "[NEA] «The mixture comprises water, soap flakes, foamite, and sugar.» [LIFE] foamite «with sugar and water (or, by some accounts, with soap flakes)». [OSCNEWS] «Foamite … with sugar and water». [TCM] also lists shaved ice, gypsum and plaster. Narrated «Según las crónicas: espuma de extintor, jabón, azúcar y agua»; licorice (McGill only) and the brand Phomaide are left out."
+    },
+    "amount": {
+      "support": ["life", "oscnews"],
+      "quote": "[LIFE] «Some 6,000 gallons of this new pseudo-snow were used». [OSCNEWS] «they pumped nearly 6,000 gallons». About 22,700 litres; narrated only as «miles de litros» because the newsletter cites no source."
+    },
+    "fans": {
+      "support": ["life", "laist", "oscnews"],
+      "quote": "[LIFE] «The foamite solution was pumped at high pressure through a wind machine». [LAIST] Arnold: «They shot it out of canisters at a high pressure, and they had these massive fans above the set that were designed to be virtually silent». [OSCNEWS] «through a wind machine». Narrated «lanzados a presión con ventiladores enormes... y casi silenciosos»."
+    },
+    "quiet": {
+      "support": ["life", "tcm"],
+      "quote": "[LIFE] «The artificial snow even clung convincingly to clothing and created picture-perfect footprints, while generating nothing like the sound of trod-upon breakfast cereal.» [TCM] «a quieter mix»."
+    },
+    "live": {
+      "support": ["life"],
+      "quote": "[LIFE] «This enabled Capra to record the film's sound live». Narrated «Por fin se podía grabar el sonido en directo» (for this film; no claim that it was a first in film history)."
+    },
+    "heat": {
+      "support": ["tcm", "afispot", "laist"],
+      "quote": "[AFISPOT] «Principal photography started in April and wrapped in July 1946, and the production endured a heat wave while shooting winter scenes.» [TCM] «Several people fainted while shooting the winter scenes in a record-breaking July heat wave». [LAIST] «Stewart had to run down those streets on days where it would get into the 90s.» 90 °F ≈ 32 °C, shown on the thermometer. Fainting (TCM only) is not narrated or drawn; the actor is not named or drawn."
+    },
+    "noms": {
+      "support": ["tcm", "mppe1950"],
+      "quote": "[TCM] «Despite being Academy Award-nominated for Best Picture, Best Actor for Stewart, Best Director for Capra and Sound and Editing». [MPPE1950] the film appears only under «1946 NOMINATIONS»; the 1946 winners list does not include it (Best Picture «THE BEST YEARS OF OUR LIVES»)."
+    },
+    "award": {
+      "support": ["mppe1950", "osc1949", "life", "afispot"],
+      "quote": "[MPPE1950] «1948— TWENTY FIRST ANNUAL AWARDS», «Scientific or Technical»: «Class III: MARTY MARTIN, JACK LANNON, RUSSELL SHEARMAN and the RKO SPECIAL EFFECTS DEPARTMENT for the development of a new method of simulating falling snow on motion picture sets.» [OSC1949] (fetch tool) «The 21st Academy Awards, held Thursday, March 24, 1949 (honoring 1948 films)». [LIFE] «the RKO Effects Department received a Technical Award from the Motion Picture Academy for the development of the new white stuff.» The citation names no film: narrated «años después, los técnicos de efectos del estudio recibieron un premio técnico de la Academia... por una nueva forma de hacer nevar en el cine» (paraphrase of the citation). Never «Óscar» for this award and never «la película ganó»; on screen a generic certificate (no statuette, no logo) dated «MARZO 1949»."
+    }
+  },
+  "not_used": [
+    "«El único Óscar de la película» / «la nieve ganó un Óscar»: false framing; the award was Sci-Tech Class III, given for 1948, citation names no film.",
+    "«En la gala de 1947 / los Óscar de 1946» (NEA, Wikipedia): contradicted by the 1950 yearbook.",
+    "Statuette vs certificate: not stated (no Academy source read); the drawing is a plain certificate with no statuette shape.",
+    "Asbestos: neither the general «asbestos snow was sold» fact nor the LIFE note that asbestos was on this set; left out for time. The Wizard of Oz / Citizen Kane / Holiday Inn asbestos claims are not used.",
+    "Fainting in the heat (TCM only) and the actor running in 90 °F (LAist): the narration says only «ola de calor».",
+    "Exact amount (6,000 gallons), the brand Phomaide, licorice (McGill only), 300 tons of limestone / 50 tons of plaster (AFI only).",
+    "Shearman's separate Special Effects Oscar for Portrait of Jennie and the circumstances of his death.",
+    "Any actor, character, plot, scene, still, set photo, poster or music of the film."
+  ],
+  "dramatised": [
+    "The soundstage, the false-front snowy street, the backlot, the effects crew, the grip, the sound engineer and the extra in a coat are generic cartoons of our own; none depicts a real person or a set from the film. The only studio reference is the text «RKO» on a workshop sign (no logo).",
+    "Props are unbranded: a red extinguisher with no label, a plain box of white flakes, soap bar, sugar sack, water jug, a mixing vat, canisters, wind fans, a thermometer, five plain envelopes and a plain certificate.",
+    "The crunch is shown as an onomatopoeia and a jumping sound meter; the re-recording as a sound engineer and a «TOMA 2» clapperboard with no studio name.",
+    "The thermometer shows 32 °C as a reading for «into the 90s» (°F); it is an illustration, not a measured temperature of a specific day."
+  ]
+}

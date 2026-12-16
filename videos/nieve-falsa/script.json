@@ -1,0 +1,145 @@
+{
+  "id": "nieve-falsa",
+  "language": "es",
+  "title": "La nieve de ¡Qué bello es vivir! llevaba espuma de extintor",
+  "voice": {
+    "engine": "supertonic",
+    "name": "M1",
+    "speed": 1.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "La nieve de Qué bello es vivir... ¡llevaba espuma de extintor!",
+      "pause": 0.7,
+      "claims": [
+        "film",
+        "foam"
+      ],
+      "speed": 1.1
+    },
+    {
+      "id": "antes",
+      "text": "Antes, en el cine solía nevar... copos de maíz pintados de blanco.",
+      "pause": 0.5,
+      "claims": [
+        "cornflakes"
+      ],
+      "speed": 1.25
+    },
+    {
+      "id": "crujen",
+      "text": "¿El problema? Al pisarlos... ¡crujían!",
+      "pause": 0.6,
+      "claims": [
+        "crunch"
+      ],
+      "speed": 1.1
+    },
+    {
+      "id": "doblar",
+      "text": "Tanto, que a menudo había que volver a grabar los diálogos.",
+      "pause": 0.5,
+      "claims": [
+        "dubbed"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "efectos",
+      "text": "Para esta película, el equipo de efectos probó otra cosa.",
+      "pause": 0.6,
+      "claims": [
+        "effects"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "receta",
+      "text": "Según las crónicas: espuma de extintor, jabón, azúcar y agua.",
+      "pause": 0.5,
+      "claims": [
+        "recipe"
+      ],
+      "speed": 1.1
+    },
+    {
+      "id": "litros",
+      "text": "Miles de litros, lanzados a presión con ventiladores enormes... y casi silenciosos.",
+      "pause": 0.5,
+      "claims": [
+        "amount",
+        "fans"
+      ],
+      "speed": 1.25
+    },
+    {
+      "id": "huellas",
+      "text": "Se quedaba en la ropa. Dejaba huellas... ¡y no crujía!",
+      "pause": 0.5,
+      "claims": [
+        "quiet"
+      ],
+      "speed": 1.1
+    },
+    {
+      "id": "directo",
+      "text": "Por fin se podía grabar el sonido en directo.",
+      "pause": 0.7,
+      "claims": [
+        "live"
+      ],
+      "speed": 1.15
+    },
+    {
+      "id": "verano",
+      "text": "Y las escenas de nieve... ¡se rodaron en pleno verano, con ola de calor!",
+      "pause": 0.7,
+      "claims": [
+        "heat"
+      ],
+      "speed": 1.15
+    },
+    {
+      "id": "nominada",
+      "text": "La película tuvo cinco nominaciones al Óscar... y no ganó ninguno.",
+      "pause": 0.7,
+      "claims": [
+        "noms"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "premio",
+      "text": "Pero años después, los técnicos de efectos del estudio recibieron un premio técnico de la Academia...",
+      "pause": 0.6,
+      "claims": [
+        "award"
+      ],
+      "speed": 1.25
+    },
+    {
+      "id": "final",
+      "text": "¡Por una nueva forma de hacer nevar en el cine!",
+      "pause": 0.5,
+      "claims": [
+        "award"
+      ],
+      "speed": 1.05
+    }
+  ],
+  "description": "La nieve de ¡Qué bello es vivir! (It's a Wonderful Life, 1946) no era nieve. Según las crónicas, el departamento de efectos especiales del estudio RKO mezcló foamite, la espuma de los extintores, con azúcar y agua, y según la mayoría de fuentes también jabón. La lanzaban a presión con una máquina de viento y unos ventiladores enormes y casi silenciosos: miles de litros de nieve falsa. Se pegaba a la ropa, dejaba huellas y no hacía ruido al pisarla, así que se pudo grabar el sonido en directo. Y las escenas de invierno se rodaron en pleno verano de 1946, con una ola de calor.\n\nAntes, la nieve de cine solía ser copos de maíz pintados de blanco, que crujían tanto al pisarlos que a menudo había que volver a grabar los diálogos. Y hasta finales de los años veinte se usó algodón, hasta que los bomberos de Los Ángeles lo consideraron un peligro de incendio. La película tuvo cinco nominaciones al Óscar y no ganó ninguno. Pero en la gala de marzo de 1949 (premios de 1948), Marty Martin, Jack Lannon (también escrito Lannan), Russell Shearman y el departamento de efectos especiales de RKO recibieron un premio científico y técnico de la Academia, de clase III, «por el desarrollo de un nuevo método para simular nieve que cae en los platós». La mención no nombra ninguna película; la prensa la relaciona con esta nieve.\n\nFuentes: anuario Motion Picture Production Encyclopedia 1950, la web de la Academia, LIFE, TCM, AFI, el blog de la NEA y LAist. La receta exacta cambia según la fuente. Voz generada por ordenador. Dibujos y animación propios: el plató, el equipo y los objetos son dibujos genéricos; no aparece ninguna imagen, personaje, actor ni música de la película, ni ningún logotipo. La música y los efectos de sonido son sintéticos.",
+  "hashtags": [
+    "navidad",
+    "cine",
+    "quebelloesvivir",
+    "efectosespeciales"
+  ],
+  "cover": {
+    "t": 2.3,
+    "lines": [
+      "NIEVE DE CINE",
+      "CON EXTINTOR"
+    ]
+  }
+}
