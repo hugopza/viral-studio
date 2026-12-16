@@ -1,0 +1,101 @@
+{
+  "consulted": "2026-12-15",
+  "verification": "From videos/sonda-unidades/research.md. Quotes marked «Verbatim: yes» there were checked against pdftotext output of the NASA Mishap Investigation Board Phase I report (llis.nasa.gov PDF) or against tag-stripped Wayback copies of the 1999 JPL press releases. Not re-fetched for this file. The board's altitude set (226 / 57 / 80 km) is used throughout; the first-day figures (150 / 60 / 85 km) are not mixed in. No company is named on screen or in the narration.",
+  "sources": {
+    "mib1": "https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf",
+    "pr0923": "https://web.archive.org/web/2000/http://mars.jpl.nasa.gov/msp98/news/mco990923.html",
+    "pr0930": "https://web.archive.org/web/2000/http://mars.jpl.nasa.gov/msp98/news/mco990930.html",
+    "pr1110": "https://web.archive.org/web/2000/http://mars.jpl.nasa.gov/msp98/news/mco991110.html",
+    "kit98": "https://www.jpl.nasa.gov/news/press_kits/mars98launch.pdf",
+    "nssdc": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1998-073A"
+  },
+  "claims": {
+    "lost": {
+      "support": ["mib1", "pr0923"],
+      "quote": "[MIB1] «The MCO was launched on December 11, 1998, and was lost sometime following the spacecraft's entry into Mars occultation during the Mars Orbit Insertion (MOI) maneuver.» [PR0923] title: «NASA's Mars Climate Orbiter Believed To Be Lost». Narration: «¡La NASA perdió una sonda en Marte...». On screen: «Mars Climate Orbiter · 1999»."
+    },
+    "units": {
+      "support": ["mib1", "pr0930"],
+      "quote": "[MIB1] «the root cause for the loss of the MCO spacecraft was the failure to use metric units in the coding of a ground software file, \"Small Forces,\" used in trajectory models.» [PR0930] «one team used English units (e.g., inches, feet and pounds) while the other used metric units for a key spacecraft operation.» Narration: «...por un fallo de unidades!»."
+    },
+    "mission": {
+      "support": ["mib1"],
+      "quote": "[MIB1] «The MCO Mission objective was to orbit Mars as the first interplanetary weather satellite». Launched 11 Dec 1998. On screen only: «1998 · satélite del tiempo para Marte»."
+    },
+    "teams": {
+      "support": ["pr0930"],
+      "quote": "[PR0930] the error was in «a transfer of information between the Mars Climate Orbiter spacecraft team in Colorado and the mission navigation team in California». Narration: «Dos equipos: la nave, en Colorado. La navegación, en California.» No company named."
+    },
+    "ground": {
+      "support": ["mib1"],
+      "quote": "[MIB1] §4 «The output from the SM_FORCES application code as required by a MSOP Project Software Interface Specification (SIS) was to be in metric units of Newton-seconds (N-s). Instead, the data was reported in English units of pound-seconds (lbf-s).» §5 «The AMD software installed on the spacecraft used metric units for the computation and was correct.» «Mismodeling only occurred in the ground software.» Narration: «Un programa en tierra medía sus empujones... en libras.» (the probe's own software is not blamed)."
+    },
+    "newtons": {
+      "support": ["mib1"],
+      "quote": "[MIB1] §4 «Subsequent processing of the data from AMD file by the navigation software algorithm therefore, underestimated the effect on the spacecraft trajectory by a factor of 4.45». §2 the data «was delivered in lb-sec instead of the specified and expected units of Newton-sec.» Narration: «¡Pero el de navegación los leía como newtons!»."
+    },
+    "factor": {
+      "support": ["mib1"],
+      "quote": "[MIB1] §2 «low by a factor of 4.45 (1 pound force=4.45 Newtons)»; §4 «a factor of 4.45, which is the required conversion factor from force in pounds to Newtons.» Narration: «una libra empuja casi cuatro veces y media más que un newton» (4.45 < 4.5, hence «casi»). On screen «1 lbf = 4,45 N». The apples on the seesaw are a visual gag only."
+    },
+    "underestimated": {
+      "support": ["mib1"],
+      "quote": "[MIB1] «the small forces ΔV's reported by the spacecraft engineers for use in orbit determination solutions was low by a factor of 4.45». Narration: «Cada empujoncito contaba de menos». These were the small thruster firings that unload the reaction wheels (AMD), not the main engine."
+    },
+    "often": {
+      "support": ["mib1"],
+      "quote": "[MIB1] «These Angular Momentum Desaturation (AMD) events occurred 10-14 times more often than was expected by the operations navigation team. This was because the MCO solar array was asymmetrical relative to the spacecraft body». Narration: «...y había muchísimos más de lo previsto.» On screen «10 a 14 veces más»."
+    },
+    "accumulate": {
+      "support": ["mib1"],
+      "quote": "[MIB1] «The increased AMD events coupled with the fact that the angular momentum (impulse) data was in English, rather than metric, units, resulted in small errors being introduced in the trajectory estimate over the course of the 9-month journey.» Narration: «Nueve meses sumando un error pequeñito.»"
+    },
+    "warnings": {
+      "support": ["mib1"],
+      "quote": "[MIB1] §2 «Throughout spring and summer of 1999, concerns existed at the working level regarding discrepancies observed between navigation solutions. [...] was noted but only informally reported.» «These discrepancies were not resolved.» «the team relied on e-mail to solve problems, instead of formal problem resolution processes». Narration: «Algo no cuadraba. Se comentó... pero no se resolvió.» The board does not say anyone knew it was a units error before the loss (found 29 Sept 1999); the video does not say so either."
+    },
+    "planned": {
+      "support": ["mib1"],
+      "quote": "[MIB1] §2 TCM-4 «was expected to adjust the trajectory such that soon after the Mars orbital insertion (MOI) burn, the first periapse altitude (point of closest approach to the planet) would be at a distance of 226km.» Narration: «Tenía que pasar a más de doscientos kilómetros de Marte.» On screen «226 km · previsto»."
+    },
+    "actual": {
+      "support": ["mib1"],
+      "quote": "[MIB1] «after the fact navigation estimates, using all available data through loss of signal, with corrected values for the small forces ΔV's, indicated an initial periapsis (lowest point of orbit) of 57 km which was judged too low for spacecraft survival.» Narration: «Pasó, según se calculó después... ¡a menos de sesenta!» On screen «≈57 km (estimado después)»."
+    },
+    "survivable": {
+      "support": ["mib1"],
+      "quote": "[MIB1] «The minimum periapse altitude considered survivable by MCO is 80 km.» Narration: «Por debajo de ochenta, no sobrevivía.» On screen «mínimo: 80 km»."
+    },
+    "behind": {
+      "support": ["mib1"],
+      "quote": "[MIB1] «All systems performed nominally until Mars's occultation loss of signal at 09:04:52 (UTC), which occurred 49 seconds earlier than predicted. Signal was not reacquired following the 21 minute predicted occultation interval.» Narration: «Se metió detrás de Marte... y nunca volvió a dar señal.» On screen «23 sept 1999» and «49 s antes de lo previsto». Going behind Mars was planned; the signal never coming back was not."
+    },
+    "fate": {
+      "support": ["mib1"],
+      "quote": "[MIB1] «MCO either was destroyed in the atmosphere or re-entered heliocentric space after leaving Mars' atmosphere.» Narration: «¿Se desintegró? ¿O rebotó al espacio? Nadie lo sabe.» We do not say it crashed into the surface."
+    },
+    "weiler": {
+      "support": ["pr0930", "pr1110"],
+      "quote": "[PR0930] Edward Weiler, NASA Associate Administrator for Space Science: «People sometimes make errors… The problem here was not the error, it was the failure of NASA's systems engineering, and the checks and balances in our processes to detect the error. That's why we lost the spacecraft.» [PR1110] the board: «the root cause was not caught by the processes in-place in the MCO project.» Narration (paraphrase): «Como dijo la NASA: el problema no fue el error... ¡fue que nadie lo pilló!» On screen, our Spanish translation of the first part of the quote, attributed «Edward Weiler, NASA, 1999»."
+    }
+  },
+  "not_used": {
+    "cost": "$125M is 1999 press only; $327.6M is a Wikipedia sum covering orbiter + lander + launches. No money figure in the video or description.",
+    "company": "1999 press names the company that operated the spacecraft; NASA's release says «spacecraft team in Colorado». Not named anywhere.",
+    "first_day_figures": "PR0923's 150 / 60 / 85 km (day of loss, before the cause was known) are not mixed with the board's 226 / 57 / 80.",
+    "barbecue_mode": "The cancelled daily 180° flip is left out for time.",
+    "tcm5": "The emergency correction TCM-5 that was discussed but not done is left out for time.",
+    "mpl": "Mars Polar Lander (lost Dec 1999, different cause) is left out to keep one clean story.",
+    "burned_up": "NASA's current web page says it «burned up»; the board leaves both fates open, so we follow the board.",
+    "found_date": "The units error was found on 29 Sept 1999, six days after the loss; left out for time.",
+    "inexperience": "MIB2 mentions team inexperience and training; not used, to avoid pointing at people."
+  },
+  "dramatised": [
+    "The probe is our own cartoon with a face, loosely based on the press-kit description (box body, one solar wing on one side). Not a technical drawing; no NASA insignia.",
+    "The two programs are drawn as cartoon computers on generic Colorado (mountain) and California (palm) badges. No people, no company logos.",
+    "The seesaw with an iron «lbf» weight and «N» apples is a visual gag for the conversion factor, not a statement about apples.",
+    "The trajectory, altitude rings and Mars cross-section are schematic and not to scale (labelled on screen).",
+    "The e-mail envelopes and the unpressed alarm button are a symbol for «only informally reported»; the board does not describe a button.",
+    "The quote card is our translation and shortening of Weiler's English statement."
+  ]
+}

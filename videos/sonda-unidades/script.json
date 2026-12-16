@@ -1,0 +1,29 @@
+{
+  "id": "sonda-unidades",
+  "language": "es",
+  "title": "La NASA perdió una sonda en Marte por un fallo de unidades",
+  "voice": {
+    "engine": "supertonic",
+    "name": "M1",
+    "speed": 1.2
+  },
+  "lines": [
+    {"id": "hook", "text": "¡La NASA perdió una sonda en Marte... por un fallo de unidades!", "pause": 0.6, "claims": ["lost", "units"], "speed": 1.1},
+    {"id": "equipos", "text": "Dos equipos: la nave, desde Colorado. La navegación, desde California.", "pause": 0.45, "claims": ["teams", "mission"], "speed": 1.2},
+    {"id": "libras", "text": "Un programa en tierra medía sus empujones... en libras.", "pause": 0.6, "claims": ["ground"], "speed": 1.2},
+    {"id": "newtons", "text": "¡Pero el de navegación los leía como newtons!", "pause": 0.65, "claims": ["newtons"], "speed": 1.05},
+    {"id": "factor", "text": "Y una libra empuja casi cuatro veces y media más que un newton.", "pause": 0.5, "claims": ["factor"], "speed": 1.15},
+    {"id": "muchos", "text": "Cada empujoncito contaba de menos... y había muchísimos más de lo previsto.", "pause": 0.45, "claims": ["underestimated", "often"], "speed": 1.25},
+    {"id": "nueve", "text": "Nueve meses sumando un error pequeñito.", "pause": 0.6, "claims": ["accumulate"], "speed": 1.15},
+    {"id": "avisos", "text": "Algo no cuadraba. Se comentó... pero no se resolvió.", "pause": 0.6, "claims": ["warnings"], "speed": 1.2},
+    {"id": "plan", "text": "Tenía que pasar a más de doscientos kilómetros de Marte.", "pause": 0.7, "claims": ["planned"], "speed": 1.2},
+    {"id": "real", "text": "Pasó, según se calculó después... ¡a menos de sesenta!", "pause": 0.5, "claims": ["actual"], "speed": 1.05},
+    {"id": "limite", "text": "Y por debajo de ochenta, no sobrevivía.", "pause": 0.7, "claims": ["survivable"], "speed": 1.1},
+    {"id": "silencio", "text": "Se metió detrás de Marte... y nunca volvió a dar señal.", "pause": 0.6, "claims": ["behind"], "speed": 1.15},
+    {"id": "destino", "text": "¿Se desintegró? ¿O rebotó al espacio? Nadie lo sabe.", "pause": 0.75, "claims": ["fate"], "speed": 1.2},
+    {"id": "final", "text": "Como dijo la NASA: el problema no fue el error... ¡fue que nadie lo pilló!", "pause": 0.5, "claims": ["weiler"], "speed": 1.05}
+  ],
+  "description": "En diciembre de 1998, la NASA lanzó la Mars Climate Orbiter, una sonda que iba a ser el primer satélite meteorológico de otro planeta. La llevaban dos equipos: el de la nave, en Colorado, y el de navegación, en California. Durante el viaje, la sonda hacía a menudo pequeños encendidos de sus propulsores para descargar las ruedas que mantenían su orientación. Un programa en tierra daba el impulso de esos encendidos en libras-fuerza·segundo, pero el programa de navegación esperaba newtons·segundo. Como una libra de fuerza equivale a unos 4,45 newtons, cada empujoncito se contaba casi cuatro veces y media más pequeño de lo que era. Y hubo entre 10 y 14 veces más encendidos de los previstos, así que en nueve meses el error se fue sumando. El software de la propia sonda estaba bien: el fallo estaba en tierra.\n\nAlgunos números no cuadraban desde la primavera de 1999, y se comentó de manera informal, pero no se resolvió. El 23 de septiembre de 1999 la sonda llegó a Marte: tenía que pasar a 226 kilómetros de altura, y los cálculos posteriores estimaron que pasó a unos 57. Por debajo de 80 no podía sobrevivir. Se metió detrás del planeta, como estaba previsto, pero 49 segundos antes de lo calculado, y nunca volvió a dar señal. Según la comisión de investigación, o se destruyó en la atmósfera o salió rebotada hacia el espacio. El error de unidades se descubrió seis días después.\n\nLa propia NASA lo resumió así: la gente comete errores, y el problema no fue el error, sino que sus controles no lo detectaron. Fuentes: informe de la comisión de investigación de la NASA (noviembre de 1999), comunicados de prensa de la NASA y del JPL de 1999 y dossier de prensa de la misión. Voz generada por ordenador. Dibujos y animación propios; la sonda, los ordenadores y los diagramas son esquemáticos y no están a escala.",
+  "hashtags": ["nasa", "marte", "espacio", "ciencia"],
+  "cover": {"t": 3.5, "lines": ["LIBRAS O NEWTONS", "Y ADIÓS, SONDA"]}
+}
