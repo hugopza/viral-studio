@@ -1,0 +1,155 @@
+{
+  "id": "roscon-haba",
+  "language": "es",
+  "title": "El haba del roscón, antes de hacerte pagar, te hacía rey",
+  "voice": {
+    "engine": "supertonic",
+    "name": "M1",
+    "speed": 1.2
+  },
+  "description": "En muchas casas de España, quien encuentra el haba del roscón paga el roscón, y la figurita trae la suerte (o la corona). Pero no siempre fue así, y no es igual en todas partes. Durante siglos, el haba era el premio: en las fiestas de Reyes de Flandes y de Francia se escondía un haba en un pastel, y quien la encontraba era el rey de la fiesta. Lo cuenta, por ejemplo, el Kunsthistorisches Museum de Viena al describir un cuadro de Jacob Jordaens (hacia 1640-1645), y lo recoge el diccionario de Brewer en 1894.\n\nEn el reino de Navarra la costumbre llegó a la corte, probablemente desde Francia. Según el Ayuntamiento de Pamplona, el día de la Epifanía los reyes navarros daban una comida a los niños más necesitados; se repartía un rosco con un haba dentro y el niño al que le tocaba era proclamado «Rey de la Faba» (faba es la palabra latina, y regional, para haba). Entre 1381 y 1439 hubo coronaciones en Olite, Estella, Tudela, Sangüesa, Tafalla, Puente la Reina y Pamplona, allí donde estuviera el rey o la reina. La fiesta se recuperó en el siglo XX y todavía hoy, cada año, un pueblo de Navarra corona a un niño o una niña. En Francia, las «fèves» (habas) pasaron a ser de porcelana hacia 1875, pero conservaron el nombre. Con el tiempo, el premio pasó a la figurita y al haba le tocó pagar. El roscón tal como lo conocemos en España tiene, según la historiadora Ana Vega Pérez de Arlucea, unos 150 años.\n\nFuentes: Ayuntamiento de Pamplona, Auñamendi Eusko Entziklopedia, Kunsthistorisches Museum de Viena, Fondation Napoléon, diccionario de la RAE, Brewer's Dictionary of Phrase and Fable (1894), Directo al Paladar, Diario de Avisos, Euronews, The Objective, Vozpópuli y Librairie Mollat. No hemos leído los documentos medievales de Navarra; lo del haba en el rosco viene de la web del Ayuntamiento. La regla de «quien saca el haba paga» es una costumbre familiar que cambia de casa en casa. Voz generada por ordenador. Dibujos y animación propios: la panadería, el castillo, los niños, el banquete y el roscón son genéricos y no copian ningún cuadro, marca ni fotografía.",
+  "hashtags": [
+    "roscondereyes",
+    "reyesmagos",
+    "historia",
+    "navarra"
+  ],
+  "cover": {
+    "t": 6.1,
+    "lines": [
+      "EL HABA",
+      "TE HACÍA REY"
+    ]
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "En muchas casas, si te toca el haba del roscón... ¡pagas tú!",
+      "pause": 0.6,
+      "claims": [
+        "payRule"
+      ],
+      "speed": 1.15
+    },
+    {
+      "id": "rey",
+      "text": "Pero hace siglos, esa haba te hacía... ¡rey!",
+      "pause": 0.8,
+      "claims": [
+        "beanKing"
+      ],
+      "speed": 1.05
+    },
+    {
+      "id": "pastel",
+      "text": "Por Reyes, en Francia o en Flandes, escondían un haba en un pastel.",
+      "pause": 0.4,
+      "claims": [
+        "beanKing"
+      ],
+      "speed": 1.25
+    },
+    {
+      "id": "fiesta",
+      "text": "¿Y quien la encontraba? ¡Rey de la fiesta!",
+      "pause": 0.7,
+      "claims": [
+        "beanKing"
+      ],
+      "speed": 1.1
+    },
+    {
+      "id": "navarra",
+      "text": "En Navarra, iba todavía más en serio.",
+      "pause": 0.4,
+      "claims": [
+        "navarreCourt"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "comida",
+      "text": "El día de Reyes, los reyes de Navarra invitaban a comer a niños pobres.",
+      "pause": 0.4,
+      "claims": [
+        "poorChildren"
+      ],
+      "speed": 1.25
+    },
+    {
+      "id": "rosco",
+      "text": "Dicen que les repartían un rosco con un haba escondida dentro...",
+      "pause": 0.6,
+      "claims": [
+        "rosco"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "faba",
+      "text": "¡y el niño que la encontraba era coronado Rey de la Faba!",
+      "pause": 0.7,
+      "claims": [
+        "rosco",
+        "faba"
+      ],
+      "speed": 1.05
+    },
+    {
+      "id": "olite",
+      "text": "Pasó en Olite, en Estella, en Tudela... hace unos seiscientos años.",
+      "pause": 0.6,
+      "claims": [
+        "towns"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "hoy",
+      "text": "Y Navarra aún lo celebra: cada año, un pueblo corona a un niño o una niña.",
+      "pause": 0.6,
+      "claims": [
+        "revival"
+      ],
+      "speed": 1.25
+    },
+    {
+      "id": "feve",
+      "text": "En Francia, el haba se volvió de porcelana... ¡pero aún la llaman haba!",
+      "pause": 0.6,
+      "claims": [
+        "porcelain"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "figurita",
+      "text": "Y con el tiempo, la corona pasó a la figurita...",
+      "pause": 0.6,
+      "claims": [
+        "flip"
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "pagar",
+      "text": "y el haba se quedó... ¡con la cuenta!",
+      "pause": 0.8,
+      "claims": [
+        "flip",
+        "payRule"
+      ],
+      "speed": 1.05
+    },
+    {
+      "id": "final",
+      "text": "Así que si te toca el haba... ¡exige tu corona! Y luego, eso sí, paga.",
+      "pause": 0.5,
+      "claims": [
+        "payRule",
+        "beanKing"
+      ],
+      "speed": 1.1
+    }
+  ]
+}

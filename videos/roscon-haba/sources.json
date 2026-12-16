@@ -1,0 +1,115 @@
+{
+  "consulted": "2026-12-16",
+  "verification": "From videos/roscon-haba/research.md. Quotes marked «Verbatim: yes» there were checked against raw page text (curl + tag stripping); Aunamendi is a fetch summary only. Not re-fetched for this file. The medieval Navarrese documents, Britannica, Fundéu and NPR were not read and are not used. No painting was looked at as an image; the feast, castle, children and roscón are our own drawings.",
+  "sources": {
+    "dle_roscon": "https://dle.rae.es/roscón",
+    "dle_haba": "https://dle.rae.es/haba",
+    "dle_faba": "https://dle.rae.es/faba",
+    "pamp_info": "https://www.pamplona.es/en/node/15485",
+    "pamp_2019": "https://www.pamplona.es/en/node/28869",
+    "aunamendi": "https://aunamendi.eusko-ikaskuntza.eus/en/artikulua/ar-101912/",
+    "khm": "https://www.khm.at/en/object/1017/",
+    "brewer": "https://words.fromoldbooks.org/Brewer-DictionaryOfPhraseAndFable/b/bean-king.html",
+    "napoleon": "https://www.napoleon.org/magazine/plaisirs-napoleoniens/galette-des-rois",
+    "mollat": "https://www.mollat.com/dossiers/epiphanie-et-roi-d-un-jour",
+    "euronews": "https://es.euronews.com/2026/01/01/este-es-el-origen-del-roscon-de-reyes",
+    "objective": "https://theobjective.com/gastronomia/2023-01-05/por-que-roscon-reyes-historia/",
+    "vozpop": "https://www.vozpopuli.com/altavoz/cultura/la-historia-del-roscon-de-reyes-cuando-el-haba-medieval-daba-buena-suerte.html",
+    "dap": "https://www.directoalpaladar.com/cultura-gastronomica/que-comemos-roscon-reyes-para-finiquitar-navidad-historia-origenes-dulce-que-copiamos-a-franceses",
+    "davisos": "https://diariodeavisos.elespanol.com/2026/01/roscon-de-reyes-origen/amp/"
+  },
+  "claims": {
+    "payRule": {
+      "support": [
+        "euronews",
+        "objective",
+        "vozpop"
+      ],
+      "quote": "[EURONEWS] «En la actualidad, el roscón suele traer una figurita que trae suerte al que la encuentra en su porción, mientras que la persona que se encuentra el haba debe pagar el preciado dulce.» [OBJECTIVE] «una figurita y el haba que obliga a pagar a quien la encuentra.» Euronews itself notes regional variation, so the narration says «En muchas casas», never «la norma». No RAE or Fundéu text defines the rule ([DLE-ROSCON] only says the roscón hides «una pequeña sorpresa»). The final line («Y luego, eso sí, paga») is a joke on the same custom."
+    },
+    "beanKing": {
+      "support": [
+        "khm",
+        "brewer",
+        "napoleon"
+      ],
+      "quote": "[KHM] (Jordaens, The Feast of the Bean King, c. 1640/45): «the Flemish folk custom on Epiphany Day: the person able to find a bean hidden in a cake becomes king of the Feast». [BREWER] (1894): «In France it was at one time customary to hide a bean in a large cake, and he to whom the bean fell [...] was for the nonce the bean king». [NAPOLEON] «Celui qui tirait la noire devenait le roi.» Narration: «Por Reyes, en Francia o en Flandes, escondían un haba en un pastel»; «¡Rey de la fiesta!»; «hace siglos, esa haba te hacía... ¡rey!». No date is given for France (Napoleon's 13th-14th c. is «daterait»). Our feast is our own drawing, not the painting."
+    },
+    "navarreCourt": {
+      "support": [
+        "pamp_info",
+        "aunamendi"
+      ],
+      "quote": "[PAMP-INFO] «La celebración del Rey de la Faba en Navarra se remonta a la Edad Media y se cree que fue introducida por la refinada corte de los Teobaldos». [AUNAMENDI] (fetch summary): an institution of the Royal Court of Navarre. Narration: «En Navarra, iba todavía más en serio» (a court ceremony with a real crowning, as opposed to a party game). Champagne origin is only in the description, as «probablemente desde Francia»."
+    },
+    "poorChildren": {
+      "support": [
+        "pamp_info",
+        "aunamendi"
+      ],
+      "quote": "[PAMP-INFO] «Los reyes navarros acostumbraban a ofrecer el día de La Epifanía (celebración de los Reyes Magos) una comida entre los niños más necesitados.» [AUNAMENDI] (fetch summary): a poor child crowned on Epiphany. Narration: «El día de Reyes, los reyes de Navarra invitaban a comer a niños pobres.»"
+    },
+    "rosco": {
+      "support": [
+        "pamp_info"
+      ],
+      "quote": "[PAMP-INFO] «Todos los asistentes recibían una porción de rosco, en el que previamente se había introducido un haba. Aquel niño que encontraba el haba en su ración era proclamado monarca por un día.» The medieval documents were not read, so the narration says «Dicen que repartían un rosco con un haba escondida»."
+    },
+    "faba": {
+      "support": [
+        "pamp_info",
+        "dle_faba",
+        "dle_haba"
+      ],
+      "quote": "[PAMP-INFO] title «Rey o Reina de la Faba»; «Entre 1381 y 1439 se coronaron Reyes de la Faba». [DLE-FABA] «Del lat. faba.» «España regional o dialectal haba». [DLE-HABA] «Del lat. faba.» On screen: «faba = haba». The RAE has no entry «rey de la faba»; we do not say it does."
+    },
+    "towns": {
+      "support": [
+        "pamp_info",
+        "aunamendi"
+      ],
+      "quote": "[PAMP-INFO] «Entre 1381 y 1439 se coronaron Reyes de la Faba en localidades como Pamplona, Sangüesa, Puente la Reina, Tafalla, Estella, Olite o Tudela.» [AUNAMENDI] lists the Alcázar of Olite, Estella (1381), Tudela (1423) and others. Narration: «Pasó en Olite, en Estella, en Tudela... hace unos seiscientos años» (1381-1439 is 587 to 645 years before 2026). On screen: «1381–1439». The castle is a generic silhouette, not a drawing of Olite."
+    },
+    "porcelain": {
+      "support": [
+        "napoleon",
+        "mollat"
+      ],
+      "quote": "[NAPOLEON] «les fêves, qui ne seront en porcelaine qu'à partir de 1875». [MOLLAT] «La fève est remplacée maintenant par des petits sujets de céramique, mais le nom est resté.» Narration: «En Francia, el haba se volvió de porcelana... ¡pero aún la llaman haba!» (fève = haba). On screen: «fève · hacia 1875». No year is given for Spain."
+    },
+    "flip": {
+      "support": [
+        "vozpop",
+        "objective",
+        "euronews",
+        "dap"
+      ],
+      "quote": "[VOZPOP] «se añade una moneda o figurita como premio positivo, y el haba, que durante siglos fue el tesoro, se convierte en el elemento negativo. Quien encuentra el haba ya no es coronado ni recibe nada: debe pagar el roscón.» [OBJECTIVE] «el rey de la fiesta pasó a ser quien encontrase la moneda –convertida en figurita de cerámica a partir del siglo XIX–, y el ‘perdedor’ (hoy quien lo paga) quien se tropezase en su trozo de bollo con el haba.» [EURONEWS] «una figurilla que es la que da el derecho a ser el coronado». Narration, undated as research advises: «con el tiempo, la corona pasó a la figurita... y al haba le tocó pagar»."
+    },
+    "revival": {
+      "support": [
+        "pamp_info",
+        "pamp_2019"
+      ],
+      "quote": "[PAMP-INFO] «La historia moderna del Rey de la Faba comienza en 1920.» «Al grito de ¡Real, real, real!, el nuevo Rey será alzado.» The child king or queen is raised on a shield; each year a different Navarrese town hosts it. [PAMP-2019] Pamplona «recoge el testigo» for the next year's ceremony (a rotating host). The city gives three revival dates (1920, 1931, 1964), so no year is said. Narration: «Y Navarra aún lo celebra: cada año, un pueblo corona a un niño o una niña.» No modern child is named or shown; the shown child is our medieval cartoon."
+    }
+  },
+  "not_used": {
+    "saturnalia": "[TACITUS] shows a Saturnalia «king» chosen with dice, not a bean; the bean-in-a-cake Rome story is press only. Left out for time.",
+    "year_1361": "Press only, self-contradictory; not used.",
+    "elysee_no_bean": "[ELYSEE-2026] the President's galette never has a bean. True and fun, left out for time.",
+    "revival_today": "Revival year not said: the city gives 1920, 1931 and 1964.",
+    "roscon_150_years": "[DAVISOS, DAP] Ana Vega Pérez de Arlucea: the roscón has been in Spain about 150 years. Description only.",
+    "champagne": "[PAMP-INFO] «se cree» it came with the Theobalds from Champagne. Description only, as «probablemente desde Francia».",
+    "louis_xv_coin_tontolaba": "Unsourced press stories; not used.",
+    "coin": "The coin before the figurine [VOZPOP, OBJECTIVE] is not narrated; only the figurine is shown."
+  },
+  "dramatised": [
+    "The Flemish/French feast is our own cartoon: a table, a cake and a laughing guest with a paper crown. It does not copy Jordaens's painting or any museum image.",
+    "The Navarrese castle is a generic silhouette with towers; no real building, coat of arms or chain emblem is reproduced.",
+    "The poor children and the boy king are invented cartoons; no modern child king or queen is named or shown.",
+    "The bakery, the roscón, the bean and the figurine are generic, with no brand, box or commercial figurine design.",
+    "The porcelain fève is a generic small white charm, not a copy of any collectible.",
+    "The map of Navarre is schematic; town dots are approximate."
+  ]
+}
