@@ -1,0 +1,72 @@
+{
+  "consulted": "2026-12-16",
+  "verification": "Quotes come from videos/wombat-cubos/research.md, where they were checked verbatim against raw page text (curl + tag stripping) or metadata APIs (PubMed E-utilities, Crossref). The full Soft Matter paper was not read (RSC 403): only its abstract. The official Ig Nobel page was not read (403): the prize rests on the University of Tasmania and Georgia Tech pages, and the citation wording on Wikipedia's list. The video says «según los investigadores» for the corner mechanism (the authors' hypothesis backed by a model), «quizá … nadie lo ha comprobado» for the not-rolling idea, and «mensajes de olor», never «territorio» (the 2025 paper calls the species non-territorial). Not used: 80–100 droppings per night (no scientific source), the 8 % figure from the 2018 talk (the 2021 paper says 17 %), the 2.5-week transit, the colon-cancer idea, the road-kill origin of the studied animals, anything about hairy-nosed wombats, the 10 m intestine length (press release only). The 17 % appears on screen only; narration says «su último tramo». Only the bare-nosed (common) wombat was studied. All drawings are ours: the wombat, intestine and cubes are simplified cartoons, not traced from photos or CT images; the trophy is generic, not the Ig Nobel artwork.",
+  "sources": {
+    "sm2021": "https://pubmed.ncbi.nlm.nih.gov/33289747/",
+    "sm2021doi": "https://doi.org/10.1039/d0sm01230k",
+    "aps2018": "https://meetings.aps.org/Meeting/DFD18/Event/333058",
+    "utas2021": "https://www.utas.edu.au/news/2021/1/28/1109-scientists-get-to-the-bottom-of-wombat-cubed-poo-mystery/",
+    "utas2019": "https://www.utas.edu.au/news/2019/9/16/923-kudos-for-cracking-cubed-poo-code/",
+    "gt2019": "https://qbios.gatech.edu/node/312",
+    "hulab": "https://www.hu.gatech.edu/Lee/?p=130",
+    "jzo2025": "https://doi.org/10.1111/jzo.70068",
+    "uga2025": "https://news.uga.edu/why-do-wombats-have-square-poop/",
+    "nova": "https://www.pbs.org/wgbh/nova/article/wombats-poop-cubes",
+    "cbc": "https://www.cbc.ca/lite/story/1.4911374",
+    "wikiIg": "https://en.wikipedia.org/wiki/List_of_Ig_Nobel_Prize_winners"
+  },
+  "claims": {
+    "cubes": {
+      "support": ["aps2018", "nova", "gt2019"],
+      "quote": "[APS2018] «Wombats are fossorial herbivorous Australian marsupials with the distinctive feature of producing cubic feces, which is unique in the animal kingdom.» [NOVA] «Wombats are the only known animals that poop in cubes.»"
+    },
+    "roundAnus": {
+      "support": ["hulab", "gt2019", "nova"],
+      "quote": "[HULAB] «spoiler: it's not a square anal sphincter» … «CT scans of the wombat's anus show that the sphincter is indeed round». [GT2019] «That discovery dismissed the idea that the cubes formed by passing through a square-shaped sphincter.» («Sin molde» = no square exit shapes them; figurative.)"
+    },
+    "australia": {
+      "support": ["sm2021"],
+      "quote": "«The bare-nosed wombat (Vombatus ursinus) is a fossorial, herbivorous, Australian marsupial, renowned for its cubic feces.» (Only the bare-nosed wombat was studied; on screen «wombat común».)"
+    },
+    "unique": {
+      "support": ["gt2019", "nova", "cbc"],
+      "quote": "[GT2019] «They are the only known animals that excrete cubic feces.» [CBC] «Wombats are the only animal known to produce feces in the form of cubes with rounded edges.» (Narrated: «el único animal conocido».)"
+    },
+    "size": {
+      "support": ["aps2018", "cbc", "nova"],
+      "quote": "[APS2018] «separated cubes of length 2 cm». [CBC] «cubes with rounded edges». [NOVA] «just shy of one inch by one inch front and back … about an inch and a half long» (so the drawn cubes are slightly longer than wide, with rounded corners)."
+    },
+    "inside": {
+      "support": ["sm2021", "utas2021", "hulab"],
+      "quote": "[SM2021] «Wombat dissections show that cubes are formed within the last 17 percent of the intestine.» [HULAB] «the cubic shape of the feces is formed in the last meter of the intestines, known as the distal colon.» (On screen: «último 17 %».)"
+    },
+    "bands": {
+      "support": ["sm2021", "utas2021"],
+      "quote": "[SM2021] «the cross-section of the intestine exhibits regions with a two-fold increase in thickness and a four-fold increase in stiffness». («Cuatro veces más duras» = four-fold stiffer; drawn as two dark stiff bands and two light soft bands around the tube.)"
+    },
+    "corners": {
+      "support": ["sm2021", "utas2021"],
+      "quote": "[SM2021] «which we hypothesize facilitates the formation of corners by contractions of the intestine. Using a mathematical model, we simulate a series of azimuthal contractions of a damped elastic ring composed of alternating stiff and soft regions … The corners arise from faster contraction in the stiff regions and relatively slower movement in the center of the soft regions.» (Narrated with «Según los investigadores»; on screen «hipótesis + modelo».)"
+    },
+    "latrines": {
+      "support": ["jzo2025", "utas2021"],
+      "quote": "[JZO2025] «bare-nosed wombat latrines are associated with features in their landscape (particularly rocks, logs, and burrow entrances)». [UTAS2021] Carver: «They place these faeces at prominent points in their home range, such as around a rock or a log, to communicate with each other.»"
+    },
+    "scent": {
+      "support": ["jzo2025", "uga2025"],
+      "quote": "[JZO2025] «a solitary non-territorial herbivorous mammal» … «gas-chromatography/mass-spectrometry on scats showed individually distinctive chemical signatures» … «introducing scats from unfamiliar bare-nosed wombats increased investigatory behaviors at manipulated latrines». [UGA2025] «there are individually distinct chemical signatures — or individual odors — in wombat poo». (Said: «mensajes de olor», not «territorio».)"
+    },
+    "roll": {
+      "support": ["nova", "utas2021"],
+      "quote": "[NOVA] «Though there's no complete consensus on why wombats cube their feces … rectangular prisms make for good stacking—especially compared to more classic shapes like cylinders or pellets, which, when heaped together, might just roll away.» [UTAS2021] «there is still much to be learned about wombat behaviour to fully understand why they evolved to produce cubes in the first place.» (Hypothesis, not tested: narrated «Quizá … aunque nadie lo ha comprobado».)"
+    },
+    "ignobel": {
+      "support": ["utas2019", "gt2019", "wikiIg"],
+      "quote": "[WIKI-IG] 2019 Physics: «for studying how, and why, wombats make cube-shaped poo». [GT2019] «Hu, Carver, and their coworkers just received a 2019 Ig Nobel Prize». [UTAS2019] «earned the team a satirical Ig Nobel Prize». (Official improbable.com page not read, 403. Generic trophy, no Ig Nobel artwork.)"
+    },
+    "motto": {
+      "support": ["utas2019", "gt2019"],
+      "quote": "[UTAS2019] «for making people laugh and then think». [GT2019] «for research that initially makes people laugh and then think.»"
+    }
+  }
+}

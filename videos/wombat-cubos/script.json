@@ -1,0 +1,28 @@
+{
+  "id": "wombat-cubos",
+  "language": "es",
+  "title": "El wombat hace caca en cubos, y no es por su trasero",
+  "voice": {
+    "engine": "supertonic",
+    "name": "M1",
+    "speed": 1.2
+  },
+  "lines": [
+    {"id": "hook", "text": "Este animal hace caca en forma de cubo. ¡Y no, no tiene el trasero cuadrado!", "pause": 0.7, "claims": ["cubes", "roundAnus"], "speed": 1.15},
+    {"id": "unico", "text": "Es el wómbat, de Australia: el único animal conocido que lo hace.", "pause": 0.45, "claims": ["australia", "unique"], "speed": 1.25},
+    {"id": "cubos", "text": "Cubitos de unos dos centímetros, con las esquinas redondeadas.", "pause": 0.6, "claims": ["size"], "speed": 1.2},
+    {"id": "donde", "text": "Su trasero es redondo. ¿Entonces quién hace las esquinas?", "pause": 0.75, "claims": ["roundAnus"], "speed": 1.15},
+    {"id": "dentro", "text": "¡El intestino! En su último tramo.", "pause": 0.5, "claims": ["inside"], "speed": 1.05},
+    {"id": "pared", "text": "Allí la pared tiene bandas el doble de gruesas...", "pause": 0.3, "claims": ["bands"], "speed": 1.25},
+    {"id": "duras", "text": "¡y cuatro veces más duras!", "pause": 0.55, "claims": ["bands"], "speed": 1.1},
+    {"id": "aprieta", "text": "Según los investigadores, al apretar el intestino, las bandas duras marcan las esquinas.", "pause": 0.65, "claims": ["corners"], "speed": 1.2},
+    {"id": "fabrica", "text": "¡Una fábrica de cubitos, sin molde!", "pause": 0.7, "claims": ["corners", "roundAnus"], "speed": 1.05},
+    {"id": "mensajes", "text": "Luego los deja junto a rocas y troncos: mensajes de olor para otros wómbats.", "pause": 0.5, "claims": ["latrines", "scent"], "speed": 1.25},
+    {"id": "rodar", "text": "¿Por qué cubos? Quizá para que no se escapen rodando. Pero nadie lo ha comprobado.", "pause": 0.65, "claims": ["roll"], "speed": 1.15},
+    {"id": "premio", "text": "Estudiar esta caca le valió al equipo un premio Ig Nobel de Física.", "pause": 0.6, "claims": ["ignobel"], "speed": 1.2},
+    {"id": "final", "text": "El premio a lo que primero te hace reír... ¡y luego pensar!", "pause": 0.5, "claims": ["motto"], "speed": 1.05}
+  ],
+  "description": "El wombat común (Vombatus ursinus), un marsupial de Australia, es el único animal conocido que hace caca en forma de cubo: cubitos de unos 2 cm con las esquinas redondeadas, a menudo algo más largos que anchos. Durante años se bromeó con que tendría el trasero cuadrado, pero no: los TAC muestran un esfínter redondo. Las disecciones de un equipo de Georgia Tech y la Universidad de Tasmania mostraron que los cubos se forman dentro, en el último 17 % del intestino.\n\nAllí la pared del intestino tiene zonas con el doble de grosor y unas cuatro veces más rígidas que el resto. Los investigadores proponen, y lo apoyan con un modelo matemático, que cuando el intestino se contrae las zonas rígidas se cierran más deprisa que las blandas y así se forman las esquinas. Es su hipótesis, publicada en la revista Soft Matter en 2021. Por estudiar cómo y por qué el wombat hace caca cuadrada, el equipo ganó en 2019 el premio Ig Nobel de Física, que premia la investigación que primero hace reír y luego hace pensar.\n\n¿Y para qué cubos? Los wombats dejan su caca junto a rocas, troncos y entradas de madrigueras, y cada uno tiene un olor propio que los demás olfatean: son mensajes de olor, no una marca de territorio. Los científicos creen que la forma de cubo ayuda a que se queden en su sitio sin rodar, pero eso no se ha comprobado. Fuentes: Soft Matter (2021), APS (2018), Universidad de Tasmania, Georgia Tech, Universidad de Georgia, Journal of Zoology (2025), PBS NOVA y CBC. El artículo completo no se pudo leer; las cifras vienen de su resumen y de las universidades. Voz generada por ordenador. Dibujos y animación propios, simplificados: ni el intestino ni los cubitos copian ninguna fotografía.",
+  "hashtags": ["animales", "ciencia", "wombat", "curiosidades"],
+  "cover": {"t": 2.9, "lines": ["CACA EN CUBOS", "¿CÓMO?"]}
+}
