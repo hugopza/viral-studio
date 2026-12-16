@@ -147,6 +147,15 @@ def schedule(video: str, when: str) -> dict:
     return {"video": video, "privacy": res["status"]["privacyStatus"], "publish_at": res["status"].get("publishAt")}
 
 
+def make_private(youtube_id: str) -> dict:
+    """Hide a published copy (e.g. an old upload being replaced by a re-upload); it is not deleted."""
+    yt = _yt()
+    cur = yt.videos().list(part="status", id=youtube_id).execute()["items"][0]["status"]
+    keep = {k: cur[k] for k in ("embeddable", "license", "publicStatsViewable", "selfDeclaredMadeForKids") if k in cur}
+    res = yt.videos().update(part="status", body={"id": youtube_id, "status": {**keep, "privacyStatus": "private"}}).execute()
+    return {"youtube_id": youtube_id, "privacy": res["status"]["privacyStatus"]}
+
+
 def analytics(days: int = 28) -> list:
     """Per-video views, watch time and average % viewed from YouTube Analytics (channel owner only)."""
     from datetime import date, timedelta
