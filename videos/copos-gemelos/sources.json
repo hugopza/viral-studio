@@ -1,0 +1,72 @@
+{
+  "consulted": "2026-12-16",
+  "verification": "Quotes come from videos/copos-gemelos/research.md, where they were checked verbatim against raw page text (curl + tag stripping); the Library of Congress page was read from an Internet Archive raw snapshot (live page 403). Knight's 1988 BAMS note itself was not read (403): only its metadata, NCAR's obituary (verbatim, «two nearly identical snowflakes») and secondary pages (Straight Dope: hollow hexagonal prisms). The video says «casi idénticos» for both Knight's crystals and Libbrecht's lab twins, never «idénticos». Bentley: the Jericho Historical Society calls him the first to photograph a single snow crystal (15 Jan 1885); the video does not say «el primero», it shows «1885» and «+5.000». The year Libbrecht first grew the twins was not found and is not shown. The ~10^18 molecules figure is shown on screen as «10¹⁸», not spoken. Temperatures on the shape diagram are cloud temperatures, rounded from Libbrecht's morphology page; the diagram is our simplified redraw, not a copy. All snow crystals in the video are drawn procedurally by us; no Bentley, Libbrecht or Nakaya image is traced or imitated. Not used: Wausau / 20,000 ft / Nov 1986 (secondary only), Guinness (page gone), refreezing myths.",
+  "sources": {
+    "scTwins": "http://www.snowcrystals.com/identicaltwins/identicaltwins.html",
+    "scScience": "http://www.snowcrystals.com/science/science.html",
+    "scMorph": "http://www.snowcrystals.com/morphology/morphology.html",
+    "scHistory": "http://www.snowcrystals.com/history/history.html",
+    "scMyths": "http://www.snowcrystals.com/myths/myths.html",
+    "loc": "https://www.loc.gov/everyday-mysteries/meteorology-climatology/item/is-it-true-that-no-two-snow-crystals-are-alike/",
+    "locWayback": "http://web.archive.org/web/20260102191729/https://www.loc.gov/everyday-mysteries/meteorology-climatology/item/is-it-true-that-no-two-snow-crystals-are-alike/",
+    "smith": "https://www.smithsonianmag.com/science-nature/the-art-and-science-of-growing-snowflakes-in-a-lab-180949243/",
+    "ncarKnight": "https://news.ucar.edu/5025/nancy-knight-life-singular-scientist",
+    "bamsKnight": "https://doi.org/10.1175/1520-0477-69.5.496",
+    "straightDope": "https://www.straightdope.com/columns/read/907/how-can-they-be-sure-no-two-snowflakes-are-alike/",
+    "bentleyJhs": "https://snowflakebentley.com/biography"
+  },
+  "claims": {
+    "noTwo": {
+      "support": ["locWayback", "smith", "scScience"],
+      "quote": "[LOC] «The scientific consensus states that the likelihood of two large snow crystals being identical is zero.» / [SMITH, Libbrecht] «Once you start making things even slightly complicated, the number of possibilities grows astronomically, and the probability of even having two snowflakes that look remotely alike drops to zero.» / [SC-SCIENCE] «since no two snow crystals follow the exact same path through the clouds, no two look exactly alike.»"
+    },
+    "molecules": {
+      "support": ["locWayback", "smith"],
+      "quote": "[LOC] «a typical snow crystal contains 10^18 water molecules !» (Shown on screen only as «10¹⁸ moléculas»; not spoken.)"
+    },
+    "physicist": {
+      "support": ["smith", "locWayback", "scTwins"],
+      "quote": "[SMITH] Libbrecht, «Caltech physics professor». [LOC] «Kenneth G. Libbrecht at the California Institute of Technology». (Narrated as «un físico»; on screen «Kenneth Libbrecht · Caltech».)"
+    },
+    "twins": {
+      "support": ["scTwins", "scScience"],
+      "quote": "[SC-TWINS] «This page describes some \"identical-twin\" snowflakes I have been making in the lab. I use this term because, like identical-twin people, these snow crystal twins are clearly very similar to one another, although they are not precisely identical.» («Fabricó gemelos» = grew lab twins; always paired with «casi idénticos» in the video.)"
+    },
+    "sixfold": {
+      "support": ["scScience"],
+      "quote": "«The six-fold symmetry you see in a snow crystal arises from the arrangement of water molecules in the ice crystal lattice.» / «A stellar snow crystal begins with the formation of a small hexagonal plate, and branches sprout from the six corners when the crystal grows larger.» (The molecule drawing is a 2D simplification, tagged on screen.)"
+    },
+    "noComm": {
+      "support": ["scScience"],
+      "quote": "«What synchronizes the growth of the arms? Nothing. The six arms of a snow crystal all grow independently» / «There are no mysterious forces» (paraphrase of the umbrella analogy, not quoted)."
+    },
+    "samePath": {
+      "support": ["scScience"],
+      "quote": "«As it tumbles through the clouds, the crystal experiences ever changing temperatures and humidities, and each change makes the arms grow a bit differently. The exact shape of the final snow crystal is determined by the precise path it took through the clouds. But the six arms all took the same path, and so each experienced the same changes at the same times. Thus the six arms grow in synchrony».  Also: «the vast majority of snow crystals are not very symmetrical» (our drawn flakes are idealised)."
+    },
+    "morph": {
+      "support": ["scMorph", "scScience"],
+      "quote": "[SC-MORPH] «thin plate-like crystals appear at temperatures near -2 C (28 F), slender columns grow near -6 C (21 F), large thin plates grow near -15 C (5 F)» / «More complex, branched forms appear when the humidity is high and the crystals grow rapidly.» / Nakaya and collaborators, 1930s. [SC-SCIENCE] «Remember these are temperatures in the clouds». (On screen: simplified diagram ≈ −2 °C placas, ≈ −6 °C columnas, ≈ −15 °C estrellas, + humedad → + ramas.)"
+    },
+    "bentley": {
+      "support": ["bentleyJhs", "scHistory"],
+      "quote": "[BENTLEY-JHS] «A farmer by trade … On January 15, 1885 he became the first person to photograph a single snow crystal. He would go on to photograph well over 5000 snow crystals (never finding two the same)». [SC-HISTORY] «in the course of forty-six years he captured more than 5,000 snow-crystal images on glass photographic plates.» (Narrated: «Un granjero fotografió más de cinco mil... y nunca vio dos iguales». On screen: «Wilson Bentley · Vermont · 1885», «+5.000». Generic drawn farmer, no likeness.)"
+    },
+    "knight": {
+      "support": ["ncarKnight", "bamsKnight", "straightDope"],
+      "quote": "[NCAR] «Nancy gained a measure of media fame after \"No Two Alike?\", her 1988 paper in the Bulletin of the American Meteorological Society. In it, she analyzed two nearly identical snowflakes she'd collected and photographed in a Wisconsin field campaign.» [STRAIGHTDOPE] «The crystals in question admittedly aren't flakes in the usual sense but rather hollow hexagonal prisms. They are also not absolutely identical». (Crystal type: medium-high confidence, two secondary sources; the paper itself was not read.)"
+    },
+    "lab": {
+      "support": ["scTwins", "scScience"],
+      "quote": "[SC-TWINS] «These are two genuine, separate snow crystals, that I arranged to grown side-by-side in the lab.» / «Because the two crystals experienced the same changing growth conditions, they grew into nearly the same shape.» / «I put a lot of time and effort into building my apparatus with sufficient temperature control, humidity control, positioning control, and air flow control.» [SC-SCIENCE] «exposing a pair of tiny seed crystals to nearly identical varying conditions as a function of time.»"
+    },
+    "twinsNear": {
+      "support": ["scTwins"],
+      "quote": "«like identical-twin people, these snow crystal twins are clearly very similar to one another, although they are not precisely identical.» / «It took 16 minutes to grow these crystals … each crystal measured 2.0 millimeters (0.08 inches) from tip to tip». (On screen: «≈», «casi idénticos», «2 mm · 16 min».)"
+    },
+    "journey": {
+      "support": ["scScience"],
+      "quote": "«The exact shape of the final snow crystal is determined by the precise path it took through the clouds.» («Es el mapa de su viaje» is our figurative paraphrase.)"
+    }
+  }
+}

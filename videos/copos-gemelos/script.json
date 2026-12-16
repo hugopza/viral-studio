@@ -1,0 +1,28 @@
+{
+  "id": "copos-gemelos",
+  "language": "es",
+  "title": "Un físico fabricó copos de nieve gemelos en su laboratorio",
+  "voice": {
+    "engine": "supertonic",
+    "name": "M1",
+    "speed": 1.2
+  },
+  "lines": [
+    {"id": "hook", "text": "Dicen que no hay dos copos de nieve iguales... ¡pero un físico fabricó gemelos!", "pause": 0.7, "claims": ["noTwo", "physicist", "twins"], "speed": 1.15},
+    {"id": "seis", "text": "Primero: ¿por qué seis brazos?", "pause": 0.35, "claims": ["sixfold"], "speed": 1.2},
+    {"id": "red", "text": "El hielo ordena sus moléculas en hexágonos, y el copo crece desde las seis esquinas.", "pause": 0.55, "claims": ["sixfold"], "speed": 1.25},
+    {"id": "iguales", "text": "¿Y cómo crecen los seis iguales?", "pause": 0.7, "claims": ["noComm"], "speed": 1.12},
+    {"id": "nada", "text": "¡Ni se hablan! Cada brazo va a lo suyo.", "pause": 0.45, "claims": ["noComm"], "speed": 1.05},
+    {"id": "viaje", "text": "Pero viajan juntos por la nube: mismo frío, misma humedad, a la vez.", "pause": 0.4, "claims": ["samePath"], "speed": 1.25},
+    {"id": "forma", "text": "Y eso decide la forma: placas, columnas, estrellas...", "pause": 0.4, "claims": ["morph"], "speed": 1.2},
+    {"id": "camino", "text": "Cada copo hace su propio viaje. Por eso no hay dos iguales.", "pause": 0.65, "claims": ["samePath", "noTwo", "molecules"], "speed": 1.1},
+    {"id": "bentley", "text": "Un granjero fotografió más de cinco mil... y nunca vio dos iguales.", "pause": 0.5, "claims": ["bentley"], "speed": 1.2},
+    {"id": "knight", "text": "Una científica recogió dos casi idénticos... ¡pero eran columnitas, no estrellas!", "pause": 0.7, "claims": ["knight"], "speed": 1.2},
+    {"id": "lab", "text": "¿Y el físico? Hizo crecer dos copos lado a lado, con los mismos cambios de frío y humedad.", "pause": 0.75, "claims": ["physicist", "lab"], "speed": 1.25},
+    {"id": "gemelos", "text": "¿Resultado? ¡Gemelos! Como los de verdad: casi idénticos.", "pause": 0.7, "claims": ["twins", "twinsNear"], "speed": 1.05},
+    {"id": "final", "text": "La próxima vez que nieve, mira uno de cerca: ¡es el mapa de su viaje!", "pause": 0.5, "claims": ["journey"], "speed": 1.1}
+  ],
+  "description": "«No hay dos copos de nieve iguales» es cierto, pero como probabilidad. Un cristal de nieve típico tiene del orden de 10^18 moléculas de agua (un trillón), y su forma depende del camino exacto que hizo por la nube. Cada cristal es un solo cristal de hielo: sus moléculas se ordenan en una red hexagonal, por eso empieza como una plaquita de seis lados y de sus seis esquinas salen los brazos. Los brazos no se comunican entre sí; se parecen porque viajan juntos y viven los mismos cambios de temperatura y humedad al mismo tiempo. La temperatura de la nube decide la forma básica (placas cerca de −2 °C, columnas cerca de −6 °C, placas grandes y estrellas cerca de −15 °C) y la humedad, cuántas ramas salen, como mostraron Ukichiro Nakaya y sus colaboradores en los años 30. Ojo: la mayoría de los cristales reales son irregulares; las estrellas perfectas son las más fotografiadas.\n\nWilson Bentley, un granjero de Jericho (Vermont, EE. UU.), fotografió un solo cristal de nieve el 15 de enero de 1885 y llegó a más de 5.000 en 46 años, sin encontrar dos iguales; la idea de que no hay dos copos iguales parece venir de sus fotos. En 1988, Nancy Knight, del NCAR, publicó una nota titulada «No Two Alike?» (con interrogación) sobre dos cristales casi idénticos que había recogido en una campaña de investigación en Wisconsin. Eran columnas hexagonales huecas, no estrellas. Y Kenneth Libbrecht, físico de Caltech, ha cultivado en su laboratorio copos «gemelos»: dos cristales de verdad que crecen uno al lado del otro con los mismos cambios de temperatura y humedad. Tardaron 16 minutos en crecer y midieron unos 2 mm. Él mismo dice que se parecen mucho, pero que no son exactamente idénticos.\n\nFuentes: SnowCrystals.com (Kenneth Libbrecht), Biblioteca del Congreso de EE. UU., Smithsonian Magazine, NCAR/UCAR, Bulletin of the American Meteorological Society y Jericho Historical Society. El artículo de Knight no se pudo leer completo; el tipo de cristal viene de fuentes secundarias. Voz generada por ordenador. Dibujos y animación propios: los copos se generan por programa y no copian ninguna fotografía; el esquema de formas está simplificado y las moléculas se dibujan en 2D.",
+  "hashtags": ["ciencia", "nieve", "invierno", "copos"],
+  "cover": {"t": 42.65, "lines": ["COPOS GEMELOS", "¿EXISTEN?"]}
+}
